@@ -80,10 +80,25 @@ def corrections():
             fixes[k] = (fresh_score("microsoft/typescript-go"), "built from microsoft/typescript-go")
         elif name in ("@xtuc/long", "@bcoe/v8-coverage", "natural-compare"):
             fixes[k] = (None, "republished / links another package's repo")
+        elif name.startswith("trust-dns-"):
+            continue  # false positive: bluejekyll/trust-dns now redirects to hickory-dns, which has the commit
+        elif system == "CARGO" and outcome.startswith("no match"):
+            fixes[k] = (None, "old crate removed from linked repo")
         elif "not in repo" in outcome:
             fixes[k] = (None, "published commit not in linked repo")
         elif outcome.startswith("no match") and name.startswith("babel-"):
             fixes[k] = (None, "Babel 6, removed from babel/babel")
+    # Cargo: deps.dev gives an old version the crate's current repo; use the repo that version's own
+    # Cargo.toml names when it is a different repo (not a rename GitHub redirects).
+    per = json.load(open(os.path.join(HERE, "per_package.json")))
+    for key, v in per.items():
+        system, name, version = key.split("|")
+        if system != "CARGO" or not v.get("declared") or not v.get("mapped") or v["declared"] == v["mapped"]:
+            continue
+        g = collect.github_repo(v["declared"])
+        canon = (g["body"] or {}).get("full_name")
+        if canon and canon.lower() != v["mapped"]:
+            fixes[(system, name, version)] = (fresh_score(canon), f"version's own Cargo.toml repo {canon}")
     fixes[("PYPI", "virtualenv", "21.15.6")] = (fresh_score("pypa/virtualenv"), "attested repo pypa/virtualenv, not the funding link")
     return fixes
 
@@ -100,7 +115,7 @@ def main():
     print(f"baseline reproduces #69 results.csv on all {n} 'Overall score < t' rows\n")
 
     fixes = corrections()
-    hard = {k: v for k, v in fixes.items() if not v[1].startswith(("Babel 6", "published commit"))}
+    hard = {k: v for k, v in fixes.items() if not v[1].startswith(("Babel 6", "published commit", "old crate"))}
     fixed_dep = lambda table: (lambda d: table[(d["system"], d["name"], d["version"])][0]
                                if (d["system"], d["name"], d["version"]) in table else num(d["score"]))
     fixed_root = lambda r: (fresh_score(ROOT_FIXES[(r["system"], r["name"])])
@@ -115,13 +130,16 @@ def main():
             fixed_root),
     }
     from collections import Counter
-    print("corrections:", Counter(v[1] for v in fixes.values()))
+    print("corrections:", Counter(re.sub(r" \S+/\S+$", " <repo>", v[1]) for v in fixes.values()))
+    for k, v in sorted(fixes.items()):
+        if v[1].startswith("version's own"):
+            print("  ", "@".join(k[1:]), v)
     print("typescript-go Scorecard:", fresh_score("microsoft/typescript-go"),
           "| pypa/virtualenv:", fresh_score("pypa/virtualenv"))
     print("\nshare of well-scored roots with a weak dependency (hits/n)")
     print(f"{'eco':5} {'t':>2}  {'#69':>9}  " + "  ".join(f"{s[:1]:>9}" for s in scen))
     rows = []
-    for eco in ("NPM", "PYPI", "ALL"):
+    for eco in ("NPM", "PYPI", "CARGO", "ALL"):
         for t in THRESHOLDS:
             cells = [base[(eco, t)]] + [s[(eco, t)] for s in scen.values()]
             fmt = lambda c: f"{c[0]}/{c[1]}" if c[1] else "-"

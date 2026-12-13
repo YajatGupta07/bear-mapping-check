@@ -9,7 +9,9 @@ STALE = "2022-08-15"  # date of the old bulk records wrong-case lookups return
 def raw_slug(system, body):
     """Registry-declared owner/repo with its original case."""
     if not body: return None
-    if system == "NPM":
+    if system == "CARGO":
+        u = body.get("repository")
+    elif system == "NPM":
         r = body.get("repository"); u = r.get("url") if isinstance(r, dict) else r
     else:
         urls = (body.get("info") or {}).get("project_urls") or {}

@@ -31,3 +31,13 @@ def test_manifest_name_forms():
     assert manifest_name("NPM", "package.json", "not json") is None
     assert same("PYPI", "Typing_Extensions", "typing-extensions")
     assert not same("NPM", "Chalk", "chalk")
+
+
+def test_cargo_forms():
+    from verify import manifest_name
+
+    assert manifest_name("CARGO", "crates/libs/sys/Cargo.toml", '[package]\nname = "windows-sys"\n') == "windows-sys"
+    assert manifest_name("CARGO", "Cargo.toml", "[workspace]\nmembers = []\n") is None
+    body = {"repository": "https://github.com/microsoft/windows-rs", "vcs": {"path_in_vcs": "crates/libs/sys"}}
+    assert declared("CARGO", body) == ("microsoft/windows-rs", "crates/libs/sys")
+    assert declared("CARGO", {"repository": None, "vcs": None}) == (None, None)

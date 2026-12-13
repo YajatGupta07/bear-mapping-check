@@ -82,3 +82,34 @@ that typescript leaves the well-scored set (typescript-go has no Scorecard), and
 at t >= 8 because its own platform binaries carried its 7.3. "Any weak dependency" saturates on big
 trees, so mapping errors matter more for per-dependency numbers (coverage, which repo is blamed)
 than for this root-level share.
+
+## crates.io (2026-12-14)
+716 Cargo package versions from the same #69 sample (700 with a mapped repo). Each crate's
+`Cargo.toml` and `.cargo_vcs_info.json` (published commit + path in repo) are read from the
+`.crate` file in memory. deps.dev has no attested repo links for any of them.
+
+verify.py: 658/700 verified at the published commit, 25 only at HEAD (crate shipped without
+`.cargo_vcs_info.json`), 12 published commit not in the linked repo (2 are a false positive:
+bluejekyll/trust-dns now redirects to hickory-dns, which has the commit), 4 not found
+(kernel32-sys, winapi-build, ws2_32-sys: old winapi 0.2 subcrates; time-macros-impl), 1 plausible.
+Mapping: 76 case-only differences, 23 renamed repos, 61 Scorecard results recovered by the right casing.
+
+**Cargo-specific: deps.dev gives an old crate version the crate's current repo.** For 46 versions
+the repo deps.dev reports differs from the one that version's own `Cargo.toml` declares. 33 are
+renames GitHub redirects. 13 are a different repo (hand-checked by finding the published commit):
+- sha1@0.6.1: published from mitsuhiko/sha1-smol (commit d26382ea there, not in RustCrypto/hashes);
+  deps.dev and #69 use RustCrypto/hashes (5.0). The crate name later moved to another project.
+  The repo that produced it scores 2.9.
+- regex-automata@0.1.10: from BurntSushi/regex-automata (2.8), mapped to rust-lang/regex (5.9).
+- rand_hc@0.2.0, rand_pcg@0.3.1: from rust-random/rand (6.0), mapped to rust-random/rngs (4.4).
+- rand_core 0.5.1/0.6.4/0.9.5: declare rust-random/rand (6.0), mapped to rust-random/rand_core.
+- criterion 0.3.6/0.4.0/0.5.1, criterion-plot 0.4.5/0.5.0: declare bheisler/criterion.rs (3.6),
+  mapped to criterion-rs/criterion.rs (no Scorecard result, so #69 had no data).
+- hermit-abi@0.1.19: declares hermitcore/libhermit-rs (now hermit-os/kernel), mapped to hermit-os/hermit-rs.
+
+npm and PyPI showed no such version-level disagreement (0 and 1).
+
+Effect on question 2 (rerun.py, now including these 13): Cargo has only 2 well-scored roots and
+its shares do not change (worst case C adds 1 at t<1, t<2). Per dependency the weak flags do move:
+at t<4 sha1, regex-automata and the criterion crates become weak; at t<5 rand_hc and rand_pcg stop
+being weak.

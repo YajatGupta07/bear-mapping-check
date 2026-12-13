@@ -1,3 +1,13 @@
+   13  CARGO | unverified | match @HEAD
+    4  CARGO | unverified | match @HEAD (published commit not in repo)
+  618  CARGO | unverified | match @commit
+   12  CARGO | unverified | match elsewhere in repo @HEAD
+    6  CARGO | unverified | match elsewhere in repo @HEAD (published commit not in repo)
+   40  CARGO | unverified | match elsewhere in repo @commit
+    3  CARGO | unverified | no match: manifest names another package @HEAD
+    1  CARGO | unverified | no match: no manifest found @HEAD
+    2  CARGO | unverified | no match: no manifest found @HEAD (published commit not in repo)
+    1  CARGO | unverified | plausible: repo files mention the name (generated or removed package) @HEAD
   148  NPM | attested | match @HEAD
    67  NPM | attested | match @commit
    11  NPM | attested | match elsewhere in repo @HEAD
@@ -24,7 +34,23 @@
     1  PYPI | unverified | match elsewhere in repo @HEAD
     2  PYPI | unverified | plausible: repo files mention the name (generated or removed package) @HEAD
 
-## needs a look (133)
+## needs a look (149)
+   ('unverified', 'CARGO|console_error_panic_hook|0.1.7', 'rustwasm/console_error_panic_hook', 'match @HEAD (published commit not in repo)', [('Cargo.toml', 'console_error_panic_hook')])
+   ('unverified', 'CARGO|ctor|0.1.26', 'mmastrac/linktime', 'match @HEAD (published commit not in repo)', [('ctor/Cargo.toml', 'ctor')])
+   ('unverified', 'CARGO|failure_derive|0.1.8', 'rust-lang-deprecated/failure', 'match elsewhere in repo @HEAD (published commit not in repo)', 'failure_derive/Cargo.toml')
+   ('unverified', 'CARGO|kernel32-sys|0.2.2', 'retep998/winapi-rs', 'no match: manifest names another package @HEAD', [('Cargo.toml', 'winapi')])
+   ('unverified', 'CARGO|paw-attributes|1.0.2', 'clap-rs/paw', 'match elsewhere in repo @HEAD (published commit not in repo)', 'paw-attributes/Cargo.toml')
+   ('unverified', 'CARGO|rand_hc|0.2.0', 'rust-random/rngs', 'match elsewhere in repo @HEAD (published commit not in repo)', 'rand_hc/Cargo.toml')
+   ('unverified', 'CARGO|rand_pcg|0.3.1', 'rust-random/rngs', 'match elsewhere in repo @HEAD (published commit not in repo)', 'rand_pcg/Cargo.toml')
+   ('unverified', 'CARGO|regex-automata|0.1.10', 'rust-lang/regex', 'match elsewhere in repo @HEAD (published commit not in repo)', 'regex-automata/Cargo.toml')
+   ('unverified', 'CARGO|rustc-hash|1.1.0', 'rust-lang/rustc-hash', 'match @HEAD (published commit not in repo)', [('Cargo.toml', 'rustc-hash')])
+   ('unverified', 'CARGO|sha1|0.6.1', 'RustCrypto/hashes', 'match elsewhere in repo @HEAD (published commit not in repo)', 'sha1/Cargo.toml')
+   ('unverified', 'CARGO|system-configuration-sys|0.5.0', 'mullvad/system-configuration-rs', 'match @HEAD (published commit not in repo)', [('system-configuration-sys/Cargo.toml', 'system-configuration-sys')])
+   ('unverified', 'CARGO|time-macros-impl|0.1.2', 'time-rs/time', 'no match: no manifest found @HEAD', [('Cargo.toml', None)])
+   ('unverified', 'CARGO|trust-dns-proto|0.23.2', 'bluejekyll/trust-dns', 'no match: no manifest found @HEAD (published commit not in repo)', [])
+   ('unverified', 'CARGO|trust-dns-resolver|0.23.2', 'bluejekyll/trust-dns', 'no match: no manifest found @HEAD (published commit not in repo)', [])
+   ('unverified', 'CARGO|winapi-build|0.1.1', 'retep998/winapi-rs', 'no match: manifest names another package @HEAD', [('Cargo.toml', 'winapi')])
+   ('unverified', 'CARGO|ws2_32-sys|0.2.1', 'retep998/winapi-rs', 'no match: manifest names another package @HEAD', [('Cargo.toml', 'winapi')])
    ('unverified', 'NPM|@babel/plugin-syntax-async-generators|7.8.4', 'babel/babel', 'no match: manifest names another package @HEAD', [('package.json', 'babel')])
    ('unverified', 'NPM|@babel/plugin-syntax-bigint|7.8.3', 'babel/babel', 'no match: manifest names another package @HEAD', [('package.json', 'babel')])
    ('unverified', 'NPM|@babel/plugin-syntax-class-properties|7.12.13', 'babel/babel', 'no match: no manifest found @HEAD', [])

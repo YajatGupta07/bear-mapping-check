@@ -33,6 +33,8 @@ def declared(system, body):
     """(slug, npm directory) declared by the registry for this version."""
     if not body:
         return None, None
+    if system == "CARGO":
+        return gh_slug(body.get("repository")), ((body.get("vcs") or {}).get("path_in_vcs") or None)
     if system == "NPM":
         repo = body.get("repository")
         if isinstance(repo, dict):

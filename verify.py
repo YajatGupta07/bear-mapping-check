@@ -19,6 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 import collect
 
+MANIFESTS = {"NPM": ("package.json",), "PYPI": ("pyproject.toml", "setup.cfg", "setup.py"), "CARGO": ("Cargo.toml",)}
 TREE_MANIFESTS = 300  # shortcut: only the first 300 manifests of a huge monorepo are searched; raise if many "not found"
 
 
@@ -59,6 +60,8 @@ def manifest_name(system, path, text):
     try:
         if path.endswith("package.json"):
             return json.loads(text).get("name")
+        if path.endswith("Cargo.toml"):
+            return (tomllib.loads(text).get("package") or {}).get("name")
         if path.endswith("pyproject.toml"):
             d = tomllib.loads(text)
             return (d.get("project") or {}).get("name") or ((d.get("tool") or {}).get("poetry") or {}).get("name")
@@ -75,7 +78,7 @@ def same(system, a, b):
 
 def manifests_at(system, slug, ref, directory):
     base = (directory.strip("/") + "/") if directory else ""
-    names = ["package.json"] if system == "NPM" else ["pyproject.toml", "setup.cfg", "setup.py"]
+    names = list(MANIFESTS[system])
     found = []
     for n in names:
         e = raw(slug, ref, base + n)
@@ -90,7 +93,7 @@ def tree_search(system, slug, ref, name):
     t = gh(f"repos/{slug}/git/trees/{ref}?recursive=1")
     if t["status"] != 200:
         return None
-    want = ("package.json",) if system == "NPM" else ("pyproject.toml", "setup.cfg", "setup.py")
+    want = MANIFESTS[system]
     paths = [x["path"] for x in t["body"].get("tree", []) if x["path"].rsplit("/", 1)[-1] in want
              and "node_modules/" not in x["path"] and not re.search(r"(^|/)(test|tests|fixtures?|examples?)/", x["path"])]
     for p in sorted(paths, key=lambda p: p.count("/"))[:TREE_MANIFESTS]:
@@ -102,8 +105,8 @@ def tree_search(system, slug, ref, name):
 
 def mentions(system, slug, ref, name):
     """Does a root build file name this exact package (e.g. optionalDependencies, a publish script)?"""
-    files = ["package.json", "scripts/publish.js", "npm/package.json", "Cargo.toml", "lerna.json"] if system == "NPM" \
-        else ["pyproject.toml", "setup.py", "setup.cfg"]
+    files = {"NPM": ["package.json", "scripts/publish.js", "npm/package.json", "Cargo.toml", "lerna.json"],
+             "PYPI": ["pyproject.toml", "setup.py", "setup.cfg"], "CARGO": ["Cargo.toml"]}[system]
     for f in files:
         e = raw(slug, ref, f)
         if e["status"] == 200 and re.search(r'["\'/\s]' + re.escape(name) + r'["\'/\s@]', e["body"]):
@@ -118,9 +121,13 @@ def check(item):
     if v.get("gh_status") != 200:
         return key, "repo unavailable", None
     reg = collect.registry(system, name, version)["body"] or {}
-    repo = reg.get("repository") if system == "NPM" else None
-    directory = repo.get("directory") if isinstance(repo, dict) else None
-    git_head = reg.get("gitHead") if system == "NPM" else None
+    if system == "CARGO":  # .cargo_vcs_info.json: published commit and crate path, absent if not packaged from git
+        vcs = reg.get("vcs") or {}
+        directory, git_head = vcs.get("path_in_vcs") or None, (vcs.get("git") or {}).get("sha1")
+    else:
+        repo = reg.get("repository") if system == "NPM" else None
+        directory = repo.get("directory") if isinstance(repo, dict) else None
+        git_head = reg.get("gitHead") if system == "NPM" else None
     ref, where = (git_head, "commit") if git_head else ("HEAD", "HEAD")
     found = manifests_at(system, slug, ref, directory)
     # Ask the API about the commit only when the file fetch at it failed; a hit already proves it exists.

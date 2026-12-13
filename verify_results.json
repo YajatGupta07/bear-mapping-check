@@ -1,5 +1,6705 @@
 [
  [
+  "CARGO|addr2line|0.27.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "addr2line"
+   ]
+  ]
+ ],
+ [
+  "CARGO|adler2|2.0.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "adler2"
+   ]
+  ]
+ ],
+ [
+  "CARGO|adler32|1.2.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "adler32"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ahash|0.8.12",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ahash"
+   ]
+  ]
+ ],
+ [
+  "CARGO|aho-corasick|1.1.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "aho-corasick"
+   ]
+  ]
+ ],
+ [
+  "CARGO|aligned-vec|0.6.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "aligned-vec"
+   ]
+  ]
+ ],
+ [
+  "CARGO|alloc-no-stdlib|2.0.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "alloc-no-stdlib"
+   ]
+  ]
+ ],
+ [
+  "CARGO|alloc-stdlib|0.2.4",
+  "match @commit",
+  [
+   [
+    "alloc-stdlib/Cargo.toml",
+    "alloc-stdlib"
+   ]
+  ]
+ ],
+ [
+  "CARGO|android_system_properties|0.1.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "android_system_properties"
+   ]
+  ]
+ ],
+ [
+  "CARGO|android_system_properties|0.1.7",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "android_system_properties"
+   ]
+  ]
+ ],
+ [
+  "CARGO|anes|0.1.6",
+  "match elsewhere in repo @commit",
+  "anes/Cargo.toml"
+ ],
+ [
+  "CARGO|ansi_term|0.11.0",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "ansi_term"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ansi_term|0.12.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ansi_term"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ansiterm|0.12.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ansiterm"
+   ]
+  ]
+ ],
+ [
+  "CARGO|anstyle|1.0.14",
+  "match @commit",
+  [
+   [
+    "crates/anstyle/Cargo.toml",
+    "anstyle"
+   ]
+  ]
+ ],
+ [
+  "CARGO|anstyle|1.0.15",
+  "match @commit",
+  [
+   [
+    "crates/anstyle/Cargo.toml",
+    "anstyle"
+   ]
+  ]
+ ],
+ [
+  "CARGO|anyhow|1.0.104",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "anyhow"
+   ]
+  ]
+ ],
+ [
+  "CARGO|approx|0.5.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "approx"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ar_archive_writer|0.5.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ar_archive_writer"
+   ]
+  ]
+ ],
+ [
+  "CARGO|arbitrary|1.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "arbitrary"
+   ]
+  ]
+ ],
+ [
+  "CARGO|arg_enum_proc_macro|0.3.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "arg_enum_proc_macro"
+   ]
+  ]
+ ],
+ [
+  "CARGO|arrayvec|0.7.8",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "arrayvec"
+   ]
+  ]
+ ],
+ [
+  "CARGO|assert_matches|1.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "assert_matches"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-attributes|1.1.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-attributes"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-channel|1.9.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-channel"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-channel|2.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-channel"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-compression|0.4.54",
+  "match @commit",
+  [
+   [
+    "crates/async-compression/Cargo.toml",
+    "async-compression"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-executor|1.14.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-executor"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-fs|1.6.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-fs"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-global-executor|2.4.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-global-executor"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-io|1.13.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-io"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-io|2.3.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-io"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-lock|2.8.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-lock"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-lock|3.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-lock"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-net|1.8.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-net"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-process|1.7.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-process"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-std|1.13.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-std"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-task|4.7.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-task"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-task|4.8.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-task"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-trait|0.1.89",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-trait"
+   ]
+  ]
+ ],
+ [
+  "CARGO|atomic|0.6.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "atomic"
+   ]
+  ]
+ ],
+ [
+  "CARGO|atomic-waker|1.1.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "atomic-waker"
+   ]
+  ]
+ ],
+ [
+  "CARGO|atty|0.2.14",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "atty"
+   ]
+  ]
+ ],
+ [
+  "CARGO|autocfg|1.5.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "autocfg"
+   ]
+  ]
+ ],
+ [
+  "CARGO|automod|1.0.17",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "automod"
+   ]
+  ]
+ ],
+ [
+  "CARGO|av1-grain|0.2.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "av1-grain"
+   ]
+  ]
+ ],
+ [
+  "CARGO|avif-serialize|0.8.9",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "avif-serialize"
+   ]
+  ]
+ ],
+ [
+  "CARGO|backtrace|0.3.77",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "backtrace"
+   ]
+  ]
+ ],
+ [
+  "CARGO|base-x|0.2.11",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "base-x"
+   ]
+  ]
+ ],
+ [
+  "CARGO|base64|0.21.7",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "base64"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bencher|0.1.5",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "bencher"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bincode|1.3.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "bincode"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bindgen|0.59.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "bindgen"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bit_field|0.10.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "bit_field"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bitflags|1.3.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "bitflags"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bitflags|2.13.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "bitflags"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bitreader|0.3.11",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "bitreader"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bitstream-io|2.6.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "bitstream-io"
+   ]
+  ]
+ ],
+ [
+  "CARGO|blobby|0.4.1",
+  "match @commit",
+  [
+   [
+    "blobby/Cargo.toml",
+    "blobby"
+   ]
+  ]
+ ],
+ [
+  "CARGO|block-buffer|0.10.4",
+  "match @commit",
+  [
+   [
+    "block-buffer/Cargo.toml",
+    "block-buffer"
+   ]
+  ]
+ ],
+ [
+  "CARGO|blocking|1.7.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "blocking"
+   ]
+  ]
+ ],
+ [
+  "CARGO|borsh|1.9.0",
+  "match @commit",
+  [
+   [
+    "borsh/Cargo.toml",
+    "borsh"
+   ]
+  ]
+ ],
+ [
+  "CARGO|borsh-derive|1.9.0",
+  "match @commit",
+  [
+   [
+    "borsh-derive/Cargo.toml",
+    "borsh-derive"
+   ]
+  ]
+ ],
+ [
+  "CARGO|brotli|3.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "brotli"
+   ]
+  ]
+ ],
+ [
+  "CARGO|brotli-decompressor|2.5.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "brotli-decompressor"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bstr|0.2.17",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "bstr"
+   ]
+  ]
+ ],
+ [
+  "CARGO|built|0.7.7",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "built"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bumpalo|3.20.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "bumpalo"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bumpalo|3.20.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "bumpalo"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bytemuck|1.25.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "bytemuck"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bytemuck_derive|1.12.1",
+  "match @commit",
+  [
+   [
+    "derive/Cargo.toml",
+    "bytemuck_derive"
+   ]
+  ]
+ ],
+ [
+  "CARGO|byteorder|1.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "byteorder"
+   ]
+  ]
+ ],
+ [
+  "CARGO|byteorder|1.5.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "byteorder"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bytes|0.4.12",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "bytes"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bytes|1.12.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "bytes"
+   ]
+  ]
+ ],
+ [
+  "CARGO|cast|0.3.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "cast"
+   ]
+  ]
+ ],
+ [
+  "CARGO|cc|1.0.99",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "cc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|cc|1.11.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "cc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|cc|1.13.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "cc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|cexpr|0.6.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "cexpr"
+   ]
+  ]
+ ],
+ [
+  "CARGO|cfg-expr|0.11.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "cfg-expr"
+   ]
+  ]
+ ],
+ [
+  "CARGO|cfg-if|0.1.10",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "cfg-if"
+   ]
+  ]
+ ],
+ [
+  "CARGO|cfg-if|1.0.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "cfg-if"
+   ]
+  ]
+ ],
+ [
+  "CARGO|cfg_aliases|0.2.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "cfg_aliases"
+   ]
+  ]
+ ],
+ [
+  "CARGO|chrono|0.4.45",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "chrono"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ciborium|0.2.2",
+  "match @commit",
+  [
+   [
+    "ciborium/Cargo.toml",
+    "ciborium"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ciborium-io|0.2.2",
+  "match @commit",
+  [
+   [
+    "ciborium-io/Cargo.toml",
+    "ciborium-io"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ciborium-ll|0.2.2",
+  "match @commit",
+  [
+   [
+    "ciborium-ll/Cargo.toml",
+    "ciborium-ll"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clang-sys|1.9.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "clang-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clap|2.34.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "clap"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clap|3.2.25",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "clap"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clap|4.6.10",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "clap"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clap|4.6.7",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "clap"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clap_builder|4.6.10",
+  "match @commit",
+  [
+   [
+    "clap_builder/Cargo.toml",
+    "clap_builder"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clap_builder|4.6.7",
+  "match @commit",
+  [
+   [
+    "clap_builder/Cargo.toml",
+    "clap_builder"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clap_derive|3.2.25",
+  "match @commit",
+  [
+   [
+    "clap_derive/Cargo.toml",
+    "clap_derive"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clap_lex|0.2.4",
+  "match @commit",
+  [
+   [
+    "clap_lex/Cargo.toml",
+    "clap_lex"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clap_lex|1.1.1",
+  "match @commit",
+  [
+   [
+    "clap_lex/Cargo.toml",
+    "clap_lex"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clap_lex|1.1.2",
+  "match @commit",
+  [
+   [
+    "clap_lex/Cargo.toml",
+    "clap_lex"
+   ]
+  ]
+ ],
+ [
+  "CARGO|cloudabi|0.0.3",
+  "match elsewhere in repo @HEAD",
+  "rust/Cargo.toml"
+ ],
+ [
+  "CARGO|color_quant|1.1.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "color_quant"
+   ]
+  ]
+ ],
+ [
+  "CARGO|colored|2.2.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "colored"
+   ]
+  ]
+ ],
+ [
+  "CARGO|compression-codecs|0.4.49",
+  "match @commit",
+  [
+   [
+    "crates/compression-codecs/Cargo.toml",
+    "compression-codecs"
+   ]
+  ]
+ ],
+ [
+  "CARGO|compression-core|0.4.34",
+  "match @commit",
+  [
+   [
+    "crates/compression-core/Cargo.toml",
+    "compression-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|concurrent-queue|2.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "concurrent-queue"
+   ]
+  ]
+ ],
+ [
+  "CARGO|console|0.15.11",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "console"
+   ]
+  ]
+ ],
+ [
+  "CARGO|console_error_panic_hook|0.1.7",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "Cargo.toml",
+    "console_error_panic_hook"
+   ]
+  ]
+ ],
+ [
+  "CARGO|const_fn|0.4.12",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "const_fn"
+   ]
+  ]
+ ],
+ [
+  "CARGO|cookie|0.16.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "cookie"
+   ]
+  ]
+ ],
+ [
+  "CARGO|cookie_store|0.16.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "cookie_store"
+   ]
+  ]
+ ],
+ [
+  "CARGO|core-foundation|0.10.1",
+  "match @commit",
+  [
+   [
+    "core-foundation/Cargo.toml",
+    "core-foundation"
+   ]
+  ]
+ ],
+ [
+  "CARGO|core-foundation|0.9.4",
+  "match @commit",
+  [
+   [
+    "core-foundation/Cargo.toml",
+    "core-foundation"
+   ]
+  ]
+ ],
+ [
+  "CARGO|core-foundation-sys|0.8.7",
+  "match @commit",
+  [
+   [
+    "core-foundation-sys/Cargo.toml",
+    "core-foundation-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|core_detect|1.0.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "core_detect"
+   ]
+  ]
+ ],
+ [
+  "CARGO|cpufeatures|0.3.1",
+  "match @commit",
+  [
+   [
+    "cpufeatures/Cargo.toml",
+    "cpufeatures"
+   ]
+  ]
+ ],
+ [
+  "CARGO|crc32fast|1.5.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "crc32fast"
+   ]
+  ]
+ ],
+ [
+  "CARGO|crc32fast|1.5.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "crc32fast"
+   ]
+  ]
+ ],
+ [
+  "CARGO|criterion|0.3.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "criterion"
+   ]
+  ]
+ ],
+ [
+  "CARGO|criterion|0.4.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "criterion"
+   ]
+  ]
+ ],
+ [
+  "CARGO|criterion|0.5.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "criterion"
+   ]
+  ]
+ ],
+ [
+  "CARGO|criterion-plot|0.4.5",
+  "match @commit",
+  [
+   [
+    "plot/Cargo.toml",
+    "criterion-plot"
+   ]
+  ]
+ ],
+ [
+  "CARGO|criterion-plot|0.5.0",
+  "match @commit",
+  [
+   [
+    "plot/Cargo.toml",
+    "criterion-plot"
+   ]
+  ]
+ ],
+ [
+  "CARGO|critical-section|1.2.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "critical-section"
+   ]
+  ]
+ ],
+ [
+  "CARGO|crossbeam-deque|0.7.4",
+  "match elsewhere in repo @commit",
+  "crossbeam-deque/Cargo.toml"
+ ],
+ [
+  "CARGO|crossbeam-deque|0.8.8",
+  "match @commit",
+  [
+   [
+    "crossbeam-deque/Cargo.toml",
+    "crossbeam-deque"
+   ]
+  ]
+ ],
+ [
+  "CARGO|crossbeam-epoch|0.8.2",
+  "match elsewhere in repo @commit",
+  "crossbeam-epoch/Cargo.toml"
+ ],
+ [
+  "CARGO|crossbeam-epoch|0.9.21",
+  "match @commit",
+  [
+   [
+    "crossbeam-epoch/Cargo.toml",
+    "crossbeam-epoch"
+   ]
+  ]
+ ],
+ [
+  "CARGO|crossbeam-queue|0.2.3",
+  "match elsewhere in repo @commit",
+  "crossbeam-queue/Cargo.toml"
+ ],
+ [
+  "CARGO|crossbeam-utils|0.7.2",
+  "match elsewhere in repo @commit",
+  "crossbeam-utils/Cargo.toml"
+ ],
+ [
+  "CARGO|crossbeam-utils|0.8.23",
+  "match @commit",
+  [
+   [
+    "crossbeam-utils/Cargo.toml",
+    "crossbeam-utils"
+   ]
+  ]
+ ],
+ [
+  "CARGO|crunchy|0.2.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "crunchy"
+   ]
+  ]
+ ],
+ [
+  "CARGO|crypto-common|0.1.7",
+  "match @commit",
+  [
+   [
+    "crypto-common/Cargo.toml",
+    "crypto-common"
+   ]
+  ]
+ ],
+ [
+  "CARGO|crypto-common|0.2.2",
+  "match @commit",
+  [
+   [
+    "crypto-common/Cargo.toml",
+    "crypto-common"
+   ]
+  ]
+ ],
+ [
+  "CARGO|csv|1.3.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "csv"
+   ]
+  ]
+ ],
+ [
+  "CARGO|csv-core|0.1.13",
+  "match @commit",
+  [
+   [
+    "csv-core/Cargo.toml",
+    "csv-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ctor|0.1.26",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "ctor/Cargo.toml",
+    "ctor"
+   ]
+  ]
+ ],
+ [
+  "CARGO|darling|0.10.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "darling"
+   ]
+  ]
+ ],
+ [
+  "CARGO|darling_core|0.10.2",
+  "match elsewhere in repo @commit",
+  "core/Cargo.toml"
+ ],
+ [
+  "CARGO|darling_macro|0.10.2",
+  "match elsewhere in repo @commit",
+  "macro/Cargo.toml"
+ ],
+ [
+  "CARGO|data-encoding|2.11.1",
+  "match @commit",
+  [
+   [
+    "lib/Cargo.toml",
+    "data-encoding"
+   ]
+  ]
+ ],
+ [
+  "CARGO|dav1d|0.6.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "dav1d"
+   ]
+  ]
+ ],
+ [
+  "CARGO|dav1d-sys|0.3.5",
+  "match @commit",
+  [
+   [
+    "dav1d-sys/Cargo.toml",
+    "dav1d-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|dcv-color-primitives|0.4.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "dcv-color-primitives"
+   ]
+  ]
+ ],
+ [
+  "CARGO|defmt|1.2.0",
+  "match @commit",
+  [
+   [
+    "defmt/Cargo.toml",
+    "defmt"
+   ]
+  ]
+ ],
+ [
+  "CARGO|defmt-macros|1.2.0",
+  "match @commit",
+  [
+   [
+    "macros/Cargo.toml",
+    "defmt-macros"
+   ]
+  ]
+ ],
+ [
+  "CARGO|defmt-parser|1.1.0",
+  "match @commit",
+  [
+   [
+    "parser/Cargo.toml",
+    "defmt-parser"
+   ]
+  ]
+ ],
+ [
+  "CARGO|deranged|0.3.11",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "deranged"
+   ]
+  ]
+ ],
+ [
+  "CARGO|derive-new|0.5.9",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "derive-new"
+   ]
+  ]
+ ],
+ [
+  "CARGO|derive_arbitrary|1.5.0",
+  "match @commit",
+  [
+   [
+    "derive/Cargo.toml",
+    "derive_arbitrary"
+   ]
+  ]
+ ],
+ [
+  "CARGO|derive_builder|0.9.0",
+  "match elsewhere in repo @commit",
+  "derive_builder/Cargo.toml"
+ ],
+ [
+  "CARGO|derive_builder_core|0.9.0",
+  "match elsewhere in repo @commit",
+  "derive_builder_core/Cargo.toml"
+ ],
+ [
+  "CARGO|difference|2.0.0",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "difference"
+   ]
+  ]
+ ],
+ [
+  "CARGO|digest|0.10.7",
+  "match @commit",
+  [
+   [
+    "digest/Cargo.toml",
+    "digest"
+   ]
+  ]
+ ],
+ [
+  "CARGO|digest|0.11.3",
+  "match @commit",
+  [
+   [
+    "digest/Cargo.toml",
+    "digest"
+   ]
+  ]
+ ],
+ [
+  "CARGO|dirs-sys|0.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "dirs-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|discard|1.0.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "discard"
+   ]
+  ]
+ ],
+ [
+  "CARGO|dissimilar|1.0.11",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "dissimilar"
+   ]
+  ]
+ ],
+ [
+  "CARGO|doc-comment|0.3.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "doc-comment"
+   ]
+  ]
+ ],
+ [
+  "CARGO|either|1.19.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "either"
+   ]
+  ]
+ ],
+ [
+  "CARGO|encode_unicode|1.0.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "encode_unicode"
+   ]
+  ]
+ ],
+ [
+  "CARGO|encoding_rs|0.8.44",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "encoding_rs"
+   ]
+  ]
+ ],
+ [
+  "CARGO|enum-as-inner|0.6.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "enum-as-inner"
+   ]
+  ]
+ ],
+ [
+  "CARGO|env_filter|1.0.1",
+  "match @commit",
+  [
+   [
+    "crates/env_filter/Cargo.toml",
+    "env_filter"
+   ]
+  ]
+ ],
+ [
+  "CARGO|env_logger|0.11.10",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "env_logger"
+   ]
+  ]
+ ],
+ [
+  "CARGO|env_logger|0.8.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "env_logger"
+   ]
+  ]
+ ],
+ [
+  "CARGO|env_logger|0.9.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "env_logger"
+   ]
+  ]
+ ],
+ [
+  "CARGO|equator|0.4.2",
+  "match @commit",
+  [
+   [
+    "equator/Cargo.toml",
+    "equator"
+   ]
+  ]
+ ],
+ [
+  "CARGO|equator-macro|0.4.2",
+  "match @commit",
+  [
+   [
+    "equator-macro/Cargo.toml",
+    "equator-macro"
+   ]
+  ]
+ ],
+ [
+  "CARGO|equivalent|1.0.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "equivalent"
+   ]
+  ]
+ ],
+ [
+  "CARGO|errno|0.3.14",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "errno"
+   ]
+  ]
+ ],
+ [
+  "CARGO|errno|0.3.15",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "errno"
+   ]
+  ]
+ ],
+ [
+  "CARGO|event-listener|2.5.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "event-listener"
+   ]
+  ]
+ ],
+ [
+  "CARGO|event-listener|5.4.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "event-listener"
+   ]
+  ]
+ ],
+ [
+  "CARGO|event-listener-strategy|0.5.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "event-listener-strategy"
+   ]
+  ]
+ ],
+ [
+  "CARGO|exr|1.74.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "exr"
+   ]
+  ]
+ ],
+ [
+  "CARGO|failure_derive|0.1.8",
+  "match elsewhere in repo @HEAD (published commit not in repo)",
+  "failure_derive/Cargo.toml"
+ ],
+ [
+  "CARGO|fallible_collections|0.4.9",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "fallible_collections"
+   ]
+  ]
+ ],
+ [
+  "CARGO|faster-hex|0.5.0",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "faster-hex"
+   ]
+  ]
+ ],
+ [
+  "CARGO|fastrand|1.9.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "fastrand"
+   ]
+  ]
+ ],
+ [
+  "CARGO|fastrand|2.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "fastrand"
+   ]
+  ]
+ ],
+ [
+  "CARGO|fdeflate|0.3.7",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "fdeflate"
+   ]
+  ]
+ ],
+ [
+  "CARGO|filetime|0.2.29",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "filetime"
+   ]
+  ]
+ ],
+ [
+  "CARGO|find-msvc-tools|0.1.15",
+  "match @commit",
+  [
+   [
+    "find-msvc-tools/Cargo.toml",
+    "find-msvc-tools"
+   ]
+  ]
+ ],
+ [
+  "CARGO|find-msvc-tools|0.1.17",
+  "match @commit",
+  [
+   [
+    "find-msvc-tools/Cargo.toml",
+    "find-msvc-tools"
+   ]
+  ]
+ ],
+ [
+  "CARGO|flate2|1.1.11",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "flate2"
+   ]
+  ]
+ ],
+ [
+  "CARGO|fnv|1.0.7",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "fnv"
+   ]
+  ]
+ ],
+ [
+  "CARGO|foreign-types|0.3.2",
+  "match elsewhere in repo @HEAD",
+  "foreign-types/Cargo.toml"
+ ],
+ [
+  "CARGO|foreign-types-shared|0.1.1",
+  "match elsewhere in repo @HEAD",
+  "foreign-types-shared/Cargo.toml"
+ ],
+ [
+  "CARGO|form_urlencoded|1.2.2",
+  "match @commit",
+  [
+   [
+    "form_urlencoded/Cargo.toml",
+    "form_urlencoded"
+   ]
+  ]
+ ],
+ [
+  "CARGO|form_urlencoded|1.2.3",
+  "match @commit",
+  [
+   [
+    "form_urlencoded/Cargo.toml",
+    "form_urlencoded"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures|0.1.31",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "futures"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures|0.3.34",
+  "match @commit",
+  [
+   [
+    "futures/Cargo.toml",
+    "futures"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures-channel|0.2.1",
+  "match elsewhere in repo @HEAD",
+  "futures-channel/Cargo.toml"
+ ],
+ [
+  "CARGO|futures-channel|0.3.34",
+  "match @commit",
+  [
+   [
+    "futures-channel/Cargo.toml",
+    "futures-channel"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures-core|0.2.1",
+  "match elsewhere in repo @HEAD",
+  "futures-core/Cargo.toml"
+ ],
+ [
+  "CARGO|futures-core|0.3.34",
+  "match @commit",
+  [
+   [
+    "futures-core/Cargo.toml",
+    "futures-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures-executor|0.3.34",
+  "match @commit",
+  [
+   [
+    "futures-executor/Cargo.toml",
+    "futures-executor"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures-io|0.2.1",
+  "match elsewhere in repo @HEAD",
+  "futures-io/Cargo.toml"
+ ],
+ [
+  "CARGO|futures-io|0.3.34",
+  "match @commit",
+  [
+   [
+    "futures-io/Cargo.toml",
+    "futures-io"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures-lite|1.13.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "futures-lite"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures-lite|2.6.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "futures-lite"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures-lite|2.7.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "futures-lite"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures-macro|0.3.34",
+  "match @commit",
+  [
+   [
+    "futures-macro/Cargo.toml",
+    "futures-macro"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures-sink|0.2.1",
+  "match elsewhere in repo @HEAD",
+  "futures-sink/Cargo.toml"
+ ],
+ [
+  "CARGO|futures-sink|0.3.34",
+  "match @commit",
+  [
+   [
+    "futures-sink/Cargo.toml",
+    "futures-sink"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures-task|0.3.34",
+  "match @commit",
+  [
+   [
+    "futures-task/Cargo.toml",
+    "futures-task"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures-timer|3.0.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "futures-timer"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures-util|0.3.34",
+  "match @commit",
+  [
+   [
+    "futures-util/Cargo.toml",
+    "futures-util"
+   ]
+  ]
+ ],
+ [
+  "CARGO|generic-array|0.14.7",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "generic-array"
+   ]
+  ]
+ ],
+ [
+  "CARGO|getrandom|0.1.16",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "getrandom"
+   ]
+  ]
+ ],
+ [
+  "CARGO|getrandom|0.2.17",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "getrandom"
+   ]
+  ]
+ ],
+ [
+  "CARGO|getrandom|0.3.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "getrandom"
+   ]
+  ]
+ ],
+ [
+  "CARGO|getrandom|0.4.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "getrandom"
+   ]
+  ]
+ ],
+ [
+  "CARGO|getrandom|0.4.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "getrandom"
+   ]
+  ]
+ ],
+ [
+  "CARGO|gif|0.12.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "gif"
+   ]
+  ]
+ ],
+ [
+  "CARGO|gimli|0.34.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "gimli"
+   ]
+  ]
+ ],
+ [
+  "CARGO|glob|0.3.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "glob"
+   ]
+  ]
+ ],
+ [
+  "CARGO|gloo-timers|0.3.0",
+  "match @commit",
+  [
+   [
+    "crates/timers/Cargo.toml",
+    "gloo-timers"
+   ]
+  ]
+ ],
+ [
+  "CARGO|h2|0.3.27",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "h2"
+   ]
+  ]
+ ],
+ [
+  "CARGO|h2|0.4.21",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "h2"
+   ]
+  ]
+ ],
+ [
+  "CARGO|h3|0.0.3",
+  "match @commit",
+  [
+   [
+    "h3/Cargo.toml",
+    "h3"
+   ]
+  ]
+ ],
+ [
+  "CARGO|h3-quinn|0.0.4",
+  "match @commit",
+  [
+   [
+    "h3-quinn/Cargo.toml",
+    "h3-quinn"
+   ]
+  ]
+ ],
+ [
+  "CARGO|half|1.8.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "half"
+   ]
+  ]
+ ],
+ [
+  "CARGO|half|2.7.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "half"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hashbrown|0.12.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "hashbrown"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hashbrown|0.13.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "hashbrown"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hashbrown|0.17.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "hashbrown"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hashbrown|0.17.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "hashbrown"
+   ]
+  ]
+ ],
+ [
+  "CARGO|heck|0.3.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "heck"
+   ]
+  ]
+ ],
+ [
+  "CARGO|heck|0.4.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "heck"
+   ]
+  ]
+ ],
+ [
+  "CARGO|heck|0.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "heck"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hermit-abi|0.1.19",
+  "match elsewhere in repo @commit",
+  "hermit-abi/Cargo.toml"
+ ],
+ [
+  "CARGO|hermit-abi|0.3.9",
+  "match @commit",
+  [
+   [
+    "hermit-abi/Cargo.toml",
+    "hermit-abi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hermit-abi|0.5.3",
+  "match @commit",
+  [
+   [
+    "hermit-abi/Cargo.toml",
+    "hermit-abi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hex-literal|1.1.0",
+  "match @commit",
+  [
+   [
+    "hex-literal/Cargo.toml",
+    "hex-literal"
+   ]
+  ]
+ ],
+ [
+  "CARGO|home|0.5.12",
+  "match @commit",
+  [
+   [
+    "crates/home/Cargo.toml",
+    "home"
+   ]
+  ]
+ ],
+ [
+  "CARGO|http|0.2.12",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "http"
+   ]
+  ]
+ ],
+ [
+  "CARGO|http|1.6.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "http"
+   ]
+  ]
+ ],
+ [
+  "CARGO|http-body|0.4.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "http-body"
+   ]
+  ]
+ ],
+ [
+  "CARGO|http-body|1.1.0",
+  "match @commit",
+  [
+   [
+    "http-body/Cargo.toml",
+    "http-body"
+   ]
+  ]
+ ],
+ [
+  "CARGO|http-body-util|0.1.5",
+  "match @commit",
+  [
+   [
+    "http-body-util/Cargo.toml",
+    "http-body-util"
+   ]
+  ]
+ ],
+ [
+  "CARGO|httparse|1.10.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "httparse"
+   ]
+  ]
+ ],
+ [
+  "CARGO|httpdate|1.0.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "httpdate"
+   ]
+  ]
+ ],
+ [
+  "CARGO|humantime|2.4.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "humantime"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hybrid-array|0.4.15",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "hybrid-array"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hyper|0.14.32",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "hyper"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hyper-rustls|0.24.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "hyper-rustls"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hyper-tls|0.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "hyper-tls"
+   ]
+  ]
+ ],
+ [
+  "CARGO|iana-time-zone|0.1.65",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "iana-time-zone"
+   ]
+  ]
+ ],
+ [
+  "CARGO|iana-time-zone-haiku|0.1.2",
+  "match @commit",
+  [
+   [
+    "haiku/Cargo.toml",
+    "iana-time-zone-haiku"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ident_case|1.0.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ident_case"
+   ]
+  ]
+ ],
+ [
+  "CARGO|idna|0.2.3",
+  "match elsewhere in repo @commit",
+  "idna/Cargo.toml"
+ ],
+ [
+  "CARGO|idna|0.4.0",
+  "match @commit",
+  [
+   [
+    "idna/Cargo.toml",
+    "idna"
+   ]
+  ]
+ ],
+ [
+  "CARGO|idna|1.1.0",
+  "match @commit",
+  [
+   [
+    "idna/Cargo.toml",
+    "idna"
+   ]
+  ]
+ ],
+ [
+  "CARGO|idna_adapter|1.1.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "idna_adapter"
+   ]
+  ]
+ ],
+ [
+  "CARGO|idna_mapping|1.1.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "idna_mapping"
+   ]
+  ]
+ ],
+ [
+  "CARGO|imgref|1.12.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "imgref"
+   ]
+  ]
+ ],
+ [
+  "CARGO|indexmap|1.9.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "indexmap"
+   ]
+  ]
+ ],
+ [
+  "CARGO|indexmap|2.14.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "indexmap"
+   ]
+  ]
+ ],
+ [
+  "CARGO|indoc|2.0.8",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "indoc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|insta|1.46.3",
+  "match @commit",
+  [
+   [
+    "insta/Cargo.toml",
+    "insta"
+   ]
+  ]
+ ],
+ [
+  "CARGO|instant|0.1.13",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "instant"
+   ]
+  ]
+ ],
+ [
+  "CARGO|interpolate_name|0.2.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "interpolate_name"
+   ]
+  ]
+ ],
+ [
+  "CARGO|io-lifetimes|1.0.11",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "io-lifetimes"
+   ]
+  ]
+ ],
+ [
+  "CARGO|iovec|0.1.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "iovec"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ipconfig|0.3.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ipconfig"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ipnet|2.12.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ipnet"
+   ]
+  ]
+ ],
+ [
+  "CARGO|is-terminal|0.4.17",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "is-terminal"
+   ]
+  ]
+ ],
+ [
+  "CARGO|itertools|0.10.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "itertools"
+   ]
+  ]
+ ],
+ [
+  "CARGO|itertools|0.12.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "itertools"
+   ]
+  ]
+ ],
+ [
+  "CARGO|itoa|1.0.19",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "itoa"
+   ]
+  ]
+ ],
+ [
+  "CARGO|jobserver|0.1.35",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "jobserver"
+   ]
+  ]
+ ],
+ [
+  "CARGO|jpeg-decoder|0.3.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "jpeg-decoder"
+   ]
+  ]
+ ],
+ [
+  "CARGO|js-sys|0.3.107",
+  "match @commit",
+  [
+   [
+    "crates/js-sys/Cargo.toml",
+    "js-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|js-sys|0.3.91",
+  "match @commit",
+  [
+   [
+    "crates/js-sys/Cargo.toml",
+    "js-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|kernel32-sys|0.2.2",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "winapi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|kv-log-macro|1.0.7",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "kv-log-macro"
+   ]
+  ]
+ ],
+ [
+  "CARGO|lazy_static|1.5.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "lazy_static"
+   ]
+  ]
+ ],
+ [
+  "CARGO|lazycell|1.3.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "lazycell"
+   ]
+  ]
+ ],
+ [
+  "CARGO|lebe|0.5.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "lebe"
+   ]
+  ]
+ ],
+ [
+  "CARGO|libc|0.2.191",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "libc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|libflate|1.4.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "libflate"
+   ]
+  ]
+ ],
+ [
+  "CARGO|libflate_lz77|1.2.0",
+  "match @commit",
+  [
+   [
+    "libflate_lz77/Cargo.toml",
+    "libflate_lz77"
+   ]
+  ]
+ ],
+ [
+  "CARGO|libfuzzer-sys|0.4.13",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "libfuzzer-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|libloading|0.8.9",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "libloading"
+   ]
+  ]
+ ],
+ [
+  "CARGO|libm|0.2.16",
+  "match @commit",
+  [
+   [
+    "libm/Cargo.toml",
+    "libm"
+   ]
+  ]
+ ],
+ [
+  "CARGO|libwebp-sys|0.9.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "libwebp-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|linked-hash-map|0.5.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "linked-hash-map"
+   ]
+  ]
+ ],
+ [
+  "CARGO|linux-raw-sys|0.12.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "linux-raw-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|linux-raw-sys|0.3.8",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "linux-raw-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|linux-raw-sys|0.4.15",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "linux-raw-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|lock_api|0.3.4",
+  "match elsewhere in repo @commit",
+  "lock_api/Cargo.toml"
+ ],
+ [
+  "CARGO|lock_api|0.4.14",
+  "match @commit",
+  [
+   [
+    "lock_api/Cargo.toml",
+    "lock_api"
+   ]
+  ]
+ ],
+ [
+  "CARGO|log|0.4.35",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "log"
+   ]
+  ]
+ ],
+ [
+  "CARGO|lru-cache|0.1.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "lru-cache"
+   ]
+  ]
+ ],
+ [
+  "CARGO|matchers|0.1.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "matchers"
+   ]
+  ]
+ ],
+ [
+  "CARGO|matches|0.1.10",
+  "match @commit",
+  [
+   [
+    "matches/Cargo.toml",
+    "matches"
+   ]
+  ]
+ ],
+ [
+  "CARGO|maybe-rayon|0.1.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "maybe-rayon"
+   ]
+  ]
+ ],
+ [
+  "CARGO|maybe-uninit|2.0.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "maybe-uninit"
+   ]
+  ]
+ ],
+ [
+  "CARGO|md-5|0.10.6",
+  "match @commit",
+  [
+   [
+    "md5/Cargo.toml",
+    "md-5"
+   ]
+  ]
+ ],
+ [
+  "CARGO|memchr|2.8.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "memchr"
+   ]
+  ]
+ ],
+ [
+  "CARGO|memchr|2.8.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "memchr"
+   ]
+  ]
+ ],
+ [
+  "CARGO|memoffset|0.5.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "memoffset"
+   ]
+  ]
+ ],
+ [
+  "CARGO|mime|0.3.18",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "mime"
+   ]
+  ]
+ ],
+ [
+  "CARGO|mime_guess|2.0.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "mime_guess"
+   ]
+  ]
+ ],
+ [
+  "CARGO|minicov|0.3.9",
+  "match @commit",
+  [
+   [
+    "minicov/Cargo.toml",
+    "minicov"
+   ]
+  ]
+ ],
+ [
+  "CARGO|minimal-lexical|0.2.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "minimal-lexical"
+   ]
+  ]
+ ],
+ [
+  "CARGO|miniz_oxide|0.8.9",
+  "match @commit",
+  [
+   [
+    "miniz_oxide/Cargo.toml",
+    "miniz_oxide"
+   ]
+  ]
+ ],
+ [
+  "CARGO|miniz_oxide|0.9.1",
+  "match @commit",
+  [
+   [
+    "miniz_oxide/Cargo.toml",
+    "miniz_oxide"
+   ]
+  ]
+ ],
+ [
+  "CARGO|mio|0.6.23",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "mio"
+   ]
+  ]
+ ],
+ [
+  "CARGO|mio|1.2.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "mio"
+   ]
+  ]
+ ],
+ [
+  "CARGO|mio-uds|0.6.8",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "mio-uds"
+   ]
+  ]
+ ],
+ [
+  "CARGO|miow|0.2.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "miow"
+   ]
+  ]
+ ],
+ [
+  "CARGO|mp4parse|0.17.0",
+  "match @commit",
+  [
+   [
+    "mp4parse/Cargo.toml",
+    "mp4parse"
+   ]
+  ]
+ ],
+ [
+  "CARGO|multiversion_no_op|1.0.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "multiversion_no_op"
+   ]
+  ]
+ ],
+ [
+  "CARGO|native-tls|0.2.18",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "native-tls"
+   ]
+  ]
+ ],
+ [
+  "CARGO|net2|0.2.39",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "net2"
+   ]
+  ]
+ ],
+ [
+  "CARGO|new_debug_unreachable|1.0.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "new_debug_unreachable"
+   ]
+  ]
+ ],
+ [
+  "CARGO|nom|7.1.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "nom"
+   ]
+  ]
+ ],
+ [
+  "CARGO|nom|8.0.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "nom"
+   ]
+  ]
+ ],
+ [
+  "CARGO|noop_proc_macro|0.3.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "noop_proc_macro"
+   ]
+  ]
+ ],
+ [
+  "CARGO|nu-ansi-term|0.46.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "nu-ansi-term"
+   ]
+  ]
+ ],
+ [
+  "CARGO|nu-ansi-term|0.50.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "nu-ansi-term"
+   ]
+  ]
+ ],
+ [
+  "CARGO|num-bigint|0.4.8",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "num-bigint"
+   ]
+  ]
+ ],
+ [
+  "CARGO|num-complex|0.4.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "num-complex"
+   ]
+  ]
+ ],
+ [
+  "CARGO|num-conv|0.1.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "num-conv"
+   ]
+  ]
+ ],
+ [
+  "CARGO|num-derive|0.4.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "num-derive"
+   ]
+  ]
+ ],
+ [
+  "CARGO|num-integer|0.1.47",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "num-integer"
+   ]
+  ]
+ ],
+ [
+  "CARGO|num-rational|0.4.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "num-rational"
+   ]
+  ]
+ ],
+ [
+  "CARGO|num-traits|0.2.19",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "num-traits"
+   ]
+  ]
+ ],
+ [
+  "CARGO|num_cpus|1.17.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "num_cpus"
+   ]
+  ]
+ ],
+ [
+  "CARGO|num_threads|0.1.8",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "num_threads"
+   ]
+  ]
+ ],
+ [
+  "CARGO|object|0.39.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "object"
+   ]
+  ]
+ ],
+ [
+  "CARGO|object|0.40.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "object"
+   ]
+  ]
+ ],
+ [
+  "CARGO|once_cell|1.21.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "once_cell"
+   ]
+  ]
+ ],
+ [
+  "CARGO|openssl|0.10.82",
+  "match @commit",
+  [
+   [
+    "openssl/Cargo.toml",
+    "openssl"
+   ]
+  ]
+ ],
+ [
+  "CARGO|openssl-probe|0.1.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "openssl-probe"
+   ]
+  ]
+ ],
+ [
+  "CARGO|openssl-probe|0.2.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "openssl-probe"
+   ]
+  ]
+ ],
+ [
+  "CARGO|openssl-sys|0.9.118",
+  "match @commit",
+  [
+   [
+    "openssl-sys/Cargo.toml",
+    "openssl-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|option-ext|0.2.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "option-ext"
+   ]
+  ]
+ ],
+ [
+  "CARGO|os_str_bytes|6.6.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "os_str_bytes"
+   ]
+  ]
+ ],
+ [
+  "CARGO|output_vt100|0.1.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "output_vt100"
+   ]
+  ]
+ ],
+ [
+  "CARGO|overload|0.1.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "overload"
+   ]
+  ]
+ ],
+ [
+  "CARGO|parking|2.2.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "parking"
+   ]
+  ]
+ ],
+ [
+  "CARGO|parking_lot|0.12.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "parking_lot"
+   ]
+  ]
+ ],
+ [
+  "CARGO|parking_lot|0.9.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "parking_lot"
+   ]
+  ]
+ ],
+ [
+  "CARGO|parking_lot_core|0.6.3",
+  "match @commit",
+  [
+   [
+    "core/Cargo.toml",
+    "parking_lot_core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|parking_lot_core|0.9.12",
+  "match @commit",
+  [
+   [
+    "core/Cargo.toml",
+    "parking_lot_core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|paste|1.0.15",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "paste"
+   ]
+  ]
+ ],
+ [
+  "CARGO|paw|1.0.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "paw"
+   ]
+  ]
+ ],
+ [
+  "CARGO|paw-attributes|1.0.2",
+  "match elsewhere in repo @HEAD (published commit not in repo)",
+  "paw-attributes/Cargo.toml"
+ ],
+ [
+  "CARGO|paw-raw|1.0.0",
+  "match elsewhere in repo @commit",
+  "paw-raw/Cargo.toml"
+ ],
+ [
+  "CARGO|peeking_take_while|0.1.2",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "peeking_take_while"
+   ]
+  ]
+ ],
+ [
+  "CARGO|percent-encoding|2.3.2",
+  "match @commit",
+  [
+   [
+    "percent_encoding/Cargo.toml",
+    "percent-encoding"
+   ]
+  ]
+ ],
+ [
+  "CARGO|permutohedron|0.2.4",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "permutohedron"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pin-project|1.1.13",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "pin-project"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pin-project-internal|1.1.13",
+  "match @commit",
+  [
+   [
+    "pin-project-internal/Cargo.toml",
+    "pin-project-internal"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pin-project-lite|0.2.17",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "pin-project-lite"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pin-project-lite|0.2.19",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "pin-project-lite"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pin-utils|0.1.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "pin-utils"
+   ]
+  ]
+ ],
+ [
+  "CARGO|piper|0.2.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "piper"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pkg-config|0.3.34",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "pkg-config"
+   ]
+  ]
+ ],
+ [
+  "CARGO|plotters|0.3.7",
+  "match @commit",
+  [
+   [
+    "plotters/Cargo.toml",
+    "plotters"
+   ]
+  ]
+ ],
+ [
+  "CARGO|plotters-backend|0.3.7",
+  "match @commit",
+  [
+   [
+    "plotters-backend/Cargo.toml",
+    "plotters-backend"
+   ]
+  ]
+ ],
+ [
+  "CARGO|plotters-svg|0.3.7",
+  "match @commit",
+  [
+   [
+    "plotters-svg/Cargo.toml",
+    "plotters-svg"
+   ]
+  ]
+ ],
+ [
+  "CARGO|png|0.17.16",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "png"
+   ]
+  ]
+ ],
+ [
+  "CARGO|polling|2.8.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "polling"
+   ]
+  ]
+ ],
+ [
+  "CARGO|polling|3.4.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "polling"
+   ]
+  ]
+ ],
+ [
+  "CARGO|portable-atomic|1.15.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "portable-atomic"
+   ]
+  ]
+ ],
+ [
+  "CARGO|powerfmt|0.2.1",
+  "match @commit",
+  [
+   [
+    "powerfmt/Cargo.toml",
+    "powerfmt"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ppv-lite86|0.2.21",
+  "match @commit",
+  [
+   [
+    "utils-simd/ppv-lite86/Cargo.toml",
+    "ppv-lite86"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pretty_assertions|0.6.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "pretty_assertions"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pretty_env_logger|0.6.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "pretty_env_logger"
+   ]
+  ]
+ ],
+ [
+  "CARGO|proc-macro-crate|3.2.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "proc-macro-crate"
+   ]
+  ]
+ ],
+ [
+  "CARGO|proc-macro-hack|0.5.20+deprecated",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "proc-macro-hack"
+   ]
+  ]
+ ],
+ [
+  "CARGO|proc-macro2|1.0.107",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "proc-macro2"
+   ]
+  ]
+ ],
+ [
+  "CARGO|profiling|1.0.18",
+  "match @commit",
+  [
+   [
+    "profiling/Cargo.toml",
+    "profiling"
+   ]
+  ]
+ ],
+ [
+  "CARGO|profiling-procmacros|1.0.18",
+  "match @commit",
+  [
+   [
+    "profiling-procmacros/Cargo.toml",
+    "profiling-procmacros"
+   ]
+  ]
+ ],
+ [
+  "CARGO|psl-types|2.0.11",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "psl-types"
+   ]
+  ]
+ ],
+ [
+  "CARGO|psm|0.1.32",
+  "match @commit",
+  [
+   [
+    "psm/Cargo.toml",
+    "psm"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ptr_meta|0.1.4",
+  "match elsewhere in repo @commit",
+  "ptr_meta/Cargo.toml"
+ ],
+ [
+  "CARGO|ptr_meta_derive|0.1.4",
+  "match elsewhere in repo @commit",
+  "ptr_meta_derive/Cargo.toml"
+ ],
+ [
+  "CARGO|publicsuffix|2.3.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "publicsuffix"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pulldown-cmark|0.9.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "pulldown-cmark"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pulp|0.22.3",
+  "match @commit",
+  [
+   [
+    "pulp/Cargo.toml",
+    "pulp"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pulp-wasm-simd-flag|0.1.1",
+  "match @commit",
+  [
+   [
+    "pulp-wasm-simd-flag/Cargo.toml",
+    "pulp-wasm-simd-flag"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pure-rust-locales|0.8.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "pure-rust-locales"
+   ]
+  ]
+ ],
+ [
+  "CARGO|qoi|0.4.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "qoi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|quick-error|2.0.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "quick-error"
+   ]
+  ]
+ ],
+ [
+  "CARGO|quickcheck|0.9.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "quickcheck"
+   ]
+  ]
+ ],
+ [
+  "CARGO|quickcheck|1.0.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "quickcheck"
+   ]
+  ]
+ ],
+ [
+  "CARGO|quickcheck_macros|1.2.0",
+  "match @commit",
+  [
+   [
+    "quickcheck_macros/Cargo.toml",
+    "quickcheck_macros"
+   ]
+  ]
+ ],
+ [
+  "CARGO|quinn|0.10.2",
+  "match @commit",
+  [
+   [
+    "quinn/Cargo.toml",
+    "quinn"
+   ]
+  ]
+ ],
+ [
+  "CARGO|quinn-proto|0.10.6",
+  "match @commit",
+  [
+   [
+    "quinn-proto/Cargo.toml",
+    "quinn-proto"
+   ]
+  ]
+ ],
+ [
+  "CARGO|quinn-udp|0.4.1",
+  "match @commit",
+  [
+   [
+    "quinn-udp/Cargo.toml",
+    "quinn-udp"
+   ]
+  ]
+ ],
+ [
+  "CARGO|quote|1.0.47",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "quote"
+   ]
+  ]
+ ],
+ [
+  "CARGO|r-efi|5.3.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "r-efi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|r-efi|6.0.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "r-efi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|r-efi|7.2.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "r-efi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rand|0.7.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rand"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rand|0.8.8",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rand"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rand|0.9.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rand"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rand_chacha|0.2.2",
+  "match elsewhere in repo @commit",
+  "rand_chacha/Cargo.toml"
+ ],
+ [
+  "CARGO|rand_chacha|0.3.1",
+  "match elsewhere in repo @commit",
+  "rand_chacha/Cargo.toml"
+ ],
+ [
+  "CARGO|rand_core|0.5.1",
+  "match elsewhere in repo @commit",
+  "rand_core/Cargo.toml"
+ ],
+ [
+  "CARGO|rand_core|0.6.4",
+  "match @commit",
+  [
+   [
+    "rand_core/Cargo.toml",
+    "rand_core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rand_core|0.9.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rand_core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rand_hc|0.2.0",
+  "match elsewhere in repo @HEAD (published commit not in repo)",
+  "rand_hc/Cargo.toml"
+ ],
+ [
+  "CARGO|rand_pcg|0.3.1",
+  "match elsewhere in repo @HEAD (published commit not in repo)",
+  "rand_pcg/Cargo.toml"
+ ],
+ [
+  "CARGO|rand_xorshift|0.4.0",
+  "match @commit",
+  [
+   [
+    "rand_xorshift/Cargo.toml",
+    "rand_xorshift"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rav1e|0.7.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rav1e"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ravif|0.11.20",
+  "match @commit",
+  [
+   [
+    "ravif/Cargo.toml",
+    "ravif"
+   ]
+  ]
+ ],
+ [
+  "CARGO|raw-cpuid|11.6.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "raw-cpuid"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rayon|1.12.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rayon"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rayon-core|1.13.0",
+  "match @commit",
+  [
+   [
+    "rayon-core/Cargo.toml",
+    "rayon-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|reborrow|0.5.5",
+  "match @commit",
+  [
+   [
+    "reborrow/Cargo.toml",
+    "reborrow"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ref-cast|1.0.27",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ref-cast"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ref-cast-impl|1.0.27",
+  "match @commit",
+  [
+   [
+    "derive/Cargo.toml",
+    "ref-cast-impl"
+   ]
+  ]
+ ],
+ [
+  "CARGO|regex|1.8.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "regex"
+   ]
+  ]
+ ],
+ [
+  "CARGO|regex-automata|0.1.10",
+  "match elsewhere in repo @HEAD (published commit not in repo)",
+  "regex-automata/Cargo.toml"
+ ],
+ [
+  "CARGO|regex-syntax|0.6.29",
+  "match @commit",
+  [
+   [
+    "regex-syntax/Cargo.toml",
+    "regex-syntax"
+   ]
+  ]
+ ],
+ [
+  "CARGO|regex-syntax|0.7.5",
+  "match @commit",
+  [
+   [
+    "regex-syntax/Cargo.toml",
+    "regex-syntax"
+   ]
+  ]
+ ],
+ [
+  "CARGO|relative-path|1.9.3",
+  "match @commit",
+  [
+   [
+    "relative-path/Cargo.toml",
+    "relative-path"
+   ]
+  ]
+ ],
+ [
+  "CARGO|resolv-conf|0.7.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "resolv-conf"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rgb|0.8.53",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rgb"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ring|0.16.20",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "ring"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ring|0.17.14",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ring"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rkyv|0.7.46",
+  "match @commit",
+  [
+   [
+    "rkyv/Cargo.toml",
+    "rkyv"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rkyv_derive|0.7.46",
+  "match @commit",
+  [
+   [
+    "rkyv_derive/Cargo.toml",
+    "rkyv_derive"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rle-decode-fast|1.0.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rle-decode-fast"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rspec|1.0.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rspec"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rstest|0.13.0",
+  "match @commit",
+  [
+   [
+    "rstest/Cargo.toml",
+    "rstest"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rstest|0.18.2",
+  "match @commit",
+  [
+   [
+    "rstest/Cargo.toml",
+    "rstest"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rstest_macros|0.13.0",
+  "match @commit",
+  [
+   [
+    "rstest_macros/Cargo.toml",
+    "rstest_macros"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rstest_macros|0.18.2",
+  "match @commit",
+  [
+   [
+    "rstest_macros/Cargo.toml",
+    "rstest_macros"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rstest_reuse|0.6.0",
+  "match @commit",
+  [
+   [
+    "rstest_reuse/Cargo.toml",
+    "rstest_reuse"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustc-demangle|0.1.28",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rustc-demangle"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustc-hash|1.1.0",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "Cargo.toml",
+    "rustc-hash"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustc-hex|2.1.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rustc-hex"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustc-std-workspace-core|1.0.1",
+  "match @commit",
+  [
+   [
+    "src/rustc-std-workspace/rustc-std-workspace-core/Cargo.toml",
+    "rustc-std-workspace-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustc_version|0.2.3",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "rustc_version"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustc_version|0.4.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rustc_version"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustix|0.37.28",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rustix"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustix|0.38.10",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rustix"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustix|1.1.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rustix"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustls|0.21.12",
+  "match @commit",
+  [
+   [
+    "rustls/Cargo.toml",
+    "rustls"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustls-native-certs|0.6.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rustls-native-certs"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustls-pemfile|1.0.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rustls-pemfile"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustls-webpki|0.101.7",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rustls-webpki"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustversion|1.0.23",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rustversion"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ryu|1.0.23",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ryu"
+   ]
+  ]
+ ],
+ [
+  "CARGO|same-file|1.0.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "same-file"
+   ]
+  ]
+ ],
+ [
+  "CARGO|schannel|0.1.31",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "schannel"
+   ]
+  ]
+ ],
+ [
+  "CARGO|scoped-tls|1.0.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "scoped-tls"
+   ]
+  ]
+ ],
+ [
+  "CARGO|scopeguard|1.2.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "scopeguard"
+   ]
+  ]
+ ],
+ [
+  "CARGO|sct|0.7.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "sct"
+   ]
+  ]
+ ],
+ [
+  "CARGO|security-framework|2.11.1",
+  "match @commit",
+  [
+   [
+    "security-framework/Cargo.toml",
+    "security-framework"
+   ]
+  ]
+ ],
+ [
+  "CARGO|security-framework|3.7.0",
+  "match @commit",
+  [
+   [
+    "security-framework/Cargo.toml",
+    "security-framework"
+   ]
+  ]
+ ],
+ [
+  "CARGO|security-framework-sys|2.17.0",
+  "match @commit",
+  [
+   [
+    "security-framework-sys/Cargo.toml",
+    "security-framework-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|semver|0.9.0",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "semver"
+   ]
+  ]
+ ],
+ [
+  "CARGO|semver|1.0.28",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "semver"
+   ]
+  ]
+ ],
+ [
+  "CARGO|semver-parser|0.7.0",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "semver-parser"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serde|1.0.195",
+  "match @commit",
+  [
+   [
+    "serde/Cargo.toml",
+    "serde"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serde|1.0.210",
+  "match @commit",
+  [
+   [
+    "serde/Cargo.toml",
+    "serde"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serde_bytes|0.11.17",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "serde_bytes"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serde_cbor|0.11.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "serde_cbor"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serde_derive|1.0.195",
+  "match @commit",
+  [
+   [
+    "serde_derive/Cargo.toml",
+    "serde_derive"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serde_derive|1.0.210",
+  "match @commit",
+  [
+   [
+    "serde_derive/Cargo.toml",
+    "serde_derive"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serde_json|1.0.143",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "serde_json"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serde_spanned|0.6.9",
+  "match @commit",
+  [
+   [
+    "crates/serde_spanned/Cargo.toml",
+    "serde_spanned"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serde_stacker|0.1.12",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "serde_stacker"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serde_test|1.0.177",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "serde_test"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serde_urlencoded|0.7.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "serde_urlencoded"
+   ]
+  ]
+ ],
+ [
+  "CARGO|sha1|0.6.1",
+  "match elsewhere in repo @HEAD (published commit not in repo)",
+  "sha1/Cargo.toml"
+ ],
+ [
+  "CARGO|sha1_smol|1.0.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "sha1_smol"
+   ]
+  ]
+ ],
+ [
+  "CARGO|sharded-slab|0.1.7",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "sharded-slab"
+   ]
+  ]
+ ],
+ [
+  "CARGO|shlex|1.3.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "shlex"
+   ]
+  ]
+ ],
+ [
+  "CARGO|shlex|2.0.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "shlex"
+   ]
+  ]
+ ],
+ [
+  "CARGO|signal-hook|0.3.18",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "signal-hook"
+   ]
+  ]
+ ],
+ [
+  "CARGO|signal-hook-registry|1.4.9",
+  "match @commit",
+  [
+   [
+    "signal-hook-registry/Cargo.toml",
+    "signal-hook-registry"
+   ]
+  ]
+ ],
+ [
+  "CARGO|simd-adler32|0.3.10",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "simd-adler32"
+   ]
+  ]
+ ],
+ [
+  "CARGO|simd_helpers|0.1.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "simd_helpers"
+   ]
+  ]
+ ],
+ [
+  "CARGO|simdutf8|0.1.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "simdutf8"
+   ]
+  ]
+ ],
+ [
+  "CARGO|similar|2.4.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "similar"
+   ]
+  ]
+ ],
+ [
+  "CARGO|similar|2.7.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "similar"
+   ]
+  ]
+ ],
+ [
+  "CARGO|similar-asserts|1.7.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "similar-asserts"
+   ]
+  ]
+ ],
+ [
+  "CARGO|slab|0.4.12",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "slab"
+   ]
+  ]
+ ],
+ [
+  "CARGO|slog|2.8.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "slog"
+   ]
+  ]
+ ],
+ [
+  "CARGO|smallvec|0.6.14",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "smallvec"
+   ]
+  ]
+ ],
+ [
+  "CARGO|smallvec|1.16.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "smallvec"
+   ]
+  ]
+ ],
+ [
+  "CARGO|smallvec|1.16.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "smallvec"
+   ]
+  ]
+ ],
+ [
+  "CARGO|smol|1.3.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "smol"
+   ]
+  ]
+ ],
+ [
+  "CARGO|socket2|0.4.10",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "socket2"
+   ]
+  ]
+ ],
+ [
+  "CARGO|socket2|0.5.10",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "socket2"
+   ]
+  ]
+ ],
+ [
+  "CARGO|socket2|0.6.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "socket2"
+   ]
+  ]
+ ],
+ [
+  "CARGO|spin|0.5.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "spin"
+   ]
+  ]
+ ],
+ [
+  "CARGO|spmc|0.3.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "spmc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|stacker|0.1.25",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "stacker"
+   ]
+  ]
+ ],
+ [
+  "CARGO|standback|0.2.17",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "standback"
+   ]
+  ]
+ ],
+ [
+  "CARGO|static_assertions|1.1.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "static_assertions"
+   ]
+  ]
+ ],
+ [
+  "CARGO|stdweb|0.4.20",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "stdweb"
+   ]
+  ]
+ ],
+ [
+  "CARGO|stdweb-derive|0.5.3",
+  "match elsewhere in repo @commit",
+  "stdweb-derive/Cargo.toml"
+ ],
+ [
+  "CARGO|stdweb-internal-macros|0.2.9",
+  "match elsewhere in repo @commit",
+  "stdweb-internal-macros/Cargo.toml"
+ ],
+ [
+  "CARGO|stdweb-internal-runtime|0.1.5",
+  "match elsewhere in repo @commit",
+  "stdweb-internal-runtime/Cargo.toml"
+ ],
+ [
+  "CARGO|strsim|0.10.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "strsim"
+   ]
+  ]
+ ],
+ [
+  "CARGO|strsim|0.8.0",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "strsim"
+   ]
+  ]
+ ],
+ [
+  "CARGO|strsim|0.9.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "strsim"
+   ]
+  ]
+ ],
+ [
+  "CARGO|structopt-derive|0.4.18",
+  "match elsewhere in repo @commit",
+  "structopt-derive/Cargo.toml"
+ ],
+ [
+  "CARGO|strum|0.21.0",
+  "match elsewhere in repo @commit",
+  "strum/Cargo.toml"
+ ],
+ [
+  "CARGO|strum|0.25.0",
+  "match elsewhere in repo @HEAD",
+  "strum/Cargo.toml"
+ ],
+ [
+  "CARGO|strum_macros|0.21.1",
+  "match elsewhere in repo @commit",
+  "strum_macros/Cargo.toml"
+ ],
+ [
+  "CARGO|strum_macros|0.25.3",
+  "match @commit",
+  [
+   [
+    "strum_macros/Cargo.toml",
+    "strum_macros"
+   ]
+  ]
+ ],
+ [
+  "CARGO|sval|1.0.0-alpha.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "sval"
+   ]
+  ]
+ ],
+ [
+  "CARGO|sval_derive|1.0.0-alpha.5",
+  "match elsewhere in repo @commit",
+  "derive/Cargo.toml"
+ ],
+ [
+  "CARGO|syn|1.0.109",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "syn"
+   ]
+  ]
+ ],
+ [
+  "CARGO|syn|2.0.119",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "syn"
+   ]
+  ]
+ ],
+ [
+  "CARGO|syn|2.0.56",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "syn"
+   ]
+  ]
+ ],
+ [
+  "CARGO|syn|3.0.10",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "syn"
+   ]
+  ]
+ ],
+ [
+  "CARGO|synstructure|0.12.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "synstructure"
+   ]
+  ]
+ ],
+ [
+  "CARGO|system-configuration|0.5.1",
+  "match @commit",
+  [
+   [
+    "system-configuration/Cargo.toml",
+    "system-configuration"
+   ]
+  ]
+ ],
+ [
+  "CARGO|system-configuration-sys|0.5.0",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "system-configuration-sys/Cargo.toml",
+    "system-configuration-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|system-deps|6.0.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "system-deps"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tar|0.4.40",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "tar"
+   ]
+  ]
+ ],
+ [
+  "CARGO|target-triple|0.1.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "target-triple"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tempfile|3.27.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "tempfile"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tempfile|3.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "tempfile"
+   ]
+  ]
+ ],
+ [
+  "CARGO|termcolor|1.4.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "termcolor"
+   ]
+  ]
+ ],
+ [
+  "CARGO|textwrap|0.11.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "textwrap"
+   ]
+  ]
+ ],
+ [
+  "CARGO|textwrap|0.16.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "textwrap"
+   ]
+  ]
+ ],
+ [
+  "CARGO|thiserror|1.0.65",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "thiserror"
+   ]
+  ]
+ ],
+ [
+  "CARGO|thiserror|1.0.69",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "thiserror"
+   ]
+  ]
+ ],
+ [
+  "CARGO|thiserror|2.0.21",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "thiserror"
+   ]
+  ]
+ ],
+ [
+  "CARGO|thiserror-impl|1.0.65",
+  "match @commit",
+  [
+   [
+    "impl/Cargo.toml",
+    "thiserror-impl"
+   ]
+  ]
+ ],
+ [
+  "CARGO|thiserror-impl|1.0.69",
+  "match @commit",
+  [
+   [
+    "impl/Cargo.toml",
+    "thiserror-impl"
+   ]
+  ]
+ ],
+ [
+  "CARGO|thiserror-impl|2.0.16",
+  "match @commit",
+  [
+   [
+    "impl/Cargo.toml",
+    "thiserror-impl"
+   ]
+  ]
+ ],
+ [
+  "CARGO|thiserror-impl|2.0.21",
+  "match @commit",
+  [
+   [
+    "impl/Cargo.toml",
+    "thiserror-impl"
+   ]
+  ]
+ ],
+ [
+  "CARGO|thread_local|1.1.10",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "thread_local"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tiff|0.9.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "tiff"
+   ]
+  ]
+ ],
+ [
+  "CARGO|time|0.2.27",
+  "match elsewhere in repo @HEAD",
+  "time/Cargo.toml"
+ ],
+ [
+  "CARGO|time|0.3.15",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "time"
+   ]
+  ]
+ ],
+ [
+  "CARGO|time-core|0.1.2",
+  "match @commit",
+  [
+   [
+    "time-core/Cargo.toml",
+    "time-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|time-macros|0.1.1",
+  "match elsewhere in repo @commit",
+  "time-macros/Cargo.toml"
+ ],
+ [
+  "CARGO|time-macros|0.2.18",
+  "match @commit",
+  [
+   [
+    "time-macros/Cargo.toml",
+    "time-macros"
+   ]
+  ]
+ ],
+ [
+  "CARGO|time-macros|0.2.4",
+  "match @commit",
+  [
+   [
+    "time-macros/Cargo.toml",
+    "time-macros"
+   ]
+  ]
+ ],
+ [
+  "CARGO|time-macros-impl|0.1.2",
+  "no match: no manifest found @HEAD",
+  [
+   [
+    "Cargo.toml",
+    null
+   ]
+  ]
+ ],
+ [
+  "CARGO|tinytemplate|1.2.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "tinytemplate"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tinyvec|1.13.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "tinyvec"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tokio|0.1.22",
+  "match elsewhere in repo @commit",
+  "tokio/Cargo.toml"
+ ],
+ [
+  "CARGO|tokio|1.54.1",
+  "match @commit",
+  [
+   [
+    "tokio/Cargo.toml",
+    "tokio"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tokio-codec|0.1.2",
+  "match elsewhere in repo @commit",
+  "tokio-codec/Cargo.toml"
+ ],
+ [
+  "CARGO|tokio-current-thread|0.1.7",
+  "match elsewhere in repo @commit",
+  "tokio-current-thread/Cargo.toml"
+ ],
+ [
+  "CARGO|tokio-executor|0.1.10",
+  "match elsewhere in repo @commit",
+  "tokio-executor/Cargo.toml"
+ ],
+ [
+  "CARGO|tokio-fs|0.1.7",
+  "match elsewhere in repo @commit",
+  "tokio-fs/Cargo.toml"
+ ],
+ [
+  "CARGO|tokio-io|0.1.13",
+  "match elsewhere in repo @commit",
+  "tokio-io/Cargo.toml"
+ ],
+ [
+  "CARGO|tokio-macros|2.7.2",
+  "match @commit",
+  [
+   [
+    "tokio-macros/Cargo.toml",
+    "tokio-macros"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tokio-native-tls|0.3.1",
+  "match @commit",
+  [
+   [
+    "tokio-native-tls/Cargo.toml",
+    "tokio-native-tls"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tokio-reactor|0.1.12",
+  "match elsewhere in repo @commit",
+  "tokio-reactor/Cargo.toml"
+ ],
+ [
+  "CARGO|tokio-rustls|0.24.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "tokio-rustls"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tokio-socks|0.5.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "tokio-socks"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tokio-stream|0.1.19",
+  "match @commit",
+  [
+   [
+    "tokio-stream/Cargo.toml",
+    "tokio-stream"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tokio-sync|0.1.8",
+  "match elsewhere in repo @commit",
+  "tokio-sync/Cargo.toml"
+ ],
+ [
+  "CARGO|tokio-tcp|0.1.4",
+  "match elsewhere in repo @commit",
+  "tokio-tcp/Cargo.toml"
+ ],
+ [
+  "CARGO|tokio-test|0.4.6",
+  "match @commit",
+  [
+   [
+    "tokio-test/Cargo.toml",
+    "tokio-test"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tokio-threadpool|0.1.18",
+  "match elsewhere in repo @commit",
+  "tokio-threadpool/Cargo.toml"
+ ],
+ [
+  "CARGO|tokio-timer|0.2.13",
+  "match elsewhere in repo @commit",
+  "tokio-timer/Cargo.toml"
+ ],
+ [
+  "CARGO|tokio-udp|0.1.6",
+  "match elsewhere in repo @commit",
+  "tokio-udp/Cargo.toml"
+ ],
+ [
+  "CARGO|tokio-uds|0.2.7",
+  "match elsewhere in repo @commit",
+  "tokio-uds/Cargo.toml"
+ ],
+ [
+  "CARGO|tokio-util|0.7.20",
+  "match @commit",
+  [
+   [
+    "tokio-util/Cargo.toml",
+    "tokio-util"
+   ]
+  ]
+ ],
+ [
+  "CARGO|toml|0.5.11",
+  "match @commit",
+  [
+   [
+    "crates/toml/Cargo.toml",
+    "toml"
+   ]
+  ]
+ ],
+ [
+  "CARGO|toml|0.7.8",
+  "match @commit",
+  [
+   [
+    "crates/toml/Cargo.toml",
+    "toml"
+   ]
+  ]
+ ],
+ [
+  "CARGO|toml|0.8.23",
+  "match @commit",
+  [
+   [
+    "crates/toml/Cargo.toml",
+    "toml"
+   ]
+  ]
+ ],
+ [
+  "CARGO|toml_datetime|0.6.11",
+  "match @commit",
+  [
+   [
+    "crates/toml_datetime/Cargo.toml",
+    "toml_datetime"
+   ]
+  ]
+ ],
+ [
+  "CARGO|toml_edit|0.22.27",
+  "match @commit",
+  [
+   [
+    "crates/toml_edit/Cargo.toml",
+    "toml_edit"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tower-service|0.3.3",
+  "match @commit",
+  [
+   [
+    "tower-service/Cargo.toml",
+    "tower-service"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tracing|0.1.44",
+  "match @commit",
+  [
+   [
+    "tracing/Cargo.toml",
+    "tracing"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tracing-attributes|0.1.31",
+  "match @commit",
+  [
+   [
+    "tracing-attributes/Cargo.toml",
+    "tracing-attributes"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tracing-core|0.1.36",
+  "match @commit",
+  [
+   [
+    "tracing-core/Cargo.toml",
+    "tracing-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tracing-futures|0.2.5",
+  "match elsewhere in repo @commit",
+  "tracing-futures/Cargo.toml"
+ ],
+ [
+  "CARGO|tracing-log|0.2.0",
+  "match @commit",
+  [
+   [
+    "tracing-log/Cargo.toml",
+    "tracing-log"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tracing-serde|0.2.0",
+  "match @commit",
+  [
+   [
+    "tracing-serde/Cargo.toml",
+    "tracing-serde"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tracing-subscriber|0.3.23",
+  "match @commit",
+  [
+   [
+    "tracing-subscriber/Cargo.toml",
+    "tracing-subscriber"
+   ]
+  ]
+ ],
+ [
+  "CARGO|trust-dns-proto|0.23.2",
+  "no match: no manifest found @HEAD (published commit not in repo)",
+  []
+ ],
+ [
+  "CARGO|trust-dns-resolver|0.23.2",
+  "no match: no manifest found @HEAD (published commit not in repo)",
+  []
+ ],
+ [
+  "CARGO|try-lock|0.2.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "try-lock"
+   ]
+  ]
+ ],
+ [
+  "CARGO|trybuild|1.0.101",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "trybuild"
+   ]
+  ]
+ ],
+ [
+  "CARGO|trybuild|1.0.105",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "trybuild"
+   ]
+  ]
+ ],
+ [
+  "CARGO|typenum|1.20.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "typenum"
+   ]
+  ]
+ ],
+ [
+  "CARGO|unicase|2.10.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "unicase"
+   ]
+  ]
+ ],
+ [
+  "CARGO|unicode-bidi|0.3.18",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "unicode-bidi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|unicode-ident|1.0.27",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "unicode-ident"
+   ]
+  ]
+ ],
+ [
+  "CARGO|unicode-joining-type|1.0.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "unicode-joining-type"
+   ]
+  ]
+ ],
+ [
+  "CARGO|unicode-normalization|0.1.26",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "unicode-normalization"
+   ]
+  ]
+ ],
+ [
+  "CARGO|unicode-segmentation|1.14.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "unicode-segmentation"
+   ]
+  ]
+ ],
+ [
+  "CARGO|unicode-width|0.1.14",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "unicode-width"
+   ]
+  ]
+ ],
+ [
+  "CARGO|unicode-xid|0.2.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "unicode-xid"
+   ]
+  ]
+ ],
+ [
+  "CARGO|unsafe-libyaml|0.2.11",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "unsafe-libyaml"
+   ]
+  ]
+ ],
+ [
+  "CARGO|untrusted|0.7.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "untrusted"
+   ]
+  ]
+ ],
+ [
+  "CARGO|untrusted|0.9.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "untrusted"
+   ]
+  ]
+ ],
+ [
+  "CARGO|url|2.5.8",
+  "match @commit",
+  [
+   [
+    "url/Cargo.toml",
+    "url"
+   ]
+  ]
+ ],
+ [
+  "CARGO|url|2.5.9",
+  "match @commit",
+  [
+   [
+    "url/Cargo.toml",
+    "url"
+   ]
+  ]
+ ],
+ [
+  "CARGO|utf8_iter|1.1.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "utf8_iter"
+   ]
+  ]
+ ],
+ [
+  "CARGO|utf_types|1.0.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "utf_types"
+   ]
+  ]
+ ],
+ [
+  "CARGO|uuid-macro-internal|1.19.0",
+  "match @commit",
+  [
+   [
+    "macros/Cargo.toml",
+    "uuid-macro-internal"
+   ]
+  ]
+ ],
+ [
+  "CARGO|uuid-rng-internal|1.29.3",
+  "match @commit",
+  [
+   [
+    "rng/Cargo.toml",
+    "uuid-rng-internal"
+   ]
+  ]
+ ],
+ [
+  "CARGO|v_frame|0.3.9",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "v_frame"
+   ]
+  ]
+ ],
+ [
+  "CARGO|valuable|0.1.1",
+  "match @commit",
+  [
+   [
+    "valuable/Cargo.toml",
+    "valuable"
+   ]
+  ]
+ ],
+ [
+  "CARGO|valuable-serde|0.1.1",
+  "match @commit",
+  [
+   [
+    "valuable-serde/Cargo.toml",
+    "valuable-serde"
+   ]
+  ]
+ ],
+ [
+  "CARGO|value-bag|1.0.0-alpha.9",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "value-bag"
+   ]
+  ]
+ ],
+ [
+  "CARGO|value-bag|1.14.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "value-bag"
+   ]
+  ]
+ ],
+ [
+  "CARGO|vcpkg|0.2.15",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "vcpkg"
+   ]
+  ]
+ ],
+ [
+  "CARGO|vec_map|0.8.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "vec_map"
+   ]
+  ]
+ ],
+ [
+  "CARGO|version-sync|0.9.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "version-sync"
+   ]
+  ]
+ ],
+ [
+  "CARGO|version_check|0.9.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "version_check"
+   ]
+  ]
+ ],
+ [
+  "CARGO|waker-fn|1.2.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "waker-fn"
+   ]
+  ]
+ ],
+ [
+  "CARGO|walkdir|2.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "walkdir"
+   ]
+  ]
+ ],
+ [
+  "CARGO|walkdir|2.5.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "walkdir"
+   ]
+  ]
+ ],
+ [
+  "CARGO|want|0.3.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "want"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasi|0.11.1+wasi-snapshot-preview1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "wasi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasi|0.9.0+wasi-snapshot-preview1",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "wasi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasip2|1.0.4+wasi-0.2.12",
+  "match @commit",
+  [
+   [
+    "crates/wasip2/Cargo.toml",
+    "wasip2"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen|0.2.114",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "wasm-bindgen"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen|0.2.130",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "wasm-bindgen"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen-futures|0.4.64",
+  "match @commit",
+  [
+   [
+    "crates/futures/Cargo.toml",
+    "wasm-bindgen-futures"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen-futures|0.4.80",
+  "match @commit",
+  [
+   [
+    "crates/futures/Cargo.toml",
+    "wasm-bindgen-futures"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen-macro|0.2.114",
+  "match @commit",
+  [
+   [
+    "crates/macro/Cargo.toml",
+    "wasm-bindgen-macro"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen-macro|0.2.130",
+  "match @commit",
+  [
+   [
+    "crates/macro/Cargo.toml",
+    "wasm-bindgen-macro"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen-macro-support|0.2.114",
+  "match @commit",
+  [
+   [
+    "crates/macro-support/Cargo.toml",
+    "wasm-bindgen-macro-support"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen-macro-support|0.2.130",
+  "match @commit",
+  [
+   [
+    "crates/macro-support/Cargo.toml",
+    "wasm-bindgen-macro-support"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen-shared|0.2.114",
+  "match @commit",
+  [
+   [
+    "crates/shared/Cargo.toml",
+    "wasm-bindgen-shared"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen-shared|0.2.130",
+  "match @commit",
+  [
+   [
+    "crates/shared/Cargo.toml",
+    "wasm-bindgen-shared"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen-test|0.3.37",
+  "plausible: repo files mention the name (generated or removed package) @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "wasm-bindgen"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen-test|0.3.45",
+  "match @commit",
+  [
+   [
+    "crates/test/Cargo.toml",
+    "wasm-bindgen-test"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen-test|0.3.64",
+  "match @commit",
+  [
+   [
+    "crates/test/Cargo.toml",
+    "wasm-bindgen-test"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen-test-macro|0.3.37",
+  "match elsewhere in repo @HEAD",
+  "crates/test-macro/Cargo.toml"
+ ],
+ [
+  "CARGO|wasm-bindgen-test-macro|0.3.45",
+  "match @commit",
+  [
+   [
+    "crates/test-macro/Cargo.toml",
+    "wasm-bindgen-test-macro"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen-test-macro|0.3.64",
+  "match @commit",
+  [
+   [
+    "crates/test-macro/Cargo.toml",
+    "wasm-bindgen-test-macro"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-bindgen-test-shared|0.2.114",
+  "match @commit",
+  [
+   [
+    "crates/test-shared/Cargo.toml",
+    "wasm-bindgen-test-shared"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm-streams|0.3.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "wasm-streams"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wasm_sync|0.1.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "wasm_sync"
+   ]
+  ]
+ ],
+ [
+  "CARGO|web-sys|0.3.107",
+  "match @commit",
+  [
+   [
+    "crates/web-sys/Cargo.toml",
+    "web-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|web-sys|0.3.91",
+  "match @commit",
+  [
+   [
+    "crates/web-sys/Cargo.toml",
+    "web-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|webp|0.2.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "webp"
+   ]
+  ]
+ ],
+ [
+  "CARGO|webpki-roots|0.25.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "webpki-roots"
+   ]
+  ]
+ ],
+ [
+  "CARGO|weezl|0.1.12",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "weezl"
+   ]
+  ]
+ ],
+ [
+  "CARGO|which|4.4.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "which"
+   ]
+  ]
+ ],
+ [
+  "CARGO|widestring|1.2.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "widestring"
+   ]
+  ]
+ ],
+ [
+  "CARGO|winapi|0.2.8",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "winapi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|winapi|0.3.9",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "winapi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|winapi-build|0.1.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "winapi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|winapi-i686-pc-windows-gnu|0.4.0",
+  "match elsewhere in repo @HEAD",
+  "i686/Cargo.toml"
+ ],
+ [
+  "CARGO|winapi-util|0.1.11",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "winapi-util"
+   ]
+  ]
+ ],
+ [
+  "CARGO|winapi-x86_64-pc-windows-gnu|0.4.0",
+  "match elsewhere in repo @HEAD",
+  "x86_64/Cargo.toml"
+ ],
+ [
+  "CARGO|windows-bindgen|0.66.0",
+  "match @commit",
+  [
+   [
+    "crates/libs/bindgen/Cargo.toml",
+    "windows-bindgen"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-core|0.62.2",
+  "match @commit",
+  [
+   [
+    "crates/libs/core/Cargo.toml",
+    "windows-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-implement|0.60.2",
+  "match @commit",
+  [
+   [
+    "crates/libs/implement/Cargo.toml",
+    "windows-implement"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-interface|0.59.3",
+  "match @commit",
+  [
+   [
+    "crates/libs/interface/Cargo.toml",
+    "windows-interface"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-link|0.101.0",
+  "match @commit",
+  [
+   [
+    "crates/libs/link/Cargo.toml",
+    "windows-link"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-link|0.2.1",
+  "match @commit",
+  [
+   [
+    "crates/libs/link/Cargo.toml",
+    "windows-link"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-result|0.4.1",
+  "match @commit",
+  [
+   [
+    "crates/libs/result/Cargo.toml",
+    "windows-result"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-strings|0.5.1",
+  "match @commit",
+  [
+   [
+    "crates/libs/strings/Cargo.toml",
+    "windows-strings"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-sys|0.101.0",
+  "match @commit",
+  [
+   [
+    "crates/libs/sys/Cargo.toml",
+    "windows-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-sys|0.45.0",
+  "match @commit",
+  [
+   [
+    "crates/libs/sys/Cargo.toml",
+    "windows-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-sys|0.48.0",
+  "match @commit",
+  [
+   [
+    "crates/libs/sys/Cargo.toml",
+    "windows-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-sys|0.52.0",
+  "match @commit",
+  [
+   [
+    "crates/libs/sys/Cargo.toml",
+    "windows-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-sys|0.59.0",
+  "match @commit",
+  [
+   [
+    "crates/libs/sys/Cargo.toml",
+    "windows-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-sys|0.61.2",
+  "match @commit",
+  [
+   [
+    "crates/libs/sys/Cargo.toml",
+    "windows-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-targets|0.42.2",
+  "match @commit",
+  [
+   [
+    "crates/libs/targets/Cargo.toml",
+    "windows-targets"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-targets|0.48.5",
+  "match @commit",
+  [
+   [
+    "crates/libs/targets/Cargo.toml",
+    "windows-targets"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-targets|0.52.6",
+  "match @commit",
+  [
+   [
+    "crates/libs/targets/Cargo.toml",
+    "windows-targets"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows-threading|0.2.1",
+  "match @commit",
+  [
+   [
+    "crates/libs/threading/Cargo.toml",
+    "windows-threading"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_aarch64_gnullvm|0.42.2",
+  "match @commit",
+  [
+   [
+    "crates/targets/aarch64_gnullvm/Cargo.toml",
+    "windows_aarch64_gnullvm"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_aarch64_gnullvm|0.48.5",
+  "match @commit",
+  [
+   [
+    "crates/targets/aarch64_gnullvm/Cargo.toml",
+    "windows_aarch64_gnullvm"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_aarch64_gnullvm|0.52.6",
+  "match @commit",
+  [
+   [
+    "crates/targets/aarch64_gnullvm/Cargo.toml",
+    "windows_aarch64_gnullvm"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_aarch64_msvc|0.42.2",
+  "match @commit",
+  [
+   [
+    "crates/targets/aarch64_msvc/Cargo.toml",
+    "windows_aarch64_msvc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_aarch64_msvc|0.48.5",
+  "match @commit",
+  [
+   [
+    "crates/targets/aarch64_msvc/Cargo.toml",
+    "windows_aarch64_msvc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_aarch64_msvc|0.52.6",
+  "match @commit",
+  [
+   [
+    "crates/targets/aarch64_msvc/Cargo.toml",
+    "windows_aarch64_msvc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_i686_gnu|0.42.2",
+  "match @commit",
+  [
+   [
+    "crates/targets/i686_gnu/Cargo.toml",
+    "windows_i686_gnu"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_i686_gnu|0.48.5",
+  "match @commit",
+  [
+   [
+    "crates/targets/i686_gnu/Cargo.toml",
+    "windows_i686_gnu"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_i686_gnu|0.52.6",
+  "match @commit",
+  [
+   [
+    "crates/targets/i686_gnu/Cargo.toml",
+    "windows_i686_gnu"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_i686_gnullvm|0.52.6",
+  "match @commit",
+  [
+   [
+    "crates/targets/i686_gnullvm/Cargo.toml",
+    "windows_i686_gnullvm"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_i686_msvc|0.42.2",
+  "match @commit",
+  [
+   [
+    "crates/targets/i686_msvc/Cargo.toml",
+    "windows_i686_msvc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_i686_msvc|0.48.5",
+  "match @commit",
+  [
+   [
+    "crates/targets/i686_msvc/Cargo.toml",
+    "windows_i686_msvc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_i686_msvc|0.52.6",
+  "match @commit",
+  [
+   [
+    "crates/targets/i686_msvc/Cargo.toml",
+    "windows_i686_msvc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_x86_64_gnu|0.42.2",
+  "match @commit",
+  [
+   [
+    "crates/targets/x86_64_gnu/Cargo.toml",
+    "windows_x86_64_gnu"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_x86_64_gnu|0.48.5",
+  "match @commit",
+  [
+   [
+    "crates/targets/x86_64_gnu/Cargo.toml",
+    "windows_x86_64_gnu"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_x86_64_gnu|0.52.6",
+  "match @commit",
+  [
+   [
+    "crates/targets/x86_64_gnu/Cargo.toml",
+    "windows_x86_64_gnu"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_x86_64_gnullvm|0.42.2",
+  "match @commit",
+  [
+   [
+    "crates/targets/x86_64_gnullvm/Cargo.toml",
+    "windows_x86_64_gnullvm"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_x86_64_gnullvm|0.48.5",
+  "match @commit",
+  [
+   [
+    "crates/targets/x86_64_gnullvm/Cargo.toml",
+    "windows_x86_64_gnullvm"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_x86_64_gnullvm|0.52.6",
+  "match @commit",
+  [
+   [
+    "crates/targets/x86_64_gnullvm/Cargo.toml",
+    "windows_x86_64_gnullvm"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_x86_64_msvc|0.42.2",
+  "match @commit",
+  [
+   [
+    "crates/targets/x86_64_msvc/Cargo.toml",
+    "windows_x86_64_msvc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_x86_64_msvc|0.48.5",
+  "match @commit",
+  [
+   [
+    "crates/targets/x86_64_msvc/Cargo.toml",
+    "windows_x86_64_msvc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|windows_x86_64_msvc|0.52.6",
+  "match @commit",
+  [
+   [
+    "crates/targets/x86_64_msvc/Cargo.toml",
+    "windows_x86_64_msvc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|winreg|0.50.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "winreg"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wit-bindgen|0.57.1",
+  "match @commit",
+  [
+   [
+    "crates/guest-rust/Cargo.toml",
+    "wit-bindgen"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ws2_32-sys|0.2.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "winapi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|xattr|1.1.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "xattr"
+   ]
+  ]
+ ],
+ [
+  "CARGO|zerocopy|0.8.63",
+  "match @commit",
+  [
+   [
+    "zerocopy/Cargo.toml",
+    "zerocopy"
+   ]
+  ]
+ ],
+ [
+  "CARGO|zerocopy|0.8.66",
+  "match @commit",
+  [
+   [
+    "zerocopy/Cargo.toml",
+    "zerocopy"
+   ]
+  ]
+ ],
+ [
+  "CARGO|zerocopy-derive|0.8.63",
+  "match @commit",
+  [
+   [
+    "zerocopy/zerocopy-derive/Cargo.toml",
+    "zerocopy-derive"
+   ]
+  ]
+ ],
+ [
+  "CARGO|zerocopy-derive|0.8.66",
+  "match @commit",
+  [
+   [
+    "zerocopy/zerocopy-derive/Cargo.toml",
+    "zerocopy-derive"
+   ]
+  ]
+ ],
+ [
   "NPM|@babel/code-frame|7.29.17",
   "match @HEAD",
   [

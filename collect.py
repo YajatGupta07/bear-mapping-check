@@ -13,6 +13,8 @@ import json
 import os
 import subprocess
 import sys
+import tarfile
+import tomllib
 import threading
 import time
 import urllib.error
@@ -22,7 +24,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, "cache")
-SYSTEMS = {"NPM", "PYPI"}
+SYSTEMS = {"NPM", "PYPI", "CARGO"}
 
 
 def cached(key, fetch):
@@ -80,7 +82,41 @@ def depsdev(system, name, version):
     return http_get(f"https://api.deps.dev/v3/systems/{system.lower()}/packages/{q(name)}/versions/{q(version)}")
 
 
+def crate_meta(name, version):
+    """repository and published commit of a crate, read from its .crate file in memory (never extracted).
+
+    Body: {"repository": str|None, "vcs": {"git": {"sha1": ...}, "path_in_vcs": ...}|None}.
+    """
+    url = f"https://static.crates.io/crates/{q(name)}/{q(name)}-{q(version)}.crate"
+
+    def fetch():
+        want = {f"{name}-{version}/.cargo_vcs_info.json", f"{name}-{version}/Cargo.toml"}
+        got = {}
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "bear-mapping-study"})
+            with urllib.request.urlopen(req, timeout=60) as r, tarfile.open(fileobj=r, mode="r|gz") as tar:
+                for m in tar:
+                    if m.name in want and m.isfile() and m.size < 1_000_000:
+                        got[m.name.rsplit("/", 1)[1]] = tar.extractfile(m).read().decode("utf-8", "replace")
+                        if len(got) == 2:
+                            break
+        except urllib.error.HTTPError as e:
+            return {"status": e.code if e.code < 500 and e.code != 429 else None, "body": None}
+        except Exception as e:
+            return {"status": None, "body": None, "error": repr(e)}
+        try:
+            pkg = tomllib.loads(got.get("Cargo.toml", "")).get("package", {})
+        except tomllib.TOMLDecodeError:
+            pkg = {}
+        vcs = json.loads(got[".cargo_vcs_info.json"]) if ".cargo_vcs_info.json" in got else None
+        return {"status": 200, "body": {"name": pkg.get("name"), "repository": pkg.get("repository"), "vcs": vcs}}
+
+    return cached("CRATE " + url, fetch)
+
+
 def registry(system, name, version):
+    if system == "CARGO":
+        return crate_meta(name, version)
     if system == "NPM":
         return http_get(f"https://registry.npmjs.org/{q(name).replace('%40', '@')}/{q(version)}")
     return http_get(f"https://pypi.org/pypi/{q(name)}/{q(version)}/json")

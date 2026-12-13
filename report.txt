@@ -1,3 +1,19 @@
+    76  CARGO canonical name differs only in case
+    25  CARGO mapped repo archived
+     5  CARGO mapped repo is a fork
+    16  CARGO no repo mapped
+     1  CARGO no repo mapped, registry declares one
+   228  CARGO npm repository.directory set (monorepo package)
+    12  CARGO provenance=None
+   704  CARGO provenance=UNVERIFIED_METADATA
+     1  CARGO registry declares no GitHub repo
+    46  CARGO registry repo != mapped repo
+    23  CARGO repo renamed/moved (GitHub redirects)
+    61  CARGO scorecard RECOVERED via canonical name
+     1  CARGO scorecard differs: mapped vs canonical
+   551  CARGO scorecard found by canonical name
+   507  CARGO scorecard found by mapped name
+   716  CARGO total
    117  NPM canonical name differs only in case
     24  NPM mapped repo archived
     12  NPM mapped repo is a fork
@@ -26,51 +42,23 @@
     93  PYPI scorecard found by canonical name
     89  PYPI scorecard found by mapped name
    135  PYPI total
-   685  package versions on a shared repo
-   132  repos backing >1 package version
+  1113  package versions on a shared repo
+   252  repos backing >1 package version
 
-Top shared repos: [('babel/babel', 181), ('jestjs/jest', 46), ('definitelytyped/definitelytyped', 31), ('rollup/rollup', 26), ('unrs/unrs-resolver', 22), ('microsoft/typescript', 20)]
+Top shared repos: [('babel/babel', 181), ('jestjs/jest', 46), ('microsoft/windows-rs', 40), ('definitelytyped/definitelytyped', 31), ('rollup/rollup', 26), ('unrs/unrs-resolver', 22)]
 
-## fork (12)
+## fork (17)
+   CARGO adler2 -> oyvindln/adler2 (fork of jonas-schievink/adler)
+   CARGO new_debug_unreachable -> mbrubeck/rust-debug-unreachable (fork of reem/rust-debug-unreachable)
+   CARGO nu-ansi-term -> nushell/nu-ansi-term (fork of ogham/rust-ansi-term)
+   CARGO nu-ansi-term -> nushell/nu-ansi-term (fork of ogham/rust-ansi-term)
+   CARGO system-deps -> gdesmott/system-deps (fork of joshtriplett/metadeps)
    NPM @dual-bundle/import-meta-resolve -> un-es/import-meta-resolve (fork of wooorm/import-meta-resolve)
    NPM @eslint-community/eslint-utils -> eslint-community/eslint-utils (fork of mysticatea/eslint-utils)
    NPM @eslint-community/regexpp -> eslint-community/regexpp (fork of mysticatea/regexpp)
-   NPM @gulpjs/to-absolute-glob -> gulpjs/to-absolute-glob (fork of micromatch/to-absolute-glob)
-   NPM bonjour-service -> onlxltd/bonjour-service (fork of watson/bonjour)
-   NPM chrome-trace-event -> samccone/chrome-trace-event (fork of TritonDataCenter/node-trace-event)
-   NPM deep-is -> thlorenz/deep-is (fork of inspect-js/node-deep-equal)
-   NPM exit-x -> gruntjs/node-exit-x (fork of cowboy/node-exit)
 
-## unmapped_but_declared (7)
-   NPM @jsonjoy.com/base64@17.67.0 -> jsonjoy-com/base64
-   NPM @jsonjoy.com/buffers@17.67.0 -> jsonjoy-com/buffers
-   NPM @jsonjoy.com/codegen@17.67.0 -> jsonjoy-com/codegen
-   NPM @jsonjoy.com/json-pack@17.67.0 -> jsonjoy-com/json-pack
-   NPM @jsonjoy.com/json-pointer@17.67.0 -> jsonjoy-com/json-pointer
-   NPM @jsonjoy.com/util@17.67.0 -> jsonjoy-com/util
-   NPM httpxy@0.5.6 -> unjs/httpxy
-
-## renamed (65)
-   NPM @leichtgewicht/ip-codec: martinheidegger/ip-codec -> dnsquery/ip-codec
-   NPM ajv-keywords: epoberezkin/ajv-keywords -> ajv-validator/ajv-keywords
-   NPM anymatch: es128/anymatch -> micromatch/anymatch
-   NPM arg: zeit/arg -> vercel/arg
-   NPM base: node-base/base -> base-repos/base
-   NPM braces: jonschlinkert/braces -> micromatch/braces
-   NPM bser: facebook/watchman -> meta/watchman
-   NPM clone: pvorb/node-clone -> pvorb/clone
-
-## recovered (107)
-   NPM @peculiar/asn1-cms: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
-   NPM @peculiar/asn1-csr: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
-   NPM @peculiar/asn1-ecc: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
-   NPM @peculiar/asn1-pfx: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
-   NPM @peculiar/asn1-pkcs8: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
-   NPM @peculiar/asn1-pkcs9: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
-   NPM @peculiar/asn1-rsa: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
-   NPM @peculiar/asn1-schema: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
-
-## differs (24)
+## differs (25)
+   CARGO ahash: tkaitchuck/ahash 5 (2022-08-15) vs tkaitchuck/aHash 5.3 (2026-11-23)
    NPM arg: zeit/arg 4.3 (2026-12-07) vs vercel/arg 4.3 (2026-11-30)
    NPM buffer-from: linusu/buffer-from 4.8 (2022-08-15) vs LinusU/buffer-from 2 (2026-11-30)
    NPM color-convert: qix-/color-convert 4.4 (2022-08-15) vs Qix-/color-convert 3.3 (2026-11-30)
@@ -78,7 +66,46 @@ Top shared repos: [('babel/babel', 181), ('jestjs/jest', 46), ('definitelytyped/
    NPM cookie-signature: visionmedia/node-cookie-signature 2.3 (2026-12-07) vs tj/node-cookie-signature 2.3 (2026-11-09)
    NPM debug: visionmedia/debug 2.8 (2026-11-16) vs debug-js/debug 2.8 (2026-12-07)
    NPM debug: visionmedia/debug 2.8 (2026-11-16) vs debug-js/debug 2.8 (2026-12-07)
-   NPM expand-brackets: jonschlinkert/expand-brackets 3 (2026-11-09) vs micromatch/expand-brackets 3 (2026-11-30)
+
+## recovered (168)
+   CARGO aho-corasick: burntsushi/aho-corasick 404 -> BurntSushi/aho-corasick 5.3 (2026-11-23)
+   CARGO atomic: amanieu/atomic-rs 404 -> Amanieu/atomic-rs 4.1 (2026-11-30)
+   CARGO base-x: orkon/base-x-rs 404 -> OrKoN/base-x-rs 4.5 (2026-11-30)
+   CARGO blobby: rustcrypto/utils 404 -> RustCrypto/utils 4.8 (2026-11-30)
+   CARGO block-buffer: rustcrypto/utils 404 -> RustCrypto/utils 4.8 (2026-11-30)
+   CARGO bstr: burntsushi/bstr 404 -> BurntSushi/bstr 4.9 (2026-11-23)
+   CARGO bytemuck: lokathor/bytemuck 404 -> Lokathor/bytemuck 3.6 (2026-11-30)
+   CARGO bytemuck_derive: lokathor/bytemuck 404 -> Lokathor/bytemuck 3.6 (2026-11-30)
+
+## renamed (88)
+   CARGO aligned-vec: sarah-ek/aligned-vec -> sarah-quinones/aligned-vec
+   CARGO async-global-executor: keruspe/async-global-executor -> async-rs/async-global-executor
+   CARGO colored: mackwic/colored -> colored-rs/colored
+   CARGO cookie: sergiobenitez/cookie-rs -> rwf2/cookie-rs
+   CARGO ctor: mmastrac/rust-ctor -> mmastrac/linktime
+   CARGO equator: sarah-ek/equator -> sarah-quinones/equator
+   CARGO equator-macro: sarah-ek/equator -> sarah-quinones/equator
+   CARGO failure_derive: rust-lang-nursery/failure -> rust-lang-deprecated/failure
+
+## registry_differs (47)
+   CARGO anes@0.1.6: deps.dev qwandor/anes-rs / registry zrzka/anes-rs
+   CARGO bincode@1.3.3: deps.dev bincode-org/bincode / registry servo/bincode
+   CARGO bytes@0.4.12: deps.dev tokio-rs/bytes / registry carllerche/bytes
+   CARGO cfg-if@0.1.10: deps.dev rust-lang/cfg-if / registry alexcrichton/cfg-if
+   CARGO criterion@0.3.6: deps.dev criterion-rs/criterion.rs / registry bheisler/criterion.rs
+   CARGO criterion@0.4.0: deps.dev criterion-rs/criterion.rs / registry bheisler/criterion.rs
+   CARGO criterion@0.5.1: deps.dev criterion-rs/criterion.rs / registry bheisler/criterion.rs
+   CARGO criterion-plot@0.4.5: deps.dev criterion-rs/criterion.rs / registry bheisler/criterion.rs
+
+## unmapped_but_declared (8)
+   CARGO spin@0.9.9 -> mvdnes/spin-rs
+   NPM @jsonjoy.com/base64@17.67.0 -> jsonjoy-com/base64
+   NPM @jsonjoy.com/buffers@17.67.0 -> jsonjoy-com/buffers
+   NPM @jsonjoy.com/codegen@17.67.0 -> jsonjoy-com/codegen
+   NPM @jsonjoy.com/json-pack@17.67.0 -> jsonjoy-com/json-pack
+   NPM @jsonjoy.com/json-pointer@17.67.0 -> jsonjoy-com/json-pointer
+   NPM @jsonjoy.com/util@17.67.0 -> jsonjoy-com/util
+   NPM httpxy@0.5.6 -> unjs/httpxy
 
 ## gh_404 (7)
    NPM async-each@1.0.6 -> paulmillr/async-each
@@ -88,6 +115,3 @@ Top shared repos: [('babel/babel', 181), ('jestjs/jest', 46), ('definitelytyped/
    NPM safe-regex@1.1.0 -> substack/safe-regex
    NPM wordwrap@1.0.0 -> substack/node-wordwrap
    PYPI virtualenv@21.15.6 -> sponsors/gaborbernat
-
-## registry_differs (1)
-   PYPI virtualenv@21.15.6: deps.dev sponsors/gaborbernat / registry pypa/virtualenv
