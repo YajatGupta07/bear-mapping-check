@@ -5,3 +5,4 @@ verify_err.txt
 __pycache__/
 .pytest_cache/
 COMMENT_DRAFT_101.md
+collect_err.txt

@@ -4,7 +4,7 @@ Checks the package -> source repository link that inherited-risk studies in
 [ossf/wg-bear](https://github.com/ossf/wg-bear) use before joining Scorecard results.
 Findings: [FINDINGS.md](FINDINGS.md).
 
-Sample: the npm and PyPI rows of
+Sample: the npm, PyPI and crates.io rows of
 [bhuvan-somisetty/scorecard-thresholds-check@a4d2853](https://github.com/bhuvan-somisetty/scorecard-thresholds-check/tree/a4d2853)
 (`data/dependencies.csv`, Apache-2.0), from wg-bear#69.
 
