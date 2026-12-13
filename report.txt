@@ -1,0 +1,93 @@
+   117  NPM canonical name differs only in case
+    24  NPM mapped repo archived
+    12  NPM mapped repo is a fork
+     9  NPM no repo mapped
+     7  NPM no repo mapped, registry declares one
+   264  NPM npm repository.directory set (monorepo package)
+     9  NPM provenance=None
+  1268  NPM provenance=UNVERIFIED_METADATA
+     6  NPM repo missing on GitHub (404)
+    64  NPM repo renamed/moved (GitHub redirects)
+   102  NPM scorecard RECOVERED via canonical name
+    22  NPM scorecard differs: mapped vs canonical
+  1047  NPM scorecard found by canonical name
+   986  NPM scorecard found by mapped name
+  1277  NPM total
+     8  PYPI canonical name differs only in case
+    22  PYPI no repo mapped
+    20  PYPI provenance=None
+     1  PYPI provenance=PYPI_PUBLISH_ATTESTATION
+   114  PYPI provenance=UNVERIFIED_METADATA
+     1  PYPI registry repo != mapped repo
+     1  PYPI repo missing on GitHub (404)
+     1  PYPI repo renamed/moved (GitHub redirects)
+     5  PYPI scorecard RECOVERED via canonical name
+     2  PYPI scorecard differs: mapped vs canonical
+    93  PYPI scorecard found by canonical name
+    89  PYPI scorecard found by mapped name
+   135  PYPI total
+   685  package versions on a shared repo
+   132  repos backing >1 package version
+
+Top shared repos: [('babel/babel', 181), ('jestjs/jest', 46), ('definitelytyped/definitelytyped', 31), ('rollup/rollup', 26), ('unrs/unrs-resolver', 22), ('microsoft/typescript', 20)]
+
+## fork (12)
+   NPM @dual-bundle/import-meta-resolve -> un-es/import-meta-resolve (fork of wooorm/import-meta-resolve)
+   NPM @eslint-community/eslint-utils -> eslint-community/eslint-utils (fork of mysticatea/eslint-utils)
+   NPM @eslint-community/regexpp -> eslint-community/regexpp (fork of mysticatea/regexpp)
+   NPM @gulpjs/to-absolute-glob -> gulpjs/to-absolute-glob (fork of micromatch/to-absolute-glob)
+   NPM bonjour-service -> onlxltd/bonjour-service (fork of watson/bonjour)
+   NPM chrome-trace-event -> samccone/chrome-trace-event (fork of TritonDataCenter/node-trace-event)
+   NPM deep-is -> thlorenz/deep-is (fork of inspect-js/node-deep-equal)
+   NPM exit-x -> gruntjs/node-exit-x (fork of cowboy/node-exit)
+
+## unmapped_but_declared (7)
+   NPM @jsonjoy.com/base64@17.67.0 -> jsonjoy-com/base64
+   NPM @jsonjoy.com/buffers@17.67.0 -> jsonjoy-com/buffers
+   NPM @jsonjoy.com/codegen@17.67.0 -> jsonjoy-com/codegen
+   NPM @jsonjoy.com/json-pack@17.67.0 -> jsonjoy-com/json-pack
+   NPM @jsonjoy.com/json-pointer@17.67.0 -> jsonjoy-com/json-pointer
+   NPM @jsonjoy.com/util@17.67.0 -> jsonjoy-com/util
+   NPM httpxy@0.5.6 -> unjs/httpxy
+
+## renamed (65)
+   NPM @leichtgewicht/ip-codec: martinheidegger/ip-codec -> dnsquery/ip-codec
+   NPM ajv-keywords: epoberezkin/ajv-keywords -> ajv-validator/ajv-keywords
+   NPM anymatch: es128/anymatch -> micromatch/anymatch
+   NPM arg: zeit/arg -> vercel/arg
+   NPM base: node-base/base -> base-repos/base
+   NPM braces: jonschlinkert/braces -> micromatch/braces
+   NPM bser: facebook/watchman -> meta/watchman
+   NPM clone: pvorb/node-clone -> pvorb/clone
+
+## recovered (107)
+   NPM @peculiar/asn1-cms: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
+   NPM @peculiar/asn1-csr: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
+   NPM @peculiar/asn1-ecc: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
+   NPM @peculiar/asn1-pfx: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
+   NPM @peculiar/asn1-pkcs8: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
+   NPM @peculiar/asn1-pkcs9: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
+   NPM @peculiar/asn1-rsa: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
+   NPM @peculiar/asn1-schema: peculiarventures/asn1-schema 404 -> PeculiarVentures/asn1-schema 4.9 (2026-11-30)
+
+## differs (24)
+   NPM arg: zeit/arg 4.3 (2026-12-07) vs vercel/arg 4.3 (2026-11-30)
+   NPM buffer-from: linusu/buffer-from 4.8 (2022-08-15) vs LinusU/buffer-from 2 (2026-11-30)
+   NPM color-convert: qix-/color-convert 4.4 (2022-08-15) vs Qix-/color-convert 3.3 (2026-11-30)
+   NPM color-convert: qix-/color-convert 4.4 (2022-08-15) vs Qix-/color-convert 3.3 (2026-11-30)
+   NPM cookie-signature: visionmedia/node-cookie-signature 2.3 (2026-12-07) vs tj/node-cookie-signature 2.3 (2026-11-09)
+   NPM debug: visionmedia/debug 2.8 (2026-11-16) vs debug-js/debug 2.8 (2026-12-07)
+   NPM debug: visionmedia/debug 2.8 (2026-11-16) vs debug-js/debug 2.8 (2026-12-07)
+   NPM expand-brackets: jonschlinkert/expand-brackets 3 (2026-11-09) vs micromatch/expand-brackets 3 (2026-11-30)
+
+## gh_404 (7)
+   NPM async-each@1.0.6 -> paulmillr/async-each
+   NPM concat-map@0.0.1 -> substack/node-concat-map
+   NPM copy-props@4.0.0 -> gulpjs/copy-prop
+   NPM mkdirp@0.5.6 -> substack/node-mkdirp
+   NPM safe-regex@1.1.0 -> substack/safe-regex
+   NPM wordwrap@1.0.0 -> substack/node-wordwrap
+   PYPI virtualenv@21.15.6 -> sponsors/gaborbernat
+
+## registry_differs (1)
+   PYPI virtualenv@21.15.6: deps.dev sponsors/gaborbernat / registry pypa/virtualenv

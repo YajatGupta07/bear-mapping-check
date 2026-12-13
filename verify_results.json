@@ -1,0 +1,13573 @@
+[
+ [
+  "NPM|@babel/code-frame|7.29.17",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-code-frame/package.json",
+    "@babel/code-frame"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/code-frame|7.29.7",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-code-frame/package.json",
+    "@babel/code-frame"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/code-frame|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-code-frame/package.json",
+    "@babel/code-frame"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/compat-data|7.29.17",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-compat-data/package.json",
+    "@babel/compat-data"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/compat-data|7.29.7",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-compat-data/package.json",
+    "@babel/compat-data"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/compat-data|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-compat-data/package.json",
+    "@babel/compat-data"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/core|7.29.13",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-core/package.json",
+    "@babel/core"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/generator|7.29.13",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-generator/package.json",
+    "@babel/generator"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/generator|7.29.17",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-generator/package.json",
+    "@babel/generator"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/generator|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-generator/package.json",
+    "@babel/generator"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-annotate-as-pure|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-annotate-as-pure/package.json",
+    "@babel/helper-annotate-as-pure"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-compilation-targets|7.29.13",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-compilation-targets/package.json",
+    "@babel/helper-compilation-targets"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-compilation-targets|7.29.17",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-compilation-targets/package.json",
+    "@babel/helper-compilation-targets"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-compilation-targets|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-compilation-targets/package.json",
+    "@babel/helper-compilation-targets"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-create-class-features-plugin|8.1.6",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-create-class-features-plugin/package.json",
+    "@babel/helper-create-class-features-plugin"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-create-regexp-features-plugin|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-create-regexp-features-plugin/package.json",
+    "@babel/helper-create-regexp-features-plugin"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-globals|7.29.17",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-globals/package.json",
+    "@babel/helper-globals"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-globals|7.29.7",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-globals/package.json",
+    "@babel/helper-globals"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-globals|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-globals/package.json",
+    "@babel/helper-globals"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-member-expression-to-functions|8.1.6",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-member-expression-to-functions/package.json",
+    "@babel/helper-member-expression-to-functions"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-module-imports|7.29.17",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-module-imports/package.json",
+    "@babel/helper-module-imports"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-module-imports|7.29.7",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-module-imports/package.json",
+    "@babel/helper-module-imports"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-module-imports|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-module-imports/package.json",
+    "@babel/helper-module-imports"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-module-transforms|7.29.13",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-module-transforms/package.json",
+    "@babel/helper-module-transforms"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-module-transforms|7.29.17",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-module-transforms/package.json",
+    "@babel/helper-module-transforms"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-module-transforms|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-module-transforms/package.json",
+    "@babel/helper-module-transforms"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-optimise-call-expression|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-optimise-call-expression/package.json",
+    "@babel/helper-optimise-call-expression"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-plugin-utils|7.29.7",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-plugin-utils/package.json",
+    "@babel/helper-plugin-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-plugin-utils|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-plugin-utils/package.json",
+    "@babel/helper-plugin-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-remap-async-to-generator|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-remap-async-to-generator/package.json",
+    "@babel/helper-remap-async-to-generator"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-replace-supers|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-replace-supers/package.json",
+    "@babel/helper-replace-supers"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-skip-transparent-expression-wrappers|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-skip-transparent-expression-wrappers/package.json",
+    "@babel/helper-skip-transparent-expression-wrappers"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-string-parser|7.29.13",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-string-parser/package.json",
+    "@babel/helper-string-parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-string-parser|7.29.17",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-string-parser/package.json",
+    "@babel/helper-string-parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-string-parser|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-string-parser/package.json",
+    "@babel/helper-string-parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-validator-identifier|7.29.17",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-validator-identifier/package.json",
+    "@babel/helper-validator-identifier"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-validator-identifier|7.29.7",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-validator-identifier/package.json",
+    "@babel/helper-validator-identifier"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-validator-identifier|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-validator-identifier/package.json",
+    "@babel/helper-validator-identifier"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-validator-option|7.29.17",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-validator-option/package.json",
+    "@babel/helper-validator-option"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-validator-option|7.29.7",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-validator-option/package.json",
+    "@babel/helper-validator-option"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-validator-option|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-validator-option/package.json",
+    "@babel/helper-validator-option"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helper-wrap-function|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helper-wrap-function/package.json",
+    "@babel/helper-wrap-function"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helpers|7.29.13",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helpers/package.json",
+    "@babel/helpers"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/helpers|7.29.17",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-helpers/package.json",
+    "@babel/helpers"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/parser|7.29.13",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-parser/package.json",
+    "@babel/parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/parser|7.29.18",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-parser/package.json",
+    "@babel/parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/parser|8.1.6",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-parser/package.json",
+    "@babel/parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-bugfix-firefox-class-in-computed-class-key|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-bugfix-firefox-class-in-computed-class-key/package.json",
+    "@babel/plugin-bugfix-firefox-class-in-computed-class-key"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-bugfix-safari-class-field-initializer-scope|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-bugfix-safari-class-field-initializer-scope/package.json",
+    "@babel/plugin-bugfix-safari-class-field-initializer-scope"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-bugfix-safari-id-destructuring-collision-in-function-expression/package.json",
+    "@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-bugfix-safari-rest-destructuring-rhs-array|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-bugfix-safari-rest-destructuring-rhs-array/package.json",
+    "@babel/plugin-bugfix-safari-rest-destructuring-rhs-array"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-bugfix-v8-spread-parameters-in-optional-chaining/package.json",
+    "@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-bugfix-v8-static-class-fields-redefine-readonly/package.json",
+    "@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-syntax-async-generators|7.8.4",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-syntax-bigint|7.8.3",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-syntax-class-properties|7.12.13",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "NPM|@babel/plugin-syntax-class-static-block|7.14.5",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "NPM|@babel/plugin-syntax-import-attributes|7.29.7",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "NPM|@babel/plugin-syntax-import-meta|7.10.4",
+  "match @commit",
+  [
+   [
+    "packages/babel-plugin-syntax-import-meta/package.json",
+    "@babel/plugin-syntax-import-meta"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-syntax-json-strings|7.8.3",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-syntax-jsx|7.29.7",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-syntax-jsx/package.json",
+    "@babel/plugin-syntax-jsx"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-syntax-logical-assignment-operators|7.10.4",
+  "match @commit",
+  [
+   [
+    "packages/babel-plugin-syntax-logical-assignment-operators/package.json",
+    "@babel/plugin-syntax-logical-assignment-operators"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-syntax-nullish-coalescing-operator|7.8.3",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-syntax-numeric-separator|7.10.4",
+  "match @commit",
+  [
+   [
+    "packages/babel-plugin-syntax-numeric-separator/package.json",
+    "@babel/plugin-syntax-numeric-separator"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-syntax-object-rest-spread|7.8.3",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-syntax-optional-catch-binding|7.8.3",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-syntax-optional-chaining|7.8.3",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-syntax-private-property-in-object|7.14.5",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "NPM|@babel/plugin-syntax-top-level-await|7.14.5",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "NPM|@babel/plugin-syntax-typescript|7.29.7",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-syntax-typescript/package.json",
+    "@babel/plugin-syntax-typescript"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-arrow-functions|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-arrow-functions/package.json",
+    "@babel/plugin-transform-arrow-functions"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-async-generator-functions|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-async-generator-functions/package.json",
+    "@babel/plugin-transform-async-generator-functions"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-async-to-generator|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-async-to-generator/package.json",
+    "@babel/plugin-transform-async-to-generator"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-block-scoped-functions|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-block-scoped-functions/package.json",
+    "@babel/plugin-transform-block-scoped-functions"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-block-scoping|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-block-scoping/package.json",
+    "@babel/plugin-transform-block-scoping"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-class-static-block|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-class-static-block/package.json",
+    "@babel/plugin-transform-class-static-block"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-classes|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-classes/package.json",
+    "@babel/plugin-transform-classes"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-computed-properties|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-computed-properties/package.json",
+    "@babel/plugin-transform-computed-properties"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-destructuring|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-destructuring/package.json",
+    "@babel/plugin-transform-destructuring"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-dotall-regex|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-dotall-regex/package.json",
+    "@babel/plugin-transform-dotall-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-duplicate-keys|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-duplicate-keys/package.json",
+    "@babel/plugin-transform-duplicate-keys"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-duplicate-named-capturing-groups-regex|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-duplicate-named-capturing-groups-regex/package.json",
+    "@babel/plugin-transform-duplicate-named-capturing-groups-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-dynamic-import|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-dynamic-import/package.json",
+    "@babel/plugin-transform-dynamic-import"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-explicit-resource-management|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-explicit-resource-management/package.json",
+    "@babel/plugin-transform-explicit-resource-management"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-exponentiation-operator|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-exponentiation-operator/package.json",
+    "@babel/plugin-transform-exponentiation-operator"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-export-namespace-from|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-export-namespace-from/package.json",
+    "@babel/plugin-transform-export-namespace-from"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-for-of|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-for-of/package.json",
+    "@babel/plugin-transform-for-of"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-function-name|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-function-name/package.json",
+    "@babel/plugin-transform-function-name"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-json-strings|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-json-strings/package.json",
+    "@babel/plugin-transform-json-strings"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-literals|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-literals/package.json",
+    "@babel/plugin-transform-literals"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-logical-assignment-operators|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-logical-assignment-operators/package.json",
+    "@babel/plugin-transform-logical-assignment-operators"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-member-expression-literals|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-member-expression-literals/package.json",
+    "@babel/plugin-transform-member-expression-literals"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-modules-amd|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-modules-amd/package.json",
+    "@babel/plugin-transform-modules-amd"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-modules-commonjs|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-modules-commonjs/package.json",
+    "@babel/plugin-transform-modules-commonjs"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-modules-systemjs|8.1.6",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-modules-systemjs/package.json",
+    "@babel/plugin-transform-modules-systemjs"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-modules-umd|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-modules-umd/package.json",
+    "@babel/plugin-transform-modules-umd"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-named-capturing-groups-regex|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-named-capturing-groups-regex/package.json",
+    "@babel/plugin-transform-named-capturing-groups-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-new-target|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-new-target/package.json",
+    "@babel/plugin-transform-new-target"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-nullish-coalescing-operator|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-nullish-coalescing-operator/package.json",
+    "@babel/plugin-transform-nullish-coalescing-operator"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-numeric-separator|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-numeric-separator/package.json",
+    "@babel/plugin-transform-numeric-separator"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-object-rest-spread|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-object-rest-spread/package.json",
+    "@babel/plugin-transform-object-rest-spread"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-object-super|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-object-super/package.json",
+    "@babel/plugin-transform-object-super"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-optional-catch-binding|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-optional-catch-binding/package.json",
+    "@babel/plugin-transform-optional-catch-binding"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-optional-chaining|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-optional-chaining/package.json",
+    "@babel/plugin-transform-optional-chaining"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-parameters|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-parameters/package.json",
+    "@babel/plugin-transform-parameters"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-private-methods|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-private-methods/package.json",
+    "@babel/plugin-transform-private-methods"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-private-property-in-object|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-private-property-in-object/package.json",
+    "@babel/plugin-transform-private-property-in-object"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-property-literals|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-property-literals/package.json",
+    "@babel/plugin-transform-property-literals"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-regenerator|8.1.6",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-regenerator/package.json",
+    "@babel/plugin-transform-regenerator"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-regexp-modifiers|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-regexp-modifiers/package.json",
+    "@babel/plugin-transform-regexp-modifiers"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-reserved-words|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-reserved-words/package.json",
+    "@babel/plugin-transform-reserved-words"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-shorthand-properties|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-shorthand-properties/package.json",
+    "@babel/plugin-transform-shorthand-properties"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-spread|8.1.6",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-spread/package.json",
+    "@babel/plugin-transform-spread"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-sticky-regex|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-sticky-regex/package.json",
+    "@babel/plugin-transform-sticky-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-template-literals|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-template-literals/package.json",
+    "@babel/plugin-transform-template-literals"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-typeof-symbol|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-typeof-symbol/package.json",
+    "@babel/plugin-transform-typeof-symbol"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-unicode-escapes|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-unicode-escapes/package.json",
+    "@babel/plugin-transform-unicode-escapes"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-unicode-property-regex|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-unicode-property-regex/package.json",
+    "@babel/plugin-transform-unicode-property-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-unicode-regex|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-unicode-regex/package.json",
+    "@babel/plugin-transform-unicode-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-transform-unicode-sets-regex|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-plugin-transform-unicode-sets-regex/package.json",
+    "@babel/plugin-transform-unicode-sets-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/preset-modules|0.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@babel/preset-modules"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/template|7.29.17",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-template/package.json",
+    "@babel/template"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/template|7.29.7",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-template/package.json",
+    "@babel/template"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/template|8.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-template/package.json",
+    "@babel/template"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/traverse|7.29.13",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-traverse/package.json",
+    "@babel/traverse"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/traverse|7.29.18",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-traverse/package.json",
+    "@babel/traverse"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/traverse|8.1.6",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-traverse/package.json",
+    "@babel/traverse"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/types|7.29.11",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-types/package.json",
+    "@babel/types"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/types|7.29.18",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-types/package.json",
+    "@babel/types"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/types|8.1.6",
+  "match @HEAD",
+  [
+   [
+    "packages/babel-types/package.json",
+    "@babel/types"
+   ]
+  ]
+ ],
+ [
+  "NPM|@bcoe/v8-coverage|0.2.3",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "v8-coverage-meta"
+   ]
+  ]
+ ],
+ [
+  "NPM|@cacheable/memory|2.2.0",
+  "match elsewhere in repo @HEAD",
+  "packages/memory/package.json"
+ ],
+ [
+  "NPM|@cacheable/utils|2.5.0",
+  "match @HEAD",
+  [
+   [
+    "packages/utils/package.json",
+    "@cacheable/utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|@cspotcode/source-map-support|0.8.1",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "@cspotcode/source-map-support"
+   ]
+  ]
+ ],
+ [
+  "NPM|@discoveryjs/json-ext|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@discoveryjs/json-ext"
+   ]
+  ]
+ ],
+ [
+  "NPM|@dual-bundle/import-meta-resolve|4.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@dual-bundle/import-meta-resolve"
+   ]
+  ]
+ ],
+ [
+  "NPM|@epic-web/invariant|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@epic-web/invariant"
+   ]
+  ]
+ ],
+ [
+  "NPM|@eslint-community/eslint-utils|4.10.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@eslint-community/eslint-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|@eslint-community/regexpp|4.12.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@eslint-community/regexpp"
+   ]
+  ]
+ ],
+ [
+  "NPM|@eslint/config-array|0.23.5",
+  "match @commit",
+  [
+   [
+    "packages/config-array/package.json",
+    "@eslint/config-array"
+   ]
+  ]
+ ],
+ [
+  "NPM|@eslint/config-helpers|0.7.0",
+  "match @commit",
+  [
+   [
+    "packages/config-helpers/package.json",
+    "@eslint/config-helpers"
+   ]
+  ]
+ ],
+ [
+  "NPM|@eslint/core|1.2.1",
+  "match @commit",
+  [
+   [
+    "packages/core/package.json",
+    "@eslint/core"
+   ]
+  ]
+ ],
+ [
+  "NPM|@eslint/object-schema|3.0.5",
+  "match @commit",
+  [
+   [
+    "packages/object-schema/package.json",
+    "@eslint/object-schema"
+   ]
+  ]
+ ],
+ [
+  "NPM|@eslint/plugin-kit|0.7.3",
+  "match @commit",
+  [
+   [
+    "packages/plugin-kit/package.json",
+    "@eslint/plugin-kit"
+   ]
+  ]
+ ],
+ [
+  "NPM|@gulpjs/messages|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@gulpjs/messages"
+   ]
+  ]
+ ],
+ [
+  "NPM|@gulpjs/to-absolute-glob|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@gulpjs/to-absolute-glob"
+   ]
+  ]
+ ],
+ [
+  "NPM|@humanfs/core|0.19.2",
+  "match elsewhere in repo @commit",
+  "packages/core/package.json"
+ ],
+ [
+  "NPM|@humanfs/node|0.16.8",
+  "match @commit",
+  [
+   [
+    "packages/node/package.json",
+    "@humanfs/node"
+   ]
+  ]
+ ],
+ [
+  "NPM|@humanfs/types|0.15.0",
+  "match elsewhere in repo @commit",
+  "packages/types/package.json"
+ ],
+ [
+  "NPM|@humanwhocodes/module-importer|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@humanwhocodes/module-importer"
+   ]
+  ]
+ ],
+ [
+  "NPM|@humanwhocodes/retry|0.4.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@humanwhocodes/retry"
+   ]
+  ]
+ ],
+ [
+  "NPM|@isaacs/cliui|8.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@isaacs/cliui"
+   ]
+  ]
+ ],
+ [
+  "NPM|@istanbuljs/load-nyc-config|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@istanbuljs/load-nyc-config"
+   ]
+  ]
+ ],
+ [
+  "NPM|@istanbuljs/schema|0.1.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@istanbuljs/schema"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/console|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-console/package.json",
+    "@jest/console"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/core|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-core/package.json",
+    "@jest/core"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/diff-sequences|30.5.0",
+  "match @commit",
+  [
+   [
+    "packages/diff-sequences/package.json",
+    "@jest/diff-sequences"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/environment|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-environment/package.json",
+    "@jest/environment"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/expect|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-expect/package.json",
+    "@jest/expect"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/expect-utils|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/expect-utils/package.json",
+    "@jest/expect-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/fake-timers|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-fake-timers/package.json",
+    "@jest/fake-timers"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/get-type|30.5.0",
+  "match @commit",
+  [
+   [
+    "packages/jest-get-type/package.json",
+    "@jest/get-type"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/globals|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-globals/package.json",
+    "@jest/globals"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/pattern|30.5.0",
+  "match @commit",
+  [
+   [
+    "packages/jest-pattern/package.json",
+    "@jest/pattern"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/reporters|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-reporters/package.json",
+    "@jest/reporters"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/schemas|30.5.0",
+  "match @commit",
+  [
+   [
+    "packages/jest-schemas/package.json",
+    "@jest/schemas"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/snapshot-utils|30.5.1",
+  "match @commit",
+  [
+   [
+    "packages/jest-snapshot-utils/package.json",
+    "@jest/snapshot-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/source-map|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-source-map/package.json",
+    "@jest/source-map"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/test-result|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-test-result/package.json",
+    "@jest/test-result"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/test-sequencer|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-test-sequencer/package.json",
+    "@jest/test-sequencer"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/transform|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-transform/package.json",
+    "@jest/transform"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jest/types|30.5.1",
+  "match @commit",
+  [
+   [
+    "packages/jest-types/package.json",
+    "@jest/types"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jridgewell/gen-mapping|0.3.13",
+  "match @commit",
+  [
+   [
+    "packages/gen-mapping/package.json",
+    "@jridgewell/gen-mapping"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jridgewell/gen-mapping|0.4.0-beta.0",
+  "match @commit",
+  [
+   [
+    "packages/gen-mapping/package.json",
+    "@jridgewell/gen-mapping"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jridgewell/remapping|2.3.5",
+  "match @commit",
+  [
+   [
+    "packages/remapping/package.json",
+    "@jridgewell/remapping"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jridgewell/resolve-uri|3.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@jridgewell/resolve-uri"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jridgewell/resolve-uri|3.1.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@jridgewell/resolve-uri"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jridgewell/source-map|0.3.11",
+  "match @commit",
+  [
+   [
+    "packages/source-map/package.json",
+    "@jridgewell/source-map"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jridgewell/sourcemap-codec|1.6.0",
+  "match @commit",
+  [
+   [
+    "packages/sourcemap-codec/package.json",
+    "@jridgewell/sourcemap-codec"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jridgewell/trace-mapping|0.3.31",
+  "match @commit",
+  [
+   [
+    "packages/trace-mapping/package.json",
+    "@jridgewell/trace-mapping"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jridgewell/trace-mapping|0.3.9",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@jridgewell/trace-mapping"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jsonjoy.com/base64|1.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@jsonjoy.com/base64"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jsonjoy.com/buffers|1.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@jsonjoy.com/buffers"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jsonjoy.com/codegen|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@jsonjoy.com/codegen"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jsonjoy.com/fs-core|4.80.0",
+  "match elsewhere in repo @HEAD",
+  "packages/fs-core/package.json"
+ ],
+ [
+  "NPM|@jsonjoy.com/fs-fsa|4.80.0",
+  "match elsewhere in repo @HEAD",
+  "packages/fs-fsa/package.json"
+ ],
+ [
+  "NPM|@jsonjoy.com/fs-node|4.80.0",
+  "match elsewhere in repo @HEAD",
+  "packages/fs-node/package.json"
+ ],
+ [
+  "NPM|@jsonjoy.com/fs-node-builtins|4.80.0",
+  "match elsewhere in repo @HEAD",
+  "packages/fs-node-builtins/package.json"
+ ],
+ [
+  "NPM|@jsonjoy.com/fs-node-to-fsa|4.80.0",
+  "match elsewhere in repo @HEAD",
+  "packages/fs-node-to-fsa/package.json"
+ ],
+ [
+  "NPM|@jsonjoy.com/fs-node-utils|4.80.0",
+  "match elsewhere in repo @HEAD",
+  "packages/fs-node-utils/package.json"
+ ],
+ [
+  "NPM|@jsonjoy.com/fs-print|4.80.0",
+  "match elsewhere in repo @HEAD",
+  "packages/fs-print/package.json"
+ ],
+ [
+  "NPM|@jsonjoy.com/fs-snapshot|4.80.0",
+  "match elsewhere in repo @HEAD",
+  "packages/fs-snapshot/package.json"
+ ],
+ [
+  "NPM|@jsonjoy.com/json-pack|1.21.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@jsonjoy.com/json-pack"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jsonjoy.com/json-pointer|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@jsonjoy.com/json-pointer"
+   ]
+  ]
+ ],
+ [
+  "NPM|@jsonjoy.com/util|1.9.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@jsonjoy.com/util"
+   ]
+  ]
+ ],
+ [
+  "NPM|@keyv/bigmap|1.3.1",
+  "match elsewhere in repo @HEAD",
+  "core/bigmap/package.json"
+ ],
+ [
+  "NPM|@keyv/serialize|1.1.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "@keyv/mono-repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@leichtgewicht/ip-codec|2.0.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@leichtgewicht/ip-codec"
+   ]
+  ]
+ ],
+ [
+  "NPM|@nicolo-ribaudo/chokidar-2|2.1.8-no-fsevents.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@nicolo-ribaudo/chokidar-2"
+   ]
+  ]
+ ],
+ [
+  "NPM|@noble/hashes|1.8.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@noble/hashes"
+   ]
+  ]
+ ],
+ [
+  "NPM|@parcel/watcher|2.6.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@parcel/watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|@parcel/watcher-android-arm64|2.6.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "@parcel/watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|@parcel/watcher-darwin-arm64|2.6.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "@parcel/watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|@parcel/watcher-darwin-x64|2.6.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "@parcel/watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|@parcel/watcher-freebsd-x64|2.6.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "@parcel/watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|@parcel/watcher-linux-arm-glibc|2.6.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "@parcel/watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|@parcel/watcher-linux-arm-musl|2.6.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "@parcel/watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|@parcel/watcher-linux-arm64-glibc|2.6.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "@parcel/watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|@parcel/watcher-linux-arm64-musl|2.6.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "@parcel/watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|@parcel/watcher-linux-x64-glibc|2.6.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "@parcel/watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|@parcel/watcher-linux-x64-musl|2.6.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "@parcel/watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|@parcel/watcher-win32-arm64|2.6.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "@parcel/watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|@parcel/watcher-win32-x64|2.6.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "@parcel/watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|@peculiar/asn1-cms|2.11.1",
+  "match @HEAD",
+  [
+   [
+    "packages/cms/package.json",
+    "@peculiar/asn1-cms"
+   ]
+  ]
+ ],
+ [
+  "NPM|@peculiar/asn1-csr|2.11.1",
+  "match @HEAD",
+  [
+   [
+    "packages/csr/package.json",
+    "@peculiar/asn1-csr"
+   ]
+  ]
+ ],
+ [
+  "NPM|@peculiar/asn1-ecc|2.11.1",
+  "match @HEAD",
+  [
+   [
+    "packages/ecc/package.json",
+    "@peculiar/asn1-ecc"
+   ]
+  ]
+ ],
+ [
+  "NPM|@peculiar/asn1-pfx|2.11.1",
+  "match @HEAD",
+  [
+   [
+    "packages/pfx/package.json",
+    "@peculiar/asn1-pfx"
+   ]
+  ]
+ ],
+ [
+  "NPM|@peculiar/asn1-pkcs8|2.11.1",
+  "match @HEAD",
+  [
+   [
+    "packages/pkcs8/package.json",
+    "@peculiar/asn1-pkcs8"
+   ]
+  ]
+ ],
+ [
+  "NPM|@peculiar/asn1-pkcs9|2.11.1",
+  "match @HEAD",
+  [
+   [
+    "packages/pkcs9/package.json",
+    "@peculiar/asn1-pkcs9"
+   ]
+  ]
+ ],
+ [
+  "NPM|@peculiar/asn1-rsa|2.11.1",
+  "match @HEAD",
+  [
+   [
+    "packages/rsa/package.json",
+    "@peculiar/asn1-rsa"
+   ]
+  ]
+ ],
+ [
+  "NPM|@peculiar/asn1-schema|2.11.1",
+  "match @HEAD",
+  [
+   [
+    "packages/schema/package.json",
+    "@peculiar/asn1-schema"
+   ]
+  ]
+ ],
+ [
+  "NPM|@peculiar/asn1-x509|2.11.1",
+  "match @HEAD",
+  [
+   [
+    "packages/x509/package.json",
+    "@peculiar/asn1-x509"
+   ]
+  ]
+ ],
+ [
+  "NPM|@peculiar/asn1-x509-attr|2.11.1",
+  "match @HEAD",
+  [
+   [
+    "packages/x509-attr/package.json",
+    "@peculiar/asn1-x509-attr"
+   ]
+  ]
+ ],
+ [
+  "NPM|@peculiar/utils|2.0.3",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "@peculiar/utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|@peculiar/x509|1.14.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@peculiar/x509"
+   ]
+  ]
+ ],
+ [
+  "NPM|@pkgjs/parseargs|0.11.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@pkgjs/parseargs"
+   ]
+  ]
+ ],
+ [
+  "NPM|@pkgr/core|0.3.6",
+  "match elsewhere in repo @commit",
+  "packages/core/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-android-arm-eabi|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/android-arm-eabi/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-android-arm64|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/android-arm64/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-android-x64|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/android-x64/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-darwin-arm64|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/darwin-arm64/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-darwin-x64|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/darwin-x64/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-freebsd-arm64|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/freebsd-arm64/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-freebsd-x64|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/freebsd-x64/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-linux-arm-gnueabihf|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/linux-arm-gnueabihf/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-linux-arm-musleabihf|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/linux-arm-musleabihf/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-linux-arm64-gnu|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/linux-arm64-gnu/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-linux-arm64-musl|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/linux-arm64-musl/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-linux-loong64-gnu|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/linux-loong64-gnu/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-linux-loong64-musl|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/linux-loong64-musl/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-linux-ppc64-gnu|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/linux-ppc64-gnu/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-linux-ppc64-musl|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/linux-ppc64-musl/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-linux-riscv64-gnu|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/linux-riscv64-gnu/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-linux-riscv64-musl|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/linux-riscv64-musl/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-linux-s390x-gnu|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/linux-s390x-gnu/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-linux-x64-gnu|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/linux-x64-gnu/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-linux-x64-musl|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/linux-x64-musl/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-openbsd-x64|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/openbsd-x64/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-openharmony-arm64|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/openharmony-arm64/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-win32-arm64-msvc|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/win32-arm64-msvc/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-win32-ia32-msvc|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/win32-ia32-msvc/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-win32-x64-gnu|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/win32-x64-gnu/package.json"
+ ],
+ [
+  "NPM|@rollup/rollup-win32-x64-msvc|4.70.0",
+  "match elsewhere in repo @commit",
+  "npm/win32-x64-msvc/package.json"
+ ],
+ [
+  "NPM|@rtsao/scc|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@rtsao/scc"
+   ]
+  ]
+ ],
+ [
+  "NPM|@sinclair/typebox|0.34.52",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "@sinclair/typebox"
+   ]
+  ]
+ ],
+ [
+  "NPM|@sinonjs/commons|3.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@sinonjs/commons"
+   ]
+  ]
+ ],
+ [
+  "NPM|@sinonjs/fake-timers|15.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@sinonjs/fake-timers"
+   ]
+  ]
+ ],
+ [
+  "NPM|@tsconfig/node10|1.0.14",
+  "no match: no manifest found @commit",
+  []
+ ],
+ [
+  "NPM|@tsconfig/node12|1.0.11",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "NPM|@tsconfig/node14|1.0.3",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "NPM|@tsconfig/node16|1.0.4",
+  "no match: no manifest found @commit",
+  []
+ ],
+ [
+  "NPM|@types/babel__core|7.20.5",
+  "match @HEAD",
+  [
+   [
+    "types/babel__core/package.json",
+    "@types/babel__core"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/babel__generator|7.27.0",
+  "match @HEAD",
+  [
+   [
+    "types/babel__generator/package.json",
+    "@types/babel__generator"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/babel__template|7.4.4",
+  "match @HEAD",
+  [
+   [
+    "types/babel__template/package.json",
+    "@types/babel__template"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/babel__traverse|7.28.0",
+  "match @HEAD",
+  [
+   [
+    "types/babel__traverse/package.json",
+    "@types/babel__traverse"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/body-parser|1.19.6",
+  "match @HEAD",
+  [
+   [
+    "types/body-parser/package.json",
+    "@types/body-parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/bonjour|3.5.13",
+  "match @HEAD",
+  [
+   [
+    "types/bonjour/package.json",
+    "@types/bonjour"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/connect|3.4.38",
+  "match @HEAD",
+  [
+   [
+    "types/connect/package.json",
+    "@types/connect"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/connect-history-api-fallback|1.5.4",
+  "match @HEAD",
+  [
+   [
+    "types/connect-history-api-fallback/package.json",
+    "@types/connect-history-api-fallback"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/esrecurse|4.3.1",
+  "match @HEAD",
+  [
+   [
+    "types/esrecurse/package.json",
+    "@types/esrecurse"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/estree|1.0.10",
+  "match @HEAD",
+  [
+   [
+    "types/estree/package.json",
+    "@types/estree"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/estree|1.0.11",
+  "match @HEAD",
+  [
+   [
+    "types/estree/package.json",
+    "@types/estree"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/express|5.0.6",
+  "match @HEAD",
+  [
+   [
+    "types/express/package.json",
+    "@types/express"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/express-serve-static-core|5.1.3",
+  "match @HEAD",
+  [
+   [
+    "types/express-serve-static-core/package.json",
+    "@types/express-serve-static-core"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/http-errors|2.0.5",
+  "match @HEAD",
+  [
+   [
+    "types/http-errors/package.json",
+    "@types/http-errors"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/istanbul-lib-coverage|2.0.6",
+  "match @HEAD",
+  [
+   [
+    "types/istanbul-lib-coverage/package.json",
+    "@types/istanbul-lib-coverage"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/istanbul-lib-report|3.0.3",
+  "match @HEAD",
+  [
+   [
+    "types/istanbul-lib-report/package.json",
+    "@types/istanbul-lib-report"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/istanbul-reports|3.0.4",
+  "match @HEAD",
+  [
+   [
+    "types/istanbul-reports/package.json",
+    "@types/istanbul-reports"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/jsesc|2.5.1",
+  "match @HEAD",
+  [
+   [
+    "types/jsesc/package.json",
+    "@types/jsesc"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/json-schema|7.0.15",
+  "match @HEAD",
+  [
+   [
+    "types/json-schema/package.json",
+    "@types/json-schema"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/json5|0.0.29",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "definitely-typed"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/node|26.6.11",
+  "match @HEAD",
+  [
+   [
+    "types/node/package.json",
+    "@types/node"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/node|26.6.6",
+  "match @HEAD",
+  [
+   [
+    "types/node/package.json",
+    "@types/node"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/qs|6.15.1",
+  "match @HEAD",
+  [
+   [
+    "types/qs/package.json",
+    "@types/qs"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/range-parser|1.2.7",
+  "match @HEAD",
+  [
+   [
+    "types/range-parser/package.json",
+    "@types/range-parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/send|1.2.1",
+  "match @HEAD",
+  [
+   [
+    "types/send/package.json",
+    "@types/send"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/serve-index|1.9.4",
+  "match @HEAD",
+  [
+   [
+    "types/serve-index/package.json",
+    "@types/serve-index"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/serve-static|2.2.0",
+  "match @HEAD",
+  [
+   [
+    "types/serve-static/package.json",
+    "@types/serve-static"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/stack-utils|2.0.3",
+  "match @HEAD",
+  [
+   [
+    "types/stack-utils/package.json",
+    "@types/stack-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/ws|8.18.2",
+  "match @HEAD",
+  [
+   [
+    "types/ws/package.json",
+    "@types/ws"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/yargs|17.0.35",
+  "match @HEAD",
+  [
+   [
+    "types/yargs/package.json",
+    "@types/yargs"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/yargs-parser|21.0.3",
+  "match @HEAD",
+  [
+   [
+    "types/yargs-parser/package.json",
+    "@types/yargs-parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript-eslint/project-service|8.72.2",
+  "match @HEAD",
+  [
+   [
+    "packages/project-service/package.json",
+    "@typescript-eslint/project-service"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript-eslint/scope-manager|8.72.2",
+  "match @HEAD",
+  [
+   [
+    "packages/scope-manager/package.json",
+    "@typescript-eslint/scope-manager"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript-eslint/tsconfig-utils|8.72.2",
+  "match @HEAD",
+  [
+   [
+    "packages/tsconfig-utils/package.json",
+    "@typescript-eslint/tsconfig-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript-eslint/type-utils|8.72.2",
+  "match @HEAD",
+  [
+   [
+    "packages/type-utils/package.json",
+    "@typescript-eslint/type-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript-eslint/types|8.72.2",
+  "match @HEAD",
+  [
+   [
+    "packages/types/package.json",
+    "@typescript-eslint/types"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript-eslint/typescript-estree|8.72.2",
+  "match @HEAD",
+  [
+   [
+    "packages/typescript-estree/package.json",
+    "@typescript-eslint/typescript-estree"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript-eslint/utils|8.72.2",
+  "match @HEAD",
+  [
+   [
+    "packages/utils/package.json",
+    "@typescript-eslint/utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript-eslint/visitor-keys|8.72.2",
+  "match @HEAD",
+  [
+   [
+    "packages/visitor-keys/package.json",
+    "@typescript-eslint/visitor-keys"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-aix-ppc64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-darwin-arm64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-darwin-x64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-freebsd-arm64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-freebsd-x64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-linux-arm|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-linux-arm64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-linux-loong64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-linux-mips64el|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-linux-ppc64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-linux-riscv64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-linux-s390x|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-linux-x64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-netbsd-arm64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-netbsd-x64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-openbsd-arm64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-openbsd-x64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-sunos-x64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-win32-arm64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript/typescript-win32-x64|7.0.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|@ungap/structured-clone|1.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@ungap/structured-clone"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-android-arm-eabi|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-android-arm64|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-darwin-arm64|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-darwin-x64|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-freebsd-x64|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-linux-arm-gnueabihf|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-linux-arm-musleabihf|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-linux-arm64-gnu|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-linux-arm64-musl|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-linux-loong64-gnu|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-linux-loong64-musl|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-linux-ppc64-gnu|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-linux-riscv64-gnu|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-linux-riscv64-musl|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-linux-s390x-gnu|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-linux-x64-gnu|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-linux-x64-musl|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-openharmony-arm64|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-win32-arm64-msvc|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-win32-ia32-msvc|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@unrs/resolver-binding-win32-x64-msvc|1.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|@vue/compiler-core|3.5.45",
+  "match @HEAD",
+  [
+   [
+    "packages/compiler-core/package.json",
+    "@vue/compiler-core"
+   ]
+  ]
+ ],
+ [
+  "NPM|@vue/compiler-dom|3.5.45",
+  "match @HEAD",
+  [
+   [
+    "packages/compiler-dom/package.json",
+    "@vue/compiler-dom"
+   ]
+  ]
+ ],
+ [
+  "NPM|@vue/compiler-sfc|3.5.45",
+  "match @HEAD",
+  [
+   [
+    "packages/compiler-sfc/package.json",
+    "@vue/compiler-sfc"
+   ]
+  ]
+ ],
+ [
+  "NPM|@vue/compiler-ssr|3.5.45",
+  "match @HEAD",
+  [
+   [
+    "packages/compiler-ssr/package.json",
+    "@vue/compiler-ssr"
+   ]
+  ]
+ ],
+ [
+  "NPM|@vue/reactivity|3.5.45",
+  "match @HEAD",
+  [
+   [
+    "packages/reactivity/package.json",
+    "@vue/reactivity"
+   ]
+  ]
+ ],
+ [
+  "NPM|@vue/runtime-core|3.5.45",
+  "match @HEAD",
+  [
+   [
+    "packages/runtime-core/package.json",
+    "@vue/runtime-core"
+   ]
+  ]
+ ],
+ [
+  "NPM|@vue/runtime-dom|3.5.45",
+  "match @HEAD",
+  [
+   [
+    "packages/runtime-dom/package.json",
+    "@vue/runtime-dom"
+   ]
+  ]
+ ],
+ [
+  "NPM|@vue/server-renderer|3.5.45",
+  "match @HEAD",
+  [
+   [
+    "packages/server-renderer/package.json",
+    "@vue/server-renderer"
+   ]
+  ]
+ ],
+ [
+  "NPM|@vue/shared|3.5.45",
+  "match @HEAD",
+  [
+   [
+    "packages/shared/package.json",
+    "@vue/shared"
+   ]
+  ]
+ ],
+ [
+  "NPM|@webassemblyjs/ast|1.14.1",
+  "match elsewhere in repo @commit",
+  "packages/ast/package.json"
+ ],
+ [
+  "NPM|@webassemblyjs/floating-point-hex-parser|1.13.2",
+  "match elsewhere in repo @commit",
+  "packages/floating-point-hex-parser/package.json"
+ ],
+ [
+  "NPM|@webassemblyjs/helper-api-error|1.13.2",
+  "match @commit",
+  [
+   [
+    "packages/helper-api-error/package.json",
+    "@webassemblyjs/helper-api-error"
+   ]
+  ]
+ ],
+ [
+  "NPM|@webassemblyjs/helper-buffer|1.14.1",
+  "match elsewhere in repo @commit",
+  "packages/helper-buffer/package.json"
+ ],
+ [
+  "NPM|@webassemblyjs/helper-numbers|1.13.2",
+  "match elsewhere in repo @commit",
+  "packages/helper-numbers/package.json"
+ ],
+ [
+  "NPM|@webassemblyjs/helper-wasm-bytecode|1.13.2",
+  "match elsewhere in repo @commit",
+  "packages/helper-wasm-bytecode/package.json"
+ ],
+ [
+  "NPM|@webassemblyjs/helper-wasm-section|1.14.1",
+  "match elsewhere in repo @commit",
+  "packages/helper-wasm-section/package.json"
+ ],
+ [
+  "NPM|@webassemblyjs/ieee754|1.13.2",
+  "match @commit",
+  [
+   [
+    "packages/ieee754/package.json",
+    "@webassemblyjs/ieee754"
+   ]
+  ]
+ ],
+ [
+  "NPM|@webassemblyjs/leb128|1.13.2",
+  "match @commit",
+  [
+   [
+    "packages/leb128/package.json",
+    "@webassemblyjs/leb128"
+   ]
+  ]
+ ],
+ [
+  "NPM|@webassemblyjs/utf8|1.13.2",
+  "match elsewhere in repo @commit",
+  "packages/utf8/package.json"
+ ],
+ [
+  "NPM|@webassemblyjs/wasm-edit|1.14.1",
+  "match elsewhere in repo @commit",
+  "packages/wasm-edit/package.json"
+ ],
+ [
+  "NPM|@webassemblyjs/wasm-gen|1.14.1",
+  "match elsewhere in repo @commit",
+  "packages/wasm-gen/package.json"
+ ],
+ [
+  "NPM|@webassemblyjs/wasm-opt|1.14.1",
+  "match elsewhere in repo @commit",
+  "packages/wasm-opt/package.json"
+ ],
+ [
+  "NPM|@webassemblyjs/wasm-parser|1.14.1",
+  "match elsewhere in repo @commit",
+  "packages/wasm-parser/package.json"
+ ],
+ [
+  "NPM|@webassemblyjs/wast-printer|1.14.1",
+  "match elsewhere in repo @commit",
+  "packages/wast-printer/package.json"
+ ],
+ [
+  "NPM|@xtuc/ieee754|1.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@xtuc/ieee754"
+   ]
+  ]
+ ],
+ [
+  "NPM|@xtuc/long|4.2.2",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "long"
+   ]
+  ]
+ ],
+ [
+  "NPM|accepts|1.3.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "accepts"
+   ]
+  ]
+ ],
+ [
+  "NPM|accepts|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "accepts"
+   ]
+  ]
+ ],
+ [
+  "NPM|acorn|8.19.0",
+  "match elsewhere in repo @commit",
+  "acorn/package.json"
+ ],
+ [
+  "NPM|acorn-jsx|5.3.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "acorn-jsx"
+   ]
+  ]
+ ],
+ [
+  "NPM|acorn-walk|8.3.5",
+  "match elsewhere in repo @commit",
+  "acorn-walk/package.json"
+ ],
+ [
+  "NPM|agent-base|6.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "agent-base"
+   ]
+  ]
+ ],
+ [
+  "NPM|ajv|6.15.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ajv"
+   ]
+  ]
+ ],
+ [
+  "NPM|ajv|8.20.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ajv"
+   ]
+  ]
+ ],
+ [
+  "NPM|ajv-formats|3.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ajv-formats"
+   ]
+  ]
+ ],
+ [
+  "NPM|ajv-keywords|5.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ajv-keywords"
+   ]
+  ]
+ ],
+ [
+  "NPM|ansi-escapes|4.3.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ansi-escapes"
+   ]
+  ]
+ ],
+ [
+  "NPM|ansi-regex|2.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ansi-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|ansi-regex|5.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ansi-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|ansi-regex|6.6.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ansi-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|ansi-styles|2.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ansi-styles"
+   ]
+  ]
+ ],
+ [
+  "NPM|ansi-styles|3.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ansi-styles"
+   ]
+  ]
+ ],
+ [
+  "NPM|ansi-styles|4.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ansi-styles"
+   ]
+  ]
+ ],
+ [
+  "NPM|ansi-styles|5.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ansi-styles"
+   ]
+  ]
+ ],
+ [
+  "NPM|ansi-styles|6.2.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ansi-styles"
+   ]
+  ]
+ ],
+ [
+  "NPM|anymatch|1.3.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "anymatch"
+   ]
+  ]
+ ],
+ [
+  "NPM|anymatch|3.1.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "anymatch"
+   ]
+  ]
+ ],
+ [
+  "NPM|arg|4.1.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "arg"
+   ]
+  ]
+ ],
+ [
+  "NPM|argparse|1.0.10",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "argparse"
+   ]
+  ]
+ ],
+ [
+  "NPM|argparse|3.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "argparse"
+   ]
+  ]
+ ],
+ [
+  "NPM|arr-diff|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "arr-diff"
+   ]
+  ]
+ ],
+ [
+  "NPM|arr-diff|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "arr-diff"
+   ]
+  ]
+ ],
+ [
+  "NPM|arr-flatten|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "arr-flatten"
+   ]
+  ]
+ ],
+ [
+  "NPM|arr-union|3.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "arr-union"
+   ]
+  ]
+ ],
+ [
+  "NPM|array-buffer-byte-length|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "array-buffer-byte-length"
+   ]
+  ]
+ ],
+ [
+  "NPM|array-each|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "array-each"
+   ]
+  ]
+ ],
+ [
+  "NPM|array-includes|3.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "array-includes"
+   ]
+  ]
+ ],
+ [
+  "NPM|array-slice|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "array-slice"
+   ]
+  ]
+ ],
+ [
+  "NPM|array-unique|0.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "array-unique"
+   ]
+  ]
+ ],
+ [
+  "NPM|array-unique|0.3.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "array-unique"
+   ]
+  ]
+ ],
+ [
+  "NPM|array.prototype.findlast|1.2.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "array.prototype.findlast"
+   ]
+  ]
+ ],
+ [
+  "NPM|array.prototype.findlastindex|1.2.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "array.prototype.findlastindex"
+   ]
+  ]
+ ],
+ [
+  "NPM|array.prototype.flat|1.3.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "array.prototype.flat"
+   ]
+  ]
+ ],
+ [
+  "NPM|array.prototype.flatmap|1.3.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "array.prototype.flatmap"
+   ]
+  ]
+ ],
+ [
+  "NPM|array.prototype.tosorted|1.1.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "array.prototype.tosorted"
+   ]
+  ]
+ ],
+ [
+  "NPM|arraybuffer.prototype.slice|1.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "arraybuffer.prototype.slice"
+   ]
+  ]
+ ],
+ [
+  "NPM|asn1js|3.1.0",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "asn1js"
+   ]
+  ]
+ ],
+ [
+  "NPM|assign-symbols|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "assign-symbols"
+   ]
+  ]
+ ],
+ [
+  "NPM|async-done|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "async-done"
+   ]
+  ]
+ ],
+ [
+  "NPM|async-each|1.0.6",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|async-function|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "async-function"
+   ]
+  ]
+ ],
+ [
+  "NPM|async-generator-function|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "async-generator-function"
+   ]
+  ]
+ ],
+ [
+  "NPM|async-settle|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "async-settle"
+   ]
+  ]
+ ],
+ [
+  "NPM|asynckit|0.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "asynckit"
+   ]
+  ]
+ ],
+ [
+  "NPM|available-typed-arrays|1.0.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "available-typed-arrays"
+   ]
+  ]
+ ],
+ [
+  "NPM|b4a|1.9.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "b4a"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-code-frame|6.26.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-core|6.26.3",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-generator|6.26.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-helper-builder-binary-assignment-operator-visitor|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-helper-call-delegate|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-helper-define-map|6.26.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-helper-explode-assignable-expression|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-helper-function-name|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-helper-get-function-arity|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-helper-hoist-variables|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-helper-optimise-call-expression|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-helper-regex|6.26.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-helper-remap-async-to-generator|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-helper-replace-supers|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-helpers|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-jest|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/babel-jest/package.json",
+    "babel-jest"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-messages|6.23.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-check-es2015-constants|6.22.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-istanbul|8.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "babel-plugin-istanbul"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-jest-hoist|30.5.0",
+  "match @commit",
+  [
+   [
+    "packages/babel-plugin-jest-hoist/package.json",
+    "babel-plugin-jest-hoist"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-syntax-async-functions|6.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-syntax-exponentiation-operator|6.13.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-syntax-trailing-function-commas|6.22.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-async-to-generator|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-arrow-functions|6.22.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-block-scoped-functions|6.22.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-block-scoping|6.26.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-classes|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-computed-properties|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-destructuring|6.23.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-duplicate-keys|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-for-of|6.23.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-function-name|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-literals|6.22.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-modules-amd|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-modules-commonjs|6.26.2",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-modules-systemjs|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-modules-umd|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-object-super|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-parameters|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-shorthand-properties|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-spread|6.22.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-sticky-regex|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-template-literals|6.22.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-typeof-symbol|6.23.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-unicode-regex|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-exponentiation-operator|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-regenerator|6.26.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-strict-mode|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-polyfill|6.26.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-preset-current-node-syntax|1.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "babel-preset-current-node-syntax"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-preset-jest|30.5.0",
+  "match @commit",
+  [
+   [
+    "packages/babel-preset-jest/package.json",
+    "babel-preset-jest"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-register|6.26.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-runtime|6.26.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-template|6.26.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-traverse|6.26.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-types|6.26.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babylon|6.18.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "babylon"
+   ]
+  ]
+ ],
+ [
+  "NPM|bach|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "bach"
+   ]
+  ]
+ ],
+ [
+  "NPM|balanced-match|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "balanced-match"
+   ]
+  ]
+ ],
+ [
+  "NPM|balanced-match|4.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "balanced-match"
+   ]
+  ]
+ ],
+ [
+  "NPM|bare-events|2.10.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "bare-events"
+   ]
+  ]
+ ],
+ [
+  "NPM|base|0.11.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "base"
+   ]
+  ]
+ ],
+ [
+  "NPM|base64-js|1.5.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "base64-js"
+   ]
+  ]
+ ],
+ [
+  "NPM|baseline-browser-mapping|2.11.35",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "baseline-browser-mapping"
+   ]
+  ]
+ ],
+ [
+  "NPM|baseline-browser-mapping|2.11.43",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "baseline-browser-mapping"
+   ]
+  ]
+ ],
+ [
+  "NPM|batch|0.6.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "batch"
+   ]
+  ]
+ ],
+ [
+  "NPM|binary-extensions|1.13.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "binary-extensions"
+   ]
+  ]
+ ],
+ [
+  "NPM|binary-extensions|2.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "binary-extensions"
+   ]
+  ]
+ ],
+ [
+  "NPM|bindings|1.5.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "bindings"
+   ]
+  ]
+ ],
+ [
+  "NPM|bl|5.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "bl"
+   ]
+  ]
+ ],
+ [
+  "NPM|body-parser|2.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "body-parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|bonjour-service|1.4.4",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "bonjour-service"
+   ]
+  ]
+ ],
+ [
+  "NPM|brace-expansion|1.1.21",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "brace-expansion"
+   ]
+  ]
+ ],
+ [
+  "NPM|brace-expansion|1.1.22",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "brace-expansion"
+   ]
+  ]
+ ],
+ [
+  "NPM|brace-expansion|2.1.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "brace-expansion"
+   ]
+  ]
+ ],
+ [
+  "NPM|brace-expansion|5.0.12",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "brace-expansion"
+   ]
+  ]
+ ],
+ [
+  "NPM|brace-expansion|5.1.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "brace-expansion"
+   ]
+  ]
+ ],
+ [
+  "NPM|braces|1.8.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "braces"
+   ]
+  ]
+ ],
+ [
+  "NPM|braces|2.3.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "braces"
+   ]
+  ]
+ ],
+ [
+  "NPM|braces|3.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "braces"
+   ]
+  ]
+ ],
+ [
+  "NPM|browser-stdout|1.3.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "browser-stdout"
+   ]
+  ]
+ ],
+ [
+  "NPM|browserslist|3.2.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "browserslist"
+   ]
+  ]
+ ],
+ [
+  "NPM|browserslist|4.29.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "browserslist"
+   ]
+  ]
+ ],
+ [
+  "NPM|browserslist|4.29.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "browserslist"
+   ]
+  ]
+ ],
+ [
+  "NPM|bs-logger|0.2.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "bs-logger"
+   ]
+  ]
+ ],
+ [
+  "NPM|bser|2.1.2",
+  "match elsewhere in repo @HEAD",
+  "watchman/node/bser/package.json"
+ ],
+ [
+  "NPM|buffer|6.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "buffer"
+   ]
+  ]
+ ],
+ [
+  "NPM|buffer-from|1.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "buffer-from"
+   ]
+  ]
+ ],
+ [
+  "NPM|builtin-modules|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "builtin-modules"
+   ]
+  ]
+ ],
+ [
+  "NPM|bundle-name|4.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "bundle-name"
+   ]
+  ]
+ ],
+ [
+  "NPM|bytes|3.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "bytes"
+   ]
+  ]
+ ],
+ [
+  "NPM|bytestreamjs|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "bytestreamjs"
+   ]
+  ]
+ ],
+ [
+  "NPM|cache-base|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "cache-base"
+   ]
+  ]
+ ],
+ [
+  "NPM|cacheable|2.5.0",
+  "match @HEAD",
+  [
+   [
+    "packages/cacheable/package.json",
+    "cacheable"
+   ]
+  ]
+ ],
+ [
+  "NPM|call-bind|1.0.9",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "call-bind"
+   ]
+  ]
+ ],
+ [
+  "NPM|call-bind-apply-helpers|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "call-bind-apply-helpers"
+   ]
+  ]
+ ],
+ [
+  "NPM|call-bound|1.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "call-bound"
+   ]
+  ]
+ ],
+ [
+  "NPM|callsites|3.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "callsites"
+   ]
+  ]
+ ],
+ [
+  "NPM|camelcase|5.3.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "camelcase"
+   ]
+  ]
+ ],
+ [
+  "NPM|camelcase|6.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "camelcase"
+   ]
+  ]
+ ],
+ [
+  "NPM|caniuse-lite|1.0.30001823",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "caniuse-lite"
+   ]
+  ]
+ ],
+ [
+  "NPM|caniuse-lite|1.0.30001832",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "caniuse-lite"
+   ]
+  ]
+ ],
+ [
+  "NPM|chalk|1.1.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "chalk"
+   ]
+  ]
+ ],
+ [
+  "NPM|chalk|2.4.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "chalk"
+   ]
+  ]
+ ],
+ [
+  "NPM|chalk|4.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "chalk"
+   ]
+  ]
+ ],
+ [
+  "NPM|char-regex|1.0.2",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "char-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|chokidar|1.7.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "chokidar"
+   ]
+  ]
+ ],
+ [
+  "NPM|chokidar|3.6.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "chokidar"
+   ]
+  ]
+ ],
+ [
+  "NPM|chokidar|5.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "chokidar"
+   ]
+  ]
+ ],
+ [
+  "NPM|chrome-trace-event|1.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "chrome-trace-event"
+   ]
+  ]
+ ],
+ [
+  "NPM|ci-info|4.5.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ci-info"
+   ]
+  ]
+ ],
+ [
+  "NPM|cjs-module-lexer|2.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "cjs-module-lexer"
+   ]
+  ]
+ ],
+ [
+  "NPM|class-utils|0.3.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "class-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|cliui|7.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "cliui"
+   ]
+  ]
+ ],
+ [
+  "NPM|cliui|8.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "cliui"
+   ]
+  ]
+ ],
+ [
+  "NPM|clone|2.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "clone"
+   ]
+  ]
+ ],
+ [
+  "NPM|clone-deep|4.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "clone-deep"
+   ]
+  ]
+ ],
+ [
+  "NPM|co|4.6.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "co"
+   ]
+  ]
+ ],
+ [
+  "NPM|collect-v8-coverage|1.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "collect-v8-coverage"
+   ]
+  ]
+ ],
+ [
+  "NPM|collection-visit|1.0.0",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "collection-visit"
+   ]
+  ]
+ ],
+ [
+  "NPM|color-convert|1.9.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "color-convert"
+   ]
+  ]
+ ],
+ [
+  "NPM|color-convert|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "color-convert"
+   ]
+  ]
+ ],
+ [
+  "NPM|color-name|1.1.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "color-name"
+   ]
+  ]
+ ],
+ [
+  "NPM|color-name|1.1.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "color-name"
+   ]
+  ]
+ ],
+ [
+  "NPM|combined-stream|1.0.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "combined-stream"
+   ]
+  ]
+ ],
+ [
+  "NPM|commander|14.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "commander"
+   ]
+  ]
+ ],
+ [
+  "NPM|commander|2.20.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "commander"
+   ]
+  ]
+ ],
+ [
+  "NPM|commander|6.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "commander"
+   ]
+  ]
+ ],
+ [
+  "NPM|component-emitter|1.3.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "component-emitter"
+   ]
+  ]
+ ],
+ [
+  "NPM|compressible|2.0.18",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "compressible"
+   ]
+  ]
+ ],
+ [
+  "NPM|compression|1.8.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "compression"
+   ]
+  ]
+ ],
+ [
+  "NPM|concat-map|0.0.1",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|connect-history-api-fallback|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "connect-history-api-fallback"
+   ]
+  ]
+ ],
+ [
+  "NPM|content-disposition|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "content-disposition"
+   ]
+  ]
+ ],
+ [
+  "NPM|content-type|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "content-type"
+   ]
+  ]
+ ],
+ [
+  "NPM|convert-source-map|1.9.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "convert-source-map"
+   ]
+  ]
+ ],
+ [
+  "NPM|convert-source-map|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "convert-source-map"
+   ]
+  ]
+ ],
+ [
+  "NPM|cookie|0.7.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "cookie"
+   ]
+  ]
+ ],
+ [
+  "NPM|cookie-signature|1.2.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "cookie-signature"
+   ]
+  ]
+ ],
+ [
+  "NPM|copy-descriptor|0.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "copy-descriptor"
+   ]
+  ]
+ ],
+ [
+  "NPM|copy-props|4.0.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|core-js|2.6.12",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "core-js"
+   ]
+  ]
+ ],
+ [
+  "NPM|core-util-is|1.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "core-util-is"
+   ]
+  ]
+ ],
+ [
+  "NPM|create-require|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "create-require"
+   ]
+  ]
+ ],
+ [
+  "NPM|cross-spawn|7.0.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "cross-spawn"
+   ]
+  ]
+ ],
+ [
+  "NPM|csstype|3.2.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "csstype"
+   ]
+  ]
+ ],
+ [
+  "NPM|csstype|3.2.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "csstype"
+   ]
+  ]
+ ],
+ [
+  "NPM|data-view-buffer|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "data-view-buffer"
+   ]
+  ]
+ ],
+ [
+  "NPM|data-view-byte-length|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "data-view-byte-length"
+   ]
+  ]
+ ],
+ [
+  "NPM|data-view-byte-offset|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "data-view-byte-offset"
+   ]
+  ]
+ ],
+ [
+  "NPM|debug|2.6.9",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "debug"
+   ]
+  ]
+ ],
+ [
+  "NPM|debug|3.2.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "debug"
+   ]
+  ]
+ ],
+ [
+  "NPM|debug|4.4.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "debug"
+   ]
+  ]
+ ],
+ [
+  "NPM|decode-uri-component|0.2.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "decode-uri-component"
+   ]
+  ]
+ ],
+ [
+  "NPM|dedent|1.7.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "dedent"
+   ]
+  ]
+ ],
+ [
+  "NPM|deep-is|0.1.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "deep-is"
+   ]
+  ]
+ ],
+ [
+  "NPM|deepmerge|4.3.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "deepmerge"
+   ]
+  ]
+ ],
+ [
+  "NPM|default-browser|5.5.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "default-browser"
+   ]
+  ]
+ ],
+ [
+  "NPM|default-browser-id|5.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "default-browser-id"
+   ]
+  ]
+ ],
+ [
+  "NPM|define-data-property|1.1.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "define-data-property"
+   ]
+  ]
+ ],
+ [
+  "NPM|define-lazy-prop|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "define-lazy-prop"
+   ]
+  ]
+ ],
+ [
+  "NPM|define-properties|1.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "define-properties"
+   ]
+  ]
+ ],
+ [
+  "NPM|define-property|0.2.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "define-property"
+   ]
+  ]
+ ],
+ [
+  "NPM|define-property|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "define-property"
+   ]
+  ]
+ ],
+ [
+  "NPM|define-property|2.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "define-property"
+   ]
+  ]
+ ],
+ [
+  "NPM|delayed-stream|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "delayed-stream"
+   ]
+  ]
+ ],
+ [
+  "NPM|depd|1.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "depd"
+   ]
+  ]
+ ],
+ [
+  "NPM|depd|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "depd"
+   ]
+  ]
+ ],
+ [
+  "NPM|destroy|1.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "destroy"
+   ]
+  ]
+ ],
+ [
+  "NPM|detect-file|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "detect-file"
+   ]
+  ]
+ ],
+ [
+  "NPM|detect-indent|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "detect-indent"
+   ]
+  ]
+ ],
+ [
+  "NPM|detect-libc|2.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "detect-libc"
+   ]
+  ]
+ ],
+ [
+  "NPM|detect-newline|3.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "detect-newline"
+   ]
+  ]
+ ],
+ [
+  "NPM|diff|4.0.4",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "diff"
+   ]
+  ]
+ ],
+ [
+  "NPM|diff|9.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "diff"
+   ]
+  ]
+ ],
+ [
+  "NPM|dns-packet|5.6.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "dns-packet"
+   ]
+  ]
+ ],
+ [
+  "NPM|doctrine|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "doctrine"
+   ]
+  ]
+ ],
+ [
+  "NPM|dunder-proto|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "dunder-proto"
+   ]
+  ]
+ ],
+ [
+  "NPM|each-props|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "each-props"
+   ]
+  ]
+ ],
+ [
+  "NPM|eastasianwidth|0.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "eastasianwidth"
+   ]
+  ]
+ ],
+ [
+  "NPM|ee-first|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ee-first"
+   ]
+  ]
+ ],
+ [
+  "NPM|electron-to-chromium|1.5.479",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "electron-to-chromium"
+   ]
+  ]
+ ],
+ [
+  "NPM|electron-to-chromium|1.5.503",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "electron-to-chromium"
+   ]
+  ]
+ ],
+ [
+  "NPM|emittery|0.13.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "emittery"
+   ]
+  ]
+ ],
+ [
+  "NPM|emoji-regex|8.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "emoji-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|emoji-regex|9.2.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "emoji-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|encodeurl|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "encodeurl"
+   ]
+  ]
+ ],
+ [
+  "NPM|end-of-stream|1.4.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "end-of-stream"
+   ]
+  ]
+ ],
+ [
+  "NPM|enhanced-resolve|5.26.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "enhanced-resolve"
+   ]
+  ]
+ ],
+ [
+  "NPM|entities|7.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "entities"
+   ]
+  ]
+ ],
+ [
+  "NPM|envinfo|7.21.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "envinfo"
+   ]
+  ]
+ ],
+ [
+  "NPM|error-ex|1.3.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "error-ex"
+   ]
+  ]
+ ],
+ [
+  "NPM|es-abstract|1.24.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "es-abstract"
+   ]
+  ]
+ ],
+ [
+  "NPM|es-abstract-get|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "es-abstract-get"
+   ]
+  ]
+ ],
+ [
+  "NPM|es-define-property|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "es-define-property"
+   ]
+  ]
+ ],
+ [
+  "NPM|es-errors|1.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "es-errors"
+   ]
+  ]
+ ],
+ [
+  "NPM|es-iterator-helpers|1.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "es-iterator-helpers"
+   ]
+  ]
+ ],
+ [
+  "NPM|es-module-lexer|2.3.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "es-module-lexer"
+   ]
+  ]
+ ],
+ [
+  "NPM|es-object-atoms|1.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "es-object-atoms"
+   ]
+  ]
+ ],
+ [
+  "NPM|es-set-tostringtag|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "es-set-tostringtag"
+   ]
+  ]
+ ],
+ [
+  "NPM|es-shim-unscopables|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "es-shim-unscopables"
+   ]
+  ]
+ ],
+ [
+  "NPM|es-to-primitive|1.3.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "es-to-primitive"
+   ]
+  ]
+ ],
+ [
+  "NPM|escalade|3.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "escalade"
+   ]
+  ]
+ ],
+ [
+  "NPM|escape-html|1.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "escape-html"
+   ]
+  ]
+ ],
+ [
+  "NPM|escape-string-regexp|1.0.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "escape-string-regexp"
+   ]
+  ]
+ ],
+ [
+  "NPM|escape-string-regexp|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "escape-string-regexp"
+   ]
+  ]
+ ],
+ [
+  "NPM|escape-string-regexp|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "escape-string-regexp"
+   ]
+  ]
+ ],
+ [
+  "NPM|eslint-import-resolver-node|0.3.10",
+  "match @commit",
+  [
+   [
+    "resolvers/node/package.json",
+    "eslint-import-resolver-node"
+   ]
+  ]
+ ],
+ [
+  "NPM|eslint-module-utils|2.14.0",
+  "match @commit",
+  [
+   [
+    "utils/package.json",
+    "eslint-module-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|eslint-scope|9.1.2",
+  "match @commit",
+  [
+   [
+    "packages/eslint-scope/package.json",
+    "eslint-scope"
+   ]
+  ]
+ ],
+ [
+  "NPM|eslint-visitor-keys|3.4.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "eslint-visitor-keys"
+   ]
+  ]
+ ],
+ [
+  "NPM|eslint-visitor-keys|5.0.1",
+  "match @commit",
+  [
+   [
+    "packages/eslint-visitor-keys/package.json",
+    "eslint-visitor-keys"
+   ]
+  ]
+ ],
+ [
+  "NPM|espree|11.2.0",
+  "match @commit",
+  [
+   [
+    "packages/espree/package.json",
+    "espree"
+   ]
+  ]
+ ],
+ [
+  "NPM|esprima|4.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "esprima"
+   ]
+  ]
+ ],
+ [
+  "NPM|esquery|1.7.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "esquery"
+   ]
+  ]
+ ],
+ [
+  "NPM|esrecurse|4.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "esrecurse"
+   ]
+  ]
+ ],
+ [
+  "NPM|estraverse|5.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "estraverse"
+   ]
+  ]
+ ],
+ [
+  "NPM|estree-walker|2.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "estree-walker"
+   ]
+  ]
+ ],
+ [
+  "NPM|esutils|2.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "esutils"
+   ]
+  ]
+ ],
+ [
+  "NPM|etag|1.8.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "etag"
+   ]
+  ]
+ ],
+ [
+  "NPM|events|3.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "events"
+   ]
+  ]
+ ],
+ [
+  "NPM|events-universal|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "events-universal"
+   ]
+  ]
+ ],
+ [
+  "NPM|execa|5.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "execa"
+   ]
+  ]
+ ],
+ [
+  "NPM|exit-x|0.2.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "exit-x"
+   ]
+  ]
+ ],
+ [
+  "NPM|expand-brackets|0.1.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "expand-brackets"
+   ]
+  ]
+ ],
+ [
+  "NPM|expand-brackets|2.1.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "expand-brackets"
+   ]
+  ]
+ ],
+ [
+  "NPM|expand-range|1.8.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "expand-range"
+   ]
+  ]
+ ],
+ [
+  "NPM|expand-tilde|2.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "expand-tilde"
+   ]
+  ]
+ ],
+ [
+  "NPM|expect|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/expect/package.json",
+    "expect"
+   ]
+  ]
+ ],
+ [
+  "NPM|express|5.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "express"
+   ]
+  ]
+ ],
+ [
+  "NPM|extend|3.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "extend"
+   ]
+  ]
+ ],
+ [
+  "NPM|extend-shallow|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "extend-shallow"
+   ]
+  ]
+ ],
+ [
+  "NPM|extend-shallow|3.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "extend-shallow"
+   ]
+  ]
+ ],
+ [
+  "NPM|extglob|0.3.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "extglob"
+   ]
+  ]
+ ],
+ [
+  "NPM|extglob|2.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "extglob"
+   ]
+  ]
+ ],
+ [
+  "NPM|fast-deep-equal|3.1.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fast-deep-equal"
+   ]
+  ]
+ ],
+ [
+  "NPM|fast-diff|1.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fast-diff"
+   ]
+  ]
+ ],
+ [
+  "NPM|fast-fifo|1.3.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fast-fifo"
+   ]
+  ]
+ ],
+ [
+  "NPM|fast-json-stable-stringify|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fast-json-stable-stringify"
+   ]
+  ]
+ ],
+ [
+  "NPM|fast-levenshtein|2.0.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fast-levenshtein"
+   ]
+  ]
+ ],
+ [
+  "NPM|fast-levenshtein|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fast-levenshtein"
+   ]
+  ]
+ ],
+ [
+  "NPM|fast-uri|3.1.9",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fast-uri"
+   ]
+  ]
+ ],
+ [
+  "NPM|fastest-levenshtein|1.0.16",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fastest-levenshtein"
+   ]
+  ]
+ ],
+ [
+  "NPM|fastq|1.20.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fastq"
+   ]
+  ]
+ ],
+ [
+  "NPM|fb-watchman|2.0.4",
+  "match elsewhere in repo @HEAD",
+  "watchman/node/package.json"
+ ],
+ [
+  "NPM|fdir|6.5.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fdir"
+   ]
+  ]
+ ],
+ [
+  "NPM|file-entry-cache|11.1.5",
+  "match @HEAD",
+  [
+   [
+    "packages/file-entry-cache/package.json",
+    "file-entry-cache"
+   ]
+  ]
+ ],
+ [
+  "NPM|file-uri-to-path|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "file-uri-to-path"
+   ]
+  ]
+ ],
+ [
+  "NPM|filename-regex|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "filename-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|fill-range|2.2.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fill-range"
+   ]
+  ]
+ ],
+ [
+  "NPM|fill-range|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fill-range"
+   ]
+  ]
+ ],
+ [
+  "NPM|fill-range|7.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fill-range"
+   ]
+  ]
+ ],
+ [
+  "NPM|finalhandler|2.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "finalhandler"
+   ]
+  ]
+ ],
+ [
+  "NPM|find-up|4.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "find-up"
+   ]
+  ]
+ ],
+ [
+  "NPM|find-up|5.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "find-up"
+   ]
+  ]
+ ],
+ [
+  "NPM|find-up-simple|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "find-up-simple"
+   ]
+  ]
+ ],
+ [
+  "NPM|findup-sync|5.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "findup-sync"
+   ]
+  ]
+ ],
+ [
+  "NPM|fined|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fined"
+   ]
+  ]
+ ],
+ [
+  "NPM|flagged-respawn|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "flagged-respawn"
+   ]
+  ]
+ ],
+ [
+  "NPM|flat|5.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "flat"
+   ]
+  ]
+ ],
+ [
+  "NPM|flat-cache|6.1.23",
+  "match @HEAD",
+  [
+   [
+    "packages/flat-cache/package.json",
+    "flat-cache"
+   ]
+  ]
+ ],
+ [
+  "NPM|flatted|3.4.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "flatted"
+   ]
+  ]
+ ],
+ [
+  "NPM|flru|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "flru"
+   ]
+  ]
+ ],
+ [
+  "NPM|follow-redirects|1.16.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "follow-redirects"
+   ]
+  ]
+ ],
+ [
+  "NPM|for-each|0.3.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "for-each"
+   ]
+  ]
+ ],
+ [
+  "NPM|for-in|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "for-in"
+   ]
+  ]
+ ],
+ [
+  "NPM|for-own|0.1.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "for-own"
+   ]
+  ]
+ ],
+ [
+  "NPM|for-own|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "for-own"
+   ]
+  ]
+ ],
+ [
+  "NPM|foreground-child|3.3.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "foreground-child"
+   ]
+  ]
+ ],
+ [
+  "NPM|form-data|4.0.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "form-data"
+   ]
+  ]
+ ],
+ [
+  "NPM|forwarded|0.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "forwarded"
+   ]
+  ]
+ ],
+ [
+  "NPM|fraction.js|5.3.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fraction.js"
+   ]
+  ]
+ ],
+ [
+  "NPM|fragment-cache|0.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fragment-cache"
+   ]
+  ]
+ ],
+ [
+  "NPM|fresh|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fresh"
+   ]
+  ]
+ ],
+ [
+  "NPM|fs-mkdirp-stream|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fs-mkdirp-stream"
+   ]
+  ]
+ ],
+ [
+  "NPM|fs-readdir-recursive|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fs-readdir-recursive"
+   ]
+  ]
+ ],
+ [
+  "NPM|fs.realpath|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fs.realpath"
+   ]
+  ]
+ ],
+ [
+  "NPM|fsevents|1.2.13",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fsevents"
+   ]
+  ]
+ ],
+ [
+  "NPM|fsevents|2.3.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fsevents"
+   ]
+  ]
+ ],
+ [
+  "NPM|function-bind|1.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "function-bind"
+   ]
+  ]
+ ],
+ [
+  "NPM|function.prototype.name|1.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "function.prototype.name"
+   ]
+  ]
+ ],
+ [
+  "NPM|functions-have-names|1.2.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "functions-have-names"
+   ]
+  ]
+ ],
+ [
+  "NPM|generator-function|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "generator-function"
+   ]
+  ]
+ ],
+ [
+  "NPM|gensync|1.0.0-beta.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "gensync"
+   ]
+  ]
+ ],
+ [
+  "NPM|get-caller-file|2.0.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "get-caller-file"
+   ]
+  ]
+ ],
+ [
+  "NPM|get-intrinsic|1.3.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "get-intrinsic"
+   ]
+  ]
+ ],
+ [
+  "NPM|get-package-type|0.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "get-package-type"
+   ]
+  ]
+ ],
+ [
+  "NPM|get-proto|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "get-proto"
+   ]
+  ]
+ ],
+ [
+  "NPM|get-stream|6.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "get-stream"
+   ]
+  ]
+ ],
+ [
+  "NPM|get-symbol-description|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "get-symbol-description"
+   ]
+  ]
+ ],
+ [
+  "NPM|get-value|2.0.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "get-value"
+   ]
+  ]
+ ],
+ [
+  "NPM|glob|10.5.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "glob"
+   ]
+  ]
+ ],
+ [
+  "NPM|glob|13.0.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "glob"
+   ]
+  ]
+ ],
+ [
+  "NPM|glob|14.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "glob"
+   ]
+  ]
+ ],
+ [
+  "NPM|glob|7.2.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "glob"
+   ]
+  ]
+ ],
+ [
+  "NPM|glob-base|0.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "glob-base"
+   ]
+  ]
+ ],
+ [
+  "NPM|glob-parent|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "glob-parent"
+   ]
+  ]
+ ],
+ [
+  "NPM|glob-parent|5.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "glob-parent"
+   ]
+  ]
+ ],
+ [
+  "NPM|glob-parent|6.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "glob-parent"
+   ]
+  ]
+ ],
+ [
+  "NPM|glob-stream|8.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "glob-stream"
+   ]
+  ]
+ ],
+ [
+  "NPM|glob-to-regex.js|1.3.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "glob-to-regex.js"
+   ]
+  ]
+ ],
+ [
+  "NPM|glob-watcher|6.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "glob-watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|global-modules|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "global-modules"
+   ]
+  ]
+ ],
+ [
+  "NPM|global-prefix|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "global-prefix"
+   ]
+  ]
+ ],
+ [
+  "NPM|globals|9.18.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "globals"
+   ]
+  ]
+ ],
+ [
+  "NPM|globalthis|1.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "globalthis"
+   ]
+  ]
+ ],
+ [
+  "NPM|glogg|2.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "glogg"
+   ]
+  ]
+ ],
+ [
+  "NPM|gopd|1.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "gopd"
+   ]
+  ]
+ ],
+ [
+  "NPM|graceful-fs|4.2.11",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "graceful-fs"
+   ]
+  ]
+ ],
+ [
+  "NPM|graceful-fs|4.2.12",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "graceful-fs"
+   ]
+  ]
+ ],
+ [
+  "NPM|gulp-cli|3.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "gulp-cli"
+   ]
+  ]
+ ],
+ [
+  "NPM|gulplog|2.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "gulplog"
+   ]
+  ]
+ ],
+ [
+  "NPM|handlebars|4.7.10",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "handlebars"
+   ]
+  ]
+ ],
+ [
+  "NPM|has-ansi|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "has-ansi"
+   ]
+  ]
+ ],
+ [
+  "NPM|has-bigints|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "has-bigints"
+   ]
+  ]
+ ],
+ [
+  "NPM|has-flag|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "has-flag"
+   ]
+  ]
+ ],
+ [
+  "NPM|has-flag|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "has-flag"
+   ]
+  ]
+ ],
+ [
+  "NPM|has-property-descriptors|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "has-property-descriptors"
+   ]
+  ]
+ ],
+ [
+  "NPM|has-proto|1.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "has-proto"
+   ]
+  ]
+ ],
+ [
+  "NPM|has-symbols|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "has-symbols"
+   ]
+  ]
+ ],
+ [
+  "NPM|has-tostringtag|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "has-tostringtag"
+   ]
+  ]
+ ],
+ [
+  "NPM|has-value|0.3.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "has-value"
+   ]
+  ]
+ ],
+ [
+  "NPM|has-value|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "has-value"
+   ]
+  ]
+ ],
+ [
+  "NPM|has-values|0.1.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "has-values"
+   ]
+  ]
+ ],
+ [
+  "NPM|has-values|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "has-values"
+   ]
+  ]
+ ],
+ [
+  "NPM|hashery|1.5.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "hashery"
+   ]
+  ]
+ ],
+ [
+  "NPM|hasown|2.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "hasown"
+   ]
+  ]
+ ],
+ [
+  "NPM|home-or-tmp|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "home-or-tmp"
+   ]
+  ]
+ ],
+ [
+  "NPM|homedir-polyfill|1.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "homedir-polyfill"
+   ]
+  ]
+ ],
+ [
+  "NPM|hookified|1.15.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "hookified"
+   ]
+  ]
+ ],
+ [
+  "NPM|hookified|2.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "hookified"
+   ]
+  ]
+ ],
+ [
+  "NPM|html-escaper|2.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "html-escaper"
+   ]
+  ]
+ ],
+ [
+  "NPM|http-errors|1.8.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "http-errors"
+   ]
+  ]
+ ],
+ [
+  "NPM|http-errors|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "http-errors"
+   ]
+  ]
+ ],
+ [
+  "NPM|http-proxy-middleware|4.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "http-proxy-middleware"
+   ]
+  ]
+ ],
+ [
+  "NPM|https-proxy-agent|5.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "https-proxy-agent"
+   ]
+  ]
+ ],
+ [
+  "NPM|human-signals|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "human-signals"
+   ]
+  ]
+ ],
+ [
+  "NPM|hyperdyperid|1.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "hyperdyperid"
+   ]
+  ]
+ ],
+ [
+  "NPM|iconv-lite|0.6.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "iconv-lite"
+   ]
+  ]
+ ],
+ [
+  "NPM|iconv-lite|0.7.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "iconv-lite"
+   ]
+  ]
+ ],
+ [
+  "NPM|icss-utils|5.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "icss-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|ieee754|1.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ieee754"
+   ]
+  ]
+ ],
+ [
+  "NPM|ignore|5.3.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ignore"
+   ]
+  ]
+ ],
+ [
+  "NPM|ignore|7.0.14",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ignore"
+   ]
+  ]
+ ],
+ [
+  "NPM|import-local|3.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "import-local"
+   ]
+  ]
+ ],
+ [
+  "NPM|imurmurhash|0.1.4",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "imurmurhash"
+   ]
+  ]
+ ],
+ [
+  "NPM|inflight|1.0.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "inflight"
+   ]
+  ]
+ ],
+ [
+  "NPM|inherits|2.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "inherits"
+   ]
+  ]
+ ],
+ [
+  "NPM|ini|1.3.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ini"
+   ]
+  ]
+ ],
+ [
+  "NPM|internal-slot|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "internal-slot"
+   ]
+  ]
+ ],
+ [
+  "NPM|interpret|3.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "interpret"
+   ]
+  ]
+ ],
+ [
+  "NPM|invariant|2.2.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "invariant"
+   ]
+  ]
+ ],
+ [
+  "NPM|ipaddr.js|1.9.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ipaddr.js"
+   ]
+  ]
+ ],
+ [
+  "NPM|ipaddr.js|2.5.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ipaddr.js"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-absolute|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-absolute"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-accessor-descriptor|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-accessor-descriptor"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-array-buffer|3.0.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-array-buffer"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-arrayish|0.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-arrayish"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-async-function|2.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-async-function"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-bigint|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-bigint"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-binary-path|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-binary-path"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-binary-path|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-binary-path"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-boolean-object|1.2.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-boolean-object"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-buffer|1.1.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-buffer"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-callable|1.2.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-callable"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-core-module|2.18.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-core-module"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-data-descriptor|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-data-descriptor"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-data-view|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-data-view"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-date-object|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-date-object"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-descriptor|0.1.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-descriptor"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-descriptor|1.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-descriptor"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-docker|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-docker"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-document.all|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-document.all"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-dotfile|1.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-dotfile"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-equal-shallow|0.1.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-equal-shallow"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-extendable|0.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-extendable"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-extendable|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-extendable"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-extglob|1.0.0",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "is-extglob"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-extglob|2.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-extglob"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-finalizationregistry|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-finalizationregistry"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-finite|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-finite"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-fullwidth-code-point|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-fullwidth-code-point"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-generator-fn|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-generator-fn"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-generator-function|1.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-generator-function"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-glob|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-glob"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-glob|4.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-glob"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-in-ssh|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-in-ssh"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-inside-container|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-inside-container"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-map|2.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-map"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-negated-glob|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-negated-glob"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-negative-zero|2.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-negative-zero"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-network-error|1.3.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-network-error"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-number|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-number"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-number|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-number"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-number|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-number"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-number|7.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-number"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-number-object|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-number-object"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-path-inside|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-path-inside"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-plain-obj|4.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-plain-obj"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-plain-object|2.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-plain-object"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-plain-object|5.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-plain-object"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-posix-bracket|0.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-posix-bracket"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-primitive|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-primitive"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-promise|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-promise"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-regex|1.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-relative|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-relative"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-set|2.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-set"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-shared-array-buffer|1.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-shared-array-buffer"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-stream|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-stream"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-string|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-string"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-symbol|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-symbol"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-typed-array|1.1.15",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-typed-array"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-unc-path|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-unc-path"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-unicode-supported|0.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-unicode-supported"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-valid-glob|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-valid-glob"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-weakmap|2.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-weakmap"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-weakref|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-weakref"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-weakset|2.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-weakset"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-windows|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-windows"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-wsl|3.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-wsl"
+   ]
+  ]
+ ],
+ [
+  "NPM|isarray|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "isarray"
+   ]
+  ]
+ ],
+ [
+  "NPM|isarray|2.0.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "isarray"
+   ]
+  ]
+ ],
+ [
+  "NPM|isexe|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "isexe"
+   ]
+  ]
+ ],
+ [
+  "NPM|isobject|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "isobject"
+   ]
+  ]
+ ],
+ [
+  "NPM|isobject|3.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "isobject"
+   ]
+  ]
+ ],
+ [
+  "NPM|istanbul-lib-coverage|3.2.2",
+  "match @HEAD",
+  [
+   [
+    "packages/istanbul-lib-coverage/package.json",
+    "istanbul-lib-coverage"
+   ]
+  ]
+ ],
+ [
+  "NPM|istanbul-lib-instrument|6.0.3",
+  "match @HEAD",
+  [
+   [
+    "packages/istanbul-lib-instrument/package.json",
+    "istanbul-lib-instrument"
+   ]
+  ]
+ ],
+ [
+  "NPM|istanbul-lib-report|3.0.1",
+  "match @HEAD",
+  [
+   [
+    "packages/istanbul-lib-report/package.json",
+    "istanbul-lib-report"
+   ]
+  ]
+ ],
+ [
+  "NPM|istanbul-lib-source-maps|5.0.6",
+  "match @HEAD",
+  [
+   [
+    "packages/istanbul-lib-source-maps/package.json",
+    "istanbul-lib-source-maps"
+   ]
+  ]
+ ],
+ [
+  "NPM|istanbul-reports|3.2.0",
+  "match @HEAD",
+  [
+   [
+    "packages/istanbul-reports/package.json",
+    "istanbul-reports"
+   ]
+  ]
+ ],
+ [
+  "NPM|iterator.prototype|1.1.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "iterator.prototype"
+   ]
+  ]
+ ],
+ [
+  "NPM|jackspeak|3.4.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "jackspeak"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-changed-files|30.5.1",
+  "match @commit",
+  [
+   [
+    "packages/jest-changed-files/package.json",
+    "jest-changed-files"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-circus|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-circus/package.json",
+    "jest-circus"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-cli|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-cli/package.json",
+    "jest-cli"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-config|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-config/package.json",
+    "jest-config"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-diff|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-diff/package.json",
+    "jest-diff"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-docblock|30.5.0",
+  "match @commit",
+  [
+   [
+    "packages/jest-docblock/package.json",
+    "jest-docblock"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-each|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-each/package.json",
+    "jest-each"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-environment-node|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-environment-node/package.json",
+    "jest-environment-node"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-haste-map|30.5.1",
+  "match @commit",
+  [
+   [
+    "packages/jest-haste-map/package.json",
+    "jest-haste-map"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-leak-detector|30.5.1",
+  "match @commit",
+  [
+   [
+    "packages/jest-leak-detector/package.json",
+    "jest-leak-detector"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-matcher-utils|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-matcher-utils/package.json",
+    "jest-matcher-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-message-util|30.5.1",
+  "match @commit",
+  [
+   [
+    "packages/jest-message-util/package.json",
+    "jest-message-util"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-mock|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-mock/package.json",
+    "jest-mock"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-regex-util|30.5.0",
+  "match @commit",
+  [
+   [
+    "packages/jest-regex-util/package.json",
+    "jest-regex-util"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-resolve|30.5.1",
+  "match @commit",
+  [
+   [
+    "packages/jest-resolve/package.json",
+    "jest-resolve"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-resolve-dependencies|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-resolve-dependencies/package.json",
+    "jest-resolve-dependencies"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-runner|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-runner/package.json",
+    "jest-runner"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-runtime|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-runtime/package.json",
+    "jest-runtime"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-snapshot|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-snapshot/package.json",
+    "jest-snapshot"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-util|30.5.1",
+  "match @commit",
+  [
+   [
+    "packages/jest-util/package.json",
+    "jest-util"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-validate|30.5.1",
+  "match @commit",
+  [
+   [
+    "packages/jest-validate/package.json",
+    "jest-validate"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-watcher|30.5.2",
+  "match @commit",
+  [
+   [
+    "packages/jest-watcher/package.json",
+    "jest-watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-worker|27.5.1",
+  "match @commit",
+  [
+   [
+    "packages/jest-worker/package.json",
+    "jest-worker"
+   ]
+  ]
+ ],
+ [
+  "NPM|jest-worker|30.5.1",
+  "match @commit",
+  [
+   [
+    "packages/jest-worker/package.json",
+    "jest-worker"
+   ]
+  ]
+ ],
+ [
+  "NPM|js-tokens|10.0.2",
+  "no match: no manifest found @commit",
+  [
+   [
+    "package.json",
+    null
+   ]
+  ]
+ ],
+ [
+  "NPM|js-tokens|3.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "js-tokens"
+   ]
+  ]
+ ],
+ [
+  "NPM|js-tokens|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "js-tokens"
+   ]
+  ]
+ ],
+ [
+  "NPM|js-yaml|3.15.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "js-yaml"
+   ]
+  ]
+ ],
+ [
+  "NPM|js-yaml|3.15.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "js-yaml"
+   ]
+  ]
+ ],
+ [
+  "NPM|js-yaml|5.5.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "js-yaml"
+   ]
+  ]
+ ],
+ [
+  "NPM|jsesc|0.5.0",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "jsesc"
+   ]
+  ]
+ ],
+ [
+  "NPM|jsesc|1.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "jsesc"
+   ]
+  ]
+ ],
+ [
+  "NPM|jsesc|3.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "jsesc"
+   ]
+  ]
+ ],
+ [
+  "NPM|json-parse-even-better-errors|2.3.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "json-parse-even-better-errors"
+   ]
+  ]
+ ],
+ [
+  "NPM|json-schema-traverse|0.4.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "json-schema-traverse"
+   ]
+  ]
+ ],
+ [
+  "NPM|json-schema-traverse|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "json-schema-traverse"
+   ]
+  ]
+ ],
+ [
+  "NPM|json-stable-stringify-without-jsonify|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "json-stable-stringify-without-jsonify"
+   ]
+  ]
+ ],
+ [
+  "NPM|json5|0.5.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "json5"
+   ]
+  ]
+ ],
+ [
+  "NPM|json5|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "json5"
+   ]
+  ]
+ ],
+ [
+  "NPM|json5|2.2.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "json5"
+   ]
+  ]
+ ],
+ [
+  "NPM|jsx-ast-utils|3.3.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "jsx-ast-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|keyv|5.6.0",
+  "match elsewhere in repo @HEAD",
+  "core/keyv/package.json"
+ ],
+ [
+  "NPM|kind-of|3.2.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "kind-of"
+   ]
+  ]
+ ],
+ [
+  "NPM|kind-of|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "kind-of"
+   ]
+  ]
+ ],
+ [
+  "NPM|kind-of|6.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "kind-of"
+   ]
+  ]
+ ],
+ [
+  "NPM|last-run|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "last-run"
+   ]
+  ]
+ ],
+ [
+  "NPM|launch-editor|2.14.2",
+  "match elsewhere in repo @HEAD",
+  "packages/launch-editor/package.json"
+ ],
+ [
+  "NPM|lead|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "lead"
+   ]
+  ]
+ ],
+ [
+  "NPM|leven|3.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "leven"
+   ]
+  ]
+ ],
+ [
+  "NPM|levn|0.4.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "levn"
+   ]
+  ]
+ ],
+ [
+  "NPM|liftoff|5.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "liftoff"
+   ]
+  ]
+ ],
+ [
+  "NPM|lines-and-columns|1.2.4",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "lines-and-columns"
+   ]
+  ]
+ ],
+ [
+  "NPM|locate-path|5.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "locate-path"
+   ]
+  ]
+ ],
+ [
+  "NPM|locate-path|6.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "locate-path"
+   ]
+  ]
+ ],
+ [
+  "NPM|lodash|4.18.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "lodash"
+   ]
+  ]
+ ],
+ [
+  "NPM|lodash.memoize|4.1.2",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "lodash"
+   ]
+  ]
+ ],
+ [
+  "NPM|loose-envify|1.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "loose-envify"
+   ]
+  ]
+ ],
+ [
+  "NPM|lru-cache|10.4.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "lru-cache"
+   ]
+  ]
+ ],
+ [
+  "NPM|lru-cache|11.5.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "lru-cache"
+   ]
+  ]
+ ],
+ [
+  "NPM|lru-cache|11.5.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "lru-cache"
+   ]
+  ]
+ ],
+ [
+  "NPM|lru-cache|5.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "lru-cache"
+   ]
+  ]
+ ],
+ [
+  "NPM|magic-string|0.30.21",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "magic-string"
+   ]
+  ]
+ ],
+ [
+  "NPM|make-dir|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "make-dir"
+   ]
+  ]
+ ],
+ [
+  "NPM|make-dir|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "make-dir"
+   ]
+  ]
+ ],
+ [
+  "NPM|make-error|1.3.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "make-error"
+   ]
+  ]
+ ],
+ [
+  "NPM|map-cache|0.2.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "map-cache"
+   ]
+  ]
+ ],
+ [
+  "NPM|map-visit|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "map-visit"
+   ]
+  ]
+ ],
+ [
+  "NPM|math-intrinsics|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "math-intrinsics"
+   ]
+  ]
+ ],
+ [
+  "NPM|math-random|1.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "math-random"
+   ]
+  ]
+ ],
+ [
+  "NPM|media-typer|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "media-typer"
+   ]
+  ]
+ ],
+ [
+  "NPM|memfs|4.80.0",
+  "match elsewhere in repo @HEAD",
+  "packages/memfs/package.json"
+ ],
+ [
+  "NPM|merge-descriptors|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "merge-descriptors"
+   ]
+  ]
+ ],
+ [
+  "NPM|merge-stream|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "merge-stream"
+   ]
+  ]
+ ],
+ [
+  "NPM|micromatch|2.3.11",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "micromatch"
+   ]
+  ]
+ ],
+ [
+  "NPM|micromatch|3.1.10",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "micromatch"
+   ]
+  ]
+ ],
+ [
+  "NPM|micromatch|4.0.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "micromatch"
+   ]
+  ]
+ ],
+ [
+  "NPM|mime-db|1.52.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "mime-db"
+   ]
+  ]
+ ],
+ [
+  "NPM|mime-db|1.54.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "mime-db"
+   ]
+  ]
+ ],
+ [
+  "NPM|mime-types|2.1.35",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "mime-types"
+   ]
+  ]
+ ],
+ [
+  "NPM|mime-types|3.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "mime-types"
+   ]
+  ]
+ ],
+ [
+  "NPM|mimic-fn|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "mimic-fn"
+   ]
+  ]
+ ],
+ [
+  "NPM|minimatch|10.2.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "minimatch"
+   ]
+  ]
+ ],
+ [
+  "NPM|minimatch|11.0.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "minimatch"
+   ]
+  ]
+ ],
+ [
+  "NPM|minimatch|3.1.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "minimatch"
+   ]
+  ]
+ ],
+ [
+  "NPM|minimatch|9.0.9",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "minimatch"
+   ]
+  ]
+ ],
+ [
+  "NPM|minimist|1.2.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "minimist"
+   ]
+  ]
+ ],
+ [
+  "NPM|minimizer-webpack-plugin|5.14.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "minimizer-webpack-plugin"
+   ]
+  ]
+ ],
+ [
+  "NPM|minipass|7.1.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "minipass"
+   ]
+  ]
+ ],
+ [
+  "NPM|mixin-deep|1.3.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "mixin-deep"
+   ]
+  ]
+ ],
+ [
+  "NPM|mkdirp|0.5.6",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|ms|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ms"
+   ]
+  ]
+ ],
+ [
+  "NPM|ms|2.1.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ms"
+   ]
+  ]
+ ],
+ [
+  "NPM|multicast-dns|7.2.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "multicast-dns"
+   ]
+  ]
+ ],
+ [
+  "NPM|mute-stdout|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "mute-stdout"
+   ]
+  ]
+ ],
+ [
+  "NPM|nan|2.30.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "nan"
+   ]
+  ]
+ ],
+ [
+  "NPM|nanoid|3.3.20",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "nanoid"
+   ]
+  ]
+ ],
+ [
+  "NPM|nanomatch|1.2.13",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "nanomatch"
+   ]
+  ]
+ ],
+ [
+  "NPM|napi-postinstall|0.3.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "napi-postinstall"
+   ]
+  ]
+ ],
+ [
+  "NPM|natural-compare|1.4.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "natural-compare-lite"
+   ]
+  ]
+ ],
+ [
+  "NPM|negotiator|0.6.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "negotiator"
+   ]
+  ]
+ ],
+ [
+  "NPM|negotiator|0.6.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "negotiator"
+   ]
+  ]
+ ],
+ [
+  "NPM|negotiator|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "negotiator"
+   ]
+  ]
+ ],
+ [
+  "NPM|neo-async|2.6.2",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "neo-async"
+   ]
+  ]
+ ],
+ [
+  "NPM|node-addon-api|7.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "node-addon-api"
+   ]
+  ]
+ ],
+ [
+  "NPM|node-exports-info|1.6.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "node-exports-info"
+   ]
+  ]
+ ],
+ [
+  "NPM|node-int64|0.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "node-int64"
+   ]
+  ]
+ ],
+ [
+  "NPM|node-releases|2.0.63",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "node-releases"
+   ]
+  ]
+ ],
+ [
+  "NPM|node-releases|2.0.67",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "node-releases"
+   ]
+  ]
+ ],
+ [
+  "NPM|normalize-path|2.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "normalize-path"
+   ]
+  ]
+ ],
+ [
+  "NPM|normalize-path|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "normalize-path"
+   ]
+  ]
+ ],
+ [
+  "NPM|now-and-later|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "now-and-later"
+   ]
+  ]
+ ],
+ [
+  "NPM|npm-run-path|4.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "npm-run-path"
+   ]
+  ]
+ ],
+ [
+  "NPM|object-assign|4.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "object-assign"
+   ]
+  ]
+ ],
+ [
+  "NPM|object-copy|0.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "object-copy"
+   ]
+  ]
+ ],
+ [
+  "NPM|object-inspect|1.13.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "object-inspect"
+   ]
+  ]
+ ],
+ [
+  "NPM|object-keys|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "object-keys"
+   ]
+  ]
+ ],
+ [
+  "NPM|object-visit|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "object-visit"
+   ]
+  ]
+ ],
+ [
+  "NPM|object.assign|4.1.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "object.assign"
+   ]
+  ]
+ ],
+ [
+  "NPM|object.defaults|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "object.defaults"
+   ]
+  ]
+ ],
+ [
+  "NPM|object.entries|1.1.9",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "object.entries"
+   ]
+  ]
+ ],
+ [
+  "NPM|object.fromentries|2.0.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "object.fromentries"
+   ]
+  ]
+ ],
+ [
+  "NPM|object.groupby|1.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "object.groupby"
+   ]
+  ]
+ ],
+ [
+  "NPM|object.omit|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "object.omit"
+   ]
+  ]
+ ],
+ [
+  "NPM|object.pick|1.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "object.pick"
+   ]
+  ]
+ ],
+ [
+  "NPM|object.values|1.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "object.values"
+   ]
+  ]
+ ],
+ [
+  "NPM|obug|3.0.0",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "obug"
+   ]
+  ]
+ ],
+ [
+  "NPM|on-finished|2.4.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "on-finished"
+   ]
+  ]
+ ],
+ [
+  "NPM|on-headers|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "on-headers"
+   ]
+  ]
+ ],
+ [
+  "NPM|once|1.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "once"
+   ]
+  ]
+ ],
+ [
+  "NPM|onetime|5.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "onetime"
+   ]
+  ]
+ ],
+ [
+  "NPM|open|11.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "open"
+   ]
+  ]
+ ],
+ [
+  "NPM|optionator|0.9.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "optionator"
+   ]
+  ]
+ ],
+ [
+  "NPM|os-homedir|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "os-homedir"
+   ]
+  ]
+ ],
+ [
+  "NPM|os-tmpdir|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "os-tmpdir"
+   ]
+  ]
+ ],
+ [
+  "NPM|output-file-sync|1.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "output-file-sync"
+   ]
+  ]
+ ],
+ [
+  "NPM|own-keys|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "own-keys"
+   ]
+  ]
+ ],
+ [
+  "NPM|p-limit|2.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "p-limit"
+   ]
+  ]
+ ],
+ [
+  "NPM|p-limit|3.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "p-limit"
+   ]
+  ]
+ ],
+ [
+  "NPM|p-locate|4.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "p-locate"
+   ]
+  ]
+ ],
+ [
+  "NPM|p-locate|5.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "p-locate"
+   ]
+  ]
+ ],
+ [
+  "NPM|p-retry|8.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "p-retry"
+   ]
+  ]
+ ],
+ [
+  "NPM|p-try|2.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "p-try"
+   ]
+  ]
+ ],
+ [
+  "NPM|package-json-from-dist|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "package-json-from-dist"
+   ]
+  ]
+ ],
+ [
+  "NPM|parse-filepath|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "parse-filepath"
+   ]
+  ]
+ ],
+ [
+  "NPM|parse-glob|3.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "parse-glob"
+   ]
+  ]
+ ],
+ [
+  "NPM|parse-json|5.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "parse-json"
+   ]
+  ]
+ ],
+ [
+  "NPM|parse-passwd|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "parse-passwd"
+   ]
+  ]
+ ],
+ [
+  "NPM|parseurl|1.3.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "parseurl"
+   ]
+  ]
+ ],
+ [
+  "NPM|pascalcase|0.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "pascalcase"
+   ]
+  ]
+ ],
+ [
+  "NPM|path-exists|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "path-exists"
+   ]
+  ]
+ ],
+ [
+  "NPM|path-is-absolute|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "path-is-absolute"
+   ]
+  ]
+ ],
+ [
+  "NPM|path-key|3.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "path-key"
+   ]
+  ]
+ ],
+ [
+  "NPM|path-parse|1.0.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "path-parse"
+   ]
+  ]
+ ],
+ [
+  "NPM|path-root|0.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "path-root"
+   ]
+  ]
+ ],
+ [
+  "NPM|path-root-regex|0.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "path-root-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|path-scurry|1.11.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "path-scurry"
+   ]
+  ]
+ ],
+ [
+  "NPM|path-scurry|2.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "path-scurry"
+   ]
+  ]
+ ],
+ [
+  "NPM|path-scurry|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "path-scurry"
+   ]
+  ]
+ ],
+ [
+  "NPM|path-to-regexp|8.4.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "path-to-regexp"
+   ]
+  ]
+ ],
+ [
+  "NPM|picocolors|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "picocolors"
+   ]
+  ]
+ ],
+ [
+  "NPM|picomatch|2.3.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "picomatch"
+   ]
+  ]
+ ],
+ [
+  "NPM|picomatch|4.0.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "picomatch"
+   ]
+  ]
+ ],
+ [
+  "NPM|pify|4.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "pify"
+   ]
+  ]
+ ],
+ [
+  "NPM|pirates|4.0.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "pirates"
+   ]
+  ]
+ ],
+ [
+  "NPM|pkg-dir|4.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "pkg-dir"
+   ]
+  ]
+ ],
+ [
+  "NPM|pkijs|3.4.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "pkijs"
+   ]
+  ]
+ ],
+ [
+  "NPM|posix-character-classes|0.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "posix-character-classes"
+   ]
+  ]
+ ],
+ [
+  "NPM|possible-typed-array-names|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "possible-typed-array-names"
+   ]
+  ]
+ ],
+ [
+  "NPM|postcss|8.5.32",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "postcss"
+   ]
+  ]
+ ],
+ [
+  "NPM|postcss-modules-extract-imports|3.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "postcss-modules-extract-imports"
+   ]
+  ]
+ ],
+ [
+  "NPM|postcss-modules-local-by-default|4.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "postcss-modules-local-by-default"
+   ]
+  ]
+ ],
+ [
+  "NPM|postcss-modules-scope|3.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "postcss-modules-scope"
+   ]
+  ]
+ ],
+ [
+  "NPM|postcss-modules-values|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "postcss-modules-values"
+   ]
+  ]
+ ],
+ [
+  "NPM|postcss-selector-parser|7.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "postcss-selector-parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|postcss-value-parser|4.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "postcss-value-parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|powershell-utils|0.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "powershell-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|prelude-ls|1.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "prelude-ls"
+   ]
+  ]
+ ],
+ [
+  "NPM|preserve|0.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "preserve"
+   ]
+  ]
+ ],
+ [
+  "NPM|prettier-linter-helpers|1.0.1",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "prettier-linter-helpers"
+   ]
+  ]
+ ],
+ [
+  "NPM|pretty-format|30.5.1",
+  "match @commit",
+  [
+   [
+    "packages/pretty-format/package.json",
+    "pretty-format"
+   ]
+  ]
+ ],
+ [
+  "NPM|private|0.1.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "private"
+   ]
+  ]
+ ],
+ [
+  "NPM|process-nextick-args|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "process-nextick-args"
+   ]
+  ]
+ ],
+ [
+  "NPM|prop-types|15.8.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "prop-types"
+   ]
+  ]
+ ],
+ [
+  "NPM|proxy-addr|2.0.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "proxy-addr"
+   ]
+  ]
+ ],
+ [
+  "NPM|proxy-from-env|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "proxy-from-env"
+   ]
+  ]
+ ],
+ [
+  "NPM|punycode|2.3.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "punycode"
+   ]
+  ]
+ ],
+ [
+  "NPM|pure-rand|7.0.1",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "pure-rand"
+   ]
+  ]
+ ],
+ [
+  "NPM|pvtsutils|1.3.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "pvtsutils"
+   ]
+  ]
+ ],
+ [
+  "NPM|pvutils|1.2.0",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "pvutils"
+   ]
+  ]
+ ],
+ [
+  "NPM|qified|0.10.1",
+  "match elsewhere in repo @HEAD",
+  "packages/qified/package.json"
+ ],
+ [
+  "NPM|qs|6.17.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "qs"
+   ]
+  ]
+ ],
+ [
+  "NPM|randomatic|3.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "randomatic"
+   ]
+  ]
+ ],
+ [
+  "NPM|range-parser|1.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "range-parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|raw-body|3.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "raw-body"
+   ]
+  ]
+ ],
+ [
+  "NPM|react-is|16.13.1",
+  "match @HEAD",
+  [
+   [
+    "packages/react-is/package.json",
+    "react-is"
+   ]
+  ]
+ ],
+ [
+  "NPM|react-is|18.3.1",
+  "match @commit",
+  [
+   [
+    "packages/react-is/package.json",
+    "react-is"
+   ]
+  ]
+ ],
+ [
+  "NPM|react-is|19.3.1",
+  "match @commit",
+  [
+   [
+    "packages/react-is/package.json",
+    "react-is"
+   ]
+  ]
+ ],
+ [
+  "NPM|readable-stream|2.3.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "readable-stream"
+   ]
+  ]
+ ],
+ [
+  "NPM|readable-stream|3.6.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "readable-stream"
+   ]
+  ]
+ ],
+ [
+  "NPM|readdirp|2.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "readdirp"
+   ]
+  ]
+ ],
+ [
+  "NPM|readdirp|3.6.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "readdirp"
+   ]
+  ]
+ ],
+ [
+  "NPM|readdirp|5.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "readdirp"
+   ]
+  ]
+ ],
+ [
+  "NPM|rechoir|0.8.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "rechoir"
+   ]
+  ]
+ ],
+ [
+  "NPM|rechoir|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "rechoir"
+   ]
+  ]
+ ],
+ [
+  "NPM|reflect-metadata|0.2.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "reflect-metadata"
+   ]
+  ]
+ ],
+ [
+  "NPM|reflect.getprototypeof|1.0.10",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "reflect.getprototypeof"
+   ]
+  ]
+ ],
+ [
+  "NPM|regenerate|1.5.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "regenerate"
+   ]
+  ]
+ ],
+ [
+  "NPM|regenerate-unicode-properties|10.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "regenerate-unicode-properties"
+   ]
+  ]
+ ],
+ [
+  "NPM|regenerator-runtime|0.10.5",
+  "match elsewhere in repo @HEAD",
+  "packages/runtime/package.json"
+ ],
+ [
+  "NPM|regenerator-runtime|0.11.1",
+  "match elsewhere in repo @HEAD",
+  "packages/runtime/package.json"
+ ],
+ [
+  "NPM|regenerator-transform|0.10.1",
+  "match elsewhere in repo @HEAD",
+  "packages/transform/package.json"
+ ],
+ [
+  "NPM|regex-cache|0.4.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "regex-cache"
+   ]
+  ]
+ ],
+ [
+  "NPM|regex-not|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "regex-not"
+   ]
+  ]
+ ],
+ [
+  "NPM|regexp.prototype.flags|1.5.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "regexp.prototype.flags"
+   ]
+  ]
+ ],
+ [
+  "NPM|regexpu-core|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "regexpu-core"
+   ]
+  ]
+ ],
+ [
+  "NPM|regexpu-core|6.5.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "regexpu-core"
+   ]
+  ]
+ ],
+ [
+  "NPM|regjsgen|0.2.0",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "regjsgen"
+   ]
+  ]
+ ],
+ [
+  "NPM|regjsgen|0.8.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "regjsgen"
+   ]
+  ]
+ ],
+ [
+  "NPM|regjsparser|0.1.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "regjsparser"
+   ]
+  ]
+ ],
+ [
+  "NPM|regjsparser|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "regjsparser"
+   ]
+  ]
+ ],
+ [
+  "NPM|remove-trailing-separator|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "remove-trailing-separator"
+   ]
+  ]
+ ],
+ [
+  "NPM|repeat-element|1.1.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "repeat-element"
+   ]
+  ]
+ ],
+ [
+  "NPM|repeat-string|1.6.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "repeat-string"
+   ]
+  ]
+ ],
+ [
+  "NPM|repeating|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "repeating"
+   ]
+  ]
+ ],
+ [
+  "NPM|replace-ext|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "replace-ext"
+   ]
+  ]
+ ],
+ [
+  "NPM|replace-homedir|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "replace-homedir"
+   ]
+  ]
+ ],
+ [
+  "NPM|require-directory|2.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "require-directory"
+   ]
+  ]
+ ],
+ [
+  "NPM|require-from-string|2.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "require-from-string"
+   ]
+  ]
+ ],
+ [
+  "NPM|resolve|1.22.14",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "resolve"
+   ]
+  ]
+ ],
+ [
+  "NPM|resolve|2.0.0-next.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "resolve"
+   ]
+  ]
+ ],
+ [
+  "NPM|resolve-cwd|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "resolve-cwd"
+   ]
+  ]
+ ],
+ [
+  "NPM|resolve-dir|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "resolve-dir"
+   ]
+  ]
+ ],
+ [
+  "NPM|resolve-from|5.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "resolve-from"
+   ]
+  ]
+ ],
+ [
+  "NPM|resolve-options|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "resolve-options"
+   ]
+  ]
+ ],
+ [
+  "NPM|resolve-url|0.2.1",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "resolve-url"
+   ]
+  ]
+ ],
+ [
+  "NPM|ret|0.1.15",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ret"
+   ]
+  ]
+ ],
+ [
+  "NPM|reusify|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "reusify"
+   ]
+  ]
+ ],
+ [
+  "NPM|router|2.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "router"
+   ]
+  ]
+ ],
+ [
+  "NPM|run-applescript|7.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "run-applescript"
+   ]
+  ]
+ ],
+ [
+  "NPM|safe-array-concat|1.1.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "safe-array-concat"
+   ]
+  ]
+ ],
+ [
+  "NPM|safe-buffer|5.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "safe-buffer"
+   ]
+  ]
+ ],
+ [
+  "NPM|safe-buffer|5.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "safe-buffer"
+   ]
+  ]
+ ],
+ [
+  "NPM|safe-push-apply|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "safe-push-apply"
+   ]
+  ]
+ ],
+ [
+  "NPM|safe-regex|1.1.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|safe-regex-test|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "safe-regex-test"
+   ]
+  ]
+ ],
+ [
+  "NPM|safer-buffer|2.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "safer-buffer"
+   ]
+  ]
+ ],
+ [
+  "NPM|scheduler|0.26.0",
+  "match @commit",
+  [
+   [
+    "packages/scheduler/package.json",
+    "scheduler"
+   ]
+  ]
+ ],
+ [
+  "NPM|schema-utils|4.8.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "schema-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|selfsigned|5.5.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "selfsigned"
+   ]
+  ]
+ ],
+ [
+  "NPM|semver|5.7.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "semver"
+   ]
+  ]
+ ],
+ [
+  "NPM|semver|6.3.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "semver"
+   ]
+  ]
+ ],
+ [
+  "NPM|semver|7.8.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "semver"
+   ]
+  ]
+ ],
+ [
+  "NPM|semver-greatest-satisfied-range|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "semver-greatest-satisfied-range"
+   ]
+  ]
+ ],
+ [
+  "NPM|send|1.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "send"
+   ]
+  ]
+ ],
+ [
+  "NPM|serialize-javascript|7.1.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "serialize-javascript"
+   ]
+  ]
+ ],
+ [
+  "NPM|serve-index|1.9.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "serve-index"
+   ]
+  ]
+ ],
+ [
+  "NPM|serve-static|2.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "serve-static"
+   ]
+  ]
+ ],
+ [
+  "NPM|set-function-length|1.2.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "set-function-length"
+   ]
+  ]
+ ],
+ [
+  "NPM|set-function-name|2.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "set-function-name"
+   ]
+  ]
+ ],
+ [
+  "NPM|set-proto|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "set-proto"
+   ]
+  ]
+ ],
+ [
+  "NPM|set-value|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "set-value"
+   ]
+  ]
+ ],
+ [
+  "NPM|setprototypeof|1.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "setprototypeof"
+   ]
+  ]
+ ],
+ [
+  "NPM|shallow-clone|3.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "shallow-clone"
+   ]
+  ]
+ ],
+ [
+  "NPM|shebang-command|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "shebang-command"
+   ]
+  ]
+ ],
+ [
+  "NPM|shebang-regex|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "shebang-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|shell-quote|1.12.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "shell-quote"
+   ]
+  ]
+ ],
+ [
+  "NPM|side-channel|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "side-channel"
+   ]
+  ]
+ ],
+ [
+  "NPM|side-channel-list|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "side-channel-list"
+   ]
+  ]
+ ],
+ [
+  "NPM|side-channel-map|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "side-channel-map"
+   ]
+  ]
+ ],
+ [
+  "NPM|side-channel-weakmap|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "side-channel-weakmap"
+   ]
+  ]
+ ],
+ [
+  "NPM|signal-exit|3.0.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "signal-exit"
+   ]
+  ]
+ ],
+ [
+  "NPM|signal-exit|4.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "signal-exit"
+   ]
+  ]
+ ],
+ [
+  "NPM|slash|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "slash"
+   ]
+  ]
+ ],
+ [
+  "NPM|slash|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "slash"
+   ]
+  ]
+ ],
+ [
+  "NPM|slash|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "slash"
+   ]
+  ]
+ ],
+ [
+  "NPM|snapdragon|0.8.2",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "snapdragon"
+   ]
+  ]
+ ],
+ [
+  "NPM|snapdragon-node|2.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "snapdragon-node"
+   ]
+  ]
+ ],
+ [
+  "NPM|snapdragon-util|3.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "snapdragon-util"
+   ]
+  ]
+ ],
+ [
+  "NPM|source-map|0.5.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "source-map"
+   ]
+  ]
+ ],
+ [
+  "NPM|source-map|0.6.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "source-map"
+   ]
+  ]
+ ],
+ [
+  "NPM|source-map-js|1.2.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "source-map-js"
+   ]
+  ]
+ ],
+ [
+  "NPM|source-map-resolve|0.5.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "source-map-resolve"
+   ]
+  ]
+ ],
+ [
+  "NPM|source-map-support|0.4.18",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "source-map-support"
+   ]
+  ]
+ ],
+ [
+  "NPM|source-map-support|0.5.21",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "source-map-support"
+   ]
+  ]
+ ],
+ [
+  "NPM|source-map-url|0.4.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "source-map-url"
+   ]
+  ]
+ ],
+ [
+  "NPM|sparkles|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "sparkles"
+   ]
+  ]
+ ],
+ [
+  "NPM|split-string|3.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "split-string"
+   ]
+  ]
+ ],
+ [
+  "NPM|sprintf-js|1.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "sprintf-js"
+   ]
+  ]
+ ],
+ [
+  "NPM|stack-utils|2.0.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "stack-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|static-extend|0.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "static-extend"
+   ]
+  ]
+ ],
+ [
+  "NPM|statuses|1.5.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "statuses"
+   ]
+  ]
+ ],
+ [
+  "NPM|statuses|2.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "statuses"
+   ]
+  ]
+ ],
+ [
+  "NPM|stop-iteration-iterator|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "stop-iteration-iterator"
+   ]
+  ]
+ ],
+ [
+  "NPM|stream-composer|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "stream-composer"
+   ]
+  ]
+ ],
+ [
+  "NPM|stream-exhaust|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "stream-exhaust"
+   ]
+  ]
+ ],
+ [
+  "NPM|streamx|2.28.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "streamx"
+   ]
+  ]
+ ],
+ [
+  "NPM|string-argv|0.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "string-argv"
+   ]
+  ]
+ ],
+ [
+  "NPM|string-length|4.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "string-length"
+   ]
+  ]
+ ],
+ [
+  "NPM|string-width|4.2.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "string-width"
+   ]
+  ]
+ ],
+ [
+  "NPM|string-width|5.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "string-width"
+   ]
+  ]
+ ],
+ [
+  "NPM|string.prototype.matchall|4.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "string.prototype.matchall"
+   ]
+  ]
+ ],
+ [
+  "NPM|string.prototype.repeat|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "string.prototype.repeat"
+   ]
+  ]
+ ],
+ [
+  "NPM|string.prototype.trim|1.2.11",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "string.prototype.trim"
+   ]
+  ]
+ ],
+ [
+  "NPM|string.prototype.trimend|1.0.10",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "string.prototype.trimend"
+   ]
+  ]
+ ],
+ [
+  "NPM|string.prototype.trimstart|1.0.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "string.prototype.trimstart"
+   ]
+  ]
+ ],
+ [
+  "NPM|string_decoder|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "string_decoder"
+   ]
+  ]
+ ],
+ [
+  "NPM|string_decoder|1.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "string_decoder"
+   ]
+  ]
+ ],
+ [
+  "NPM|strip-ansi|3.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "strip-ansi"
+   ]
+  ]
+ ],
+ [
+  "NPM|strip-ansi|6.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "strip-ansi"
+   ]
+  ]
+ ],
+ [
+  "NPM|strip-ansi|7.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "strip-ansi"
+   ]
+  ]
+ ],
+ [
+  "NPM|strip-bom|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "strip-bom"
+   ]
+  ]
+ ],
+ [
+  "NPM|strip-bom|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "strip-bom"
+   ]
+  ]
+ ],
+ [
+  "NPM|strip-final-newline|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "strip-final-newline"
+   ]
+  ]
+ ],
+ [
+  "NPM|strip-json-comments|3.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "strip-json-comments"
+   ]
+  ]
+ ],
+ [
+  "NPM|strip-json-comments|5.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "strip-json-comments"
+   ]
+  ]
+ ],
+ [
+  "NPM|supports-color|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "supports-color"
+   ]
+  ]
+ ],
+ [
+  "NPM|supports-color|5.5.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "supports-color"
+   ]
+  ]
+ ],
+ [
+  "NPM|supports-color|7.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "supports-color"
+   ]
+  ]
+ ],
+ [
+  "NPM|supports-color|8.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "supports-color"
+   ]
+  ]
+ ],
+ [
+  "NPM|supports-preserve-symlinks-flag|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "supports-preserve-symlinks-flag"
+   ]
+  ]
+ ],
+ [
+  "NPM|sver|1.8.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "sver"
+   ]
+  ]
+ ],
+ [
+  "NPM|synckit|0.11.13",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "synckit"
+   ]
+  ]
+ ],
+ [
+  "NPM|synckit|0.12.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "synckit"
+   ]
+  ]
+ ],
+ [
+  "NPM|tapable|2.3.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "tapable"
+   ]
+  ]
+ ],
+ [
+  "NPM|teex|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "teex"
+   ]
+  ]
+ ],
+ [
+  "NPM|terser|5.51.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "terser"
+   ]
+  ]
+ ],
+ [
+  "NPM|test-exclude|7.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "test-exclude"
+   ]
+  ]
+ ],
+ [
+  "NPM|text-decoder|1.2.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "text-decoder"
+   ]
+  ]
+ ],
+ [
+  "NPM|thingies|2.6.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "thingies"
+   ]
+  ]
+ ],
+ [
+  "NPM|thunky|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "thunky"
+   ]
+  ]
+ ],
+ [
+  "NPM|tinyexec|1.5.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "tinyexec"
+   ]
+  ]
+ ],
+ [
+  "NPM|tinyglobby|0.2.17",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "tinyglobby"
+   ]
+  ]
+ ],
+ [
+  "NPM|to-fast-properties|1.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "to-fast-properties"
+   ]
+  ]
+ ],
+ [
+  "NPM|to-object-path|0.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "to-object-path"
+   ]
+  ]
+ ],
+ [
+  "NPM|to-regex|3.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "to-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|to-regex-range|2.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "to-regex-range"
+   ]
+  ]
+ ],
+ [
+  "NPM|to-regex-range|5.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "to-regex-range"
+   ]
+  ]
+ ],
+ [
+  "NPM|to-through|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "to-through"
+   ]
+  ]
+ ],
+ [
+  "NPM|toidentifier|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "toidentifier"
+   ]
+  ]
+ ],
+ [
+  "NPM|tree-dump|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "tree-dump"
+   ]
+  ]
+ ],
+ [
+  "NPM|trim-right|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "trim-right"
+   ]
+  ]
+ ],
+ [
+  "NPM|ts-api-utils|2.5.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ts-api-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|tsconfig-paths|3.15.0",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "tsconfig-paths"
+   ]
+  ]
+ ],
+ [
+  "NPM|tslib|1.14.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "tslib"
+   ]
+  ]
+ ],
+ [
+  "NPM|tslib|2.9.1",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "tslib"
+   ]
+  ]
+ ],
+ [
+  "NPM|tsutils|2.29.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "tsutils"
+   ]
+  ]
+ ],
+ [
+  "NPM|tsyringe|4.10.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "tsyringe"
+   ]
+  ]
+ ],
+ [
+  "NPM|type-check|0.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "type-check"
+   ]
+  ]
+ ],
+ [
+  "NPM|type-detect|4.0.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "type-detect"
+   ]
+  ]
+ ],
+ [
+  "NPM|type-fest|0.21.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "type-fest"
+   ]
+  ]
+ ],
+ [
+  "NPM|type-fest|4.41.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "type-fest"
+   ]
+  ]
+ ],
+ [
+  "NPM|type-is|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "type-is"
+   ]
+  ]
+ ],
+ [
+  "NPM|typed-array-buffer|1.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "typed-array-buffer"
+   ]
+  ]
+ ],
+ [
+  "NPM|typed-array-byte-length|1.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "typed-array-byte-length"
+   ]
+  ]
+ ],
+ [
+  "NPM|typed-array-byte-offset|1.0.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "typed-array-byte-offset"
+   ]
+  ]
+ ],
+ [
+  "NPM|typed-array-length|1.0.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "typed-array-length"
+   ]
+  ]
+ ],
+ [
+  "NPM|uglify-js|3.19.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "uglify-js"
+   ]
+  ]
+ ],
+ [
+  "NPM|unbox-primitive|1.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "unbox-primitive"
+   ]
+  ]
+ ],
+ [
+  "NPM|unc-path-regex|0.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "unc-path-regex"
+   ]
+  ]
+ ],
+ [
+  "NPM|undertaker|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "undertaker"
+   ]
+  ]
+ ],
+ [
+  "NPM|undertaker-registry|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "undertaker-registry"
+   ]
+  ]
+ ],
+ [
+  "NPM|undici-types|8.9.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "undici"
+   ]
+  ]
+ ],
+ [
+  "NPM|unicode-canonical-property-names-ecmascript|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "unicode-canonical-property-names-ecmascript"
+   ]
+  ]
+ ],
+ [
+  "NPM|unicode-match-property-ecmascript|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "unicode-match-property-ecmascript"
+   ]
+  ]
+ ],
+ [
+  "NPM|unicode-match-property-value-ecmascript|2.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "unicode-match-property-value-ecmascript"
+   ]
+  ]
+ ],
+ [
+  "NPM|unicode-property-aliases-ecmascript|2.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "unicode-property-aliases-ecmascript"
+   ]
+  ]
+ ],
+ [
+  "NPM|union-value|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "union-value"
+   ]
+  ]
+ ],
+ [
+  "NPM|unpipe|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "unpipe"
+   ]
+  ]
+ ],
+ [
+  "NPM|unrs-resolver|1.13.0",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "unrs-resolver"
+   ]
+  ]
+ ],
+ [
+  "NPM|unset-value|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "unset-value"
+   ]
+  ]
+ ],
+ [
+  "NPM|update-browserslist-db|1.3.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "update-browserslist-db"
+   ]
+  ]
+ ],
+ [
+  "NPM|update-browserslist-db|1.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "update-browserslist-db"
+   ]
+  ]
+ ],
+ [
+  "NPM|uri-js|4.4.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "uri-js"
+   ]
+  ]
+ ],
+ [
+  "NPM|urix|0.1.0",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "urix"
+   ]
+  ]
+ ],
+ [
+  "NPM|use|3.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "use"
+   ]
+  ]
+ ],
+ [
+  "NPM|user-home|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "user-home"
+   ]
+  ]
+ ],
+ [
+  "NPM|util-deprecate|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "util-deprecate"
+   ]
+  ]
+ ],
+ [
+  "NPM|v8-compile-cache-lib|3.0.1",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "v8-compile-cache-lib"
+   ]
+  ]
+ ],
+ [
+  "NPM|v8-to-istanbul|9.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "v8-to-istanbul"
+   ]
+  ]
+ ],
+ [
+  "NPM|v8flags|2.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "v8flags"
+   ]
+  ]
+ ],
+ [
+  "NPM|v8flags|4.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "v8flags"
+   ]
+  ]
+ ],
+ [
+  "NPM|value-or-function|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "value-or-function"
+   ]
+  ]
+ ],
+ [
+  "NPM|vary|1.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "vary"
+   ]
+  ]
+ ],
+ [
+  "NPM|verkit|0.5.0",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "verkit"
+   ]
+  ]
+ ],
+ [
+  "NPM|vinyl|3.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "vinyl"
+   ]
+  ]
+ ],
+ [
+  "NPM|vinyl-contents|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "vinyl-contents"
+   ]
+  ]
+ ],
+ [
+  "NPM|vinyl-fs|4.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "vinyl-fs"
+   ]
+  ]
+ ],
+ [
+  "NPM|vinyl-sourcemap|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "vinyl-sourcemap"
+   ]
+  ]
+ ],
+ [
+  "NPM|watchpack|2.6.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "watchpack"
+   ]
+  ]
+ ],
+ [
+  "NPM|webpack-dev-middleware|8.6.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "webpack-dev-middleware"
+   ]
+  ]
+ ],
+ [
+  "NPM|webpack-merge|6.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "webpack-merge"
+   ]
+  ]
+ ],
+ [
+  "NPM|webpack-sources|3.7.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "webpack-sources"
+   ]
+  ]
+ ],
+ [
+  "NPM|which|1.3.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "which"
+   ]
+  ]
+ ],
+ [
+  "NPM|which|2.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "which"
+   ]
+  ]
+ ],
+ [
+  "NPM|which-boxed-primitive|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "which-boxed-primitive"
+   ]
+  ]
+ ],
+ [
+  "NPM|which-builtin-type|1.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "which-builtin-type"
+   ]
+  ]
+ ],
+ [
+  "NPM|which-collection|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "which-collection"
+   ]
+  ]
+ ],
+ [
+  "NPM|which-typed-array|1.1.24",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "which-typed-array"
+   ]
+  ]
+ ],
+ [
+  "NPM|wildcard|2.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "wildcard"
+   ]
+  ]
+ ],
+ [
+  "NPM|word-wrap|1.2.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "word-wrap"
+   ]
+  ]
+ ],
+ [
+  "NPM|wordwrap|1.0.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|workerpool|10.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "workerpool"
+   ]
+  ]
+ ],
+ [
+  "NPM|wrap-ansi|7.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "wrap-ansi"
+   ]
+  ]
+ ],
+ [
+  "NPM|wrap-ansi|8.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "wrap-ansi"
+   ]
+  ]
+ ],
+ [
+  "NPM|wrappy|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "wrappy"
+   ]
+  ]
+ ],
+ [
+  "NPM|write-file-atomic|5.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "write-file-atomic"
+   ]
+  ]
+ ],
+ [
+  "NPM|ws|8.22.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ws"
+   ]
+  ]
+ ],
+ [
+  "NPM|wsl-utils|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "wsl-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|y18n|5.0.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "y18n"
+   ]
+  ]
+ ],
+ [
+  "NPM|yallist|3.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "yallist"
+   ]
+  ]
+ ],
+ [
+  "NPM|yaml|2.9.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "yaml"
+   ]
+  ]
+ ],
+ [
+  "NPM|yargs|16.2.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "yargs"
+   ]
+  ]
+ ],
+ [
+  "NPM|yargs|17.7.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "yargs"
+   ]
+  ]
+ ],
+ [
+  "NPM|yargs-parser|20.2.9",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "yargs-parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|yargs-parser|21.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "yargs-parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|yn|3.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "yn"
+   ]
+  ]
+ ],
+ [
+  "NPM|yocto-queue|0.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "yocto-queue"
+   ]
+  ]
+ ],
+ [
+  "PYPI|aiohappyeyeballs|2.7.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "aiohappyeyeballs"
+   ],
+   [
+    "setup.py",
+    "aiohappyeyeballs"
+   ]
+  ]
+ ],
+ [
+  "PYPI|aiosignal|1.4.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "aiosignal"
+   ],
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|alabaster|1.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "alabaster"
+   ]
+  ]
+ ],
+ [
+  "PYPI|annotated-types|0.8.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "annotated-types"
+   ]
+  ]
+ ],
+ [
+  "PYPI|anyio|4.16.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "anyio"
+   ]
+  ]
+ ],
+ [
+  "PYPI|ast-serialize|0.13.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "ast_serialize"
+   ]
+  ]
+ ],
+ [
+  "PYPI|astroid|4.3.4",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "astroid"
+   ]
+  ]
+ ],
+ [
+  "PYPI|attrs|26.1.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "attrs"
+   ]
+  ]
+ ],
+ [
+  "PYPI|babel|2.18.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "PYPI|botocore|1.44.21",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "botocore"
+   ]
+  ]
+ ],
+ [
+  "PYPI|cachetools|8.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "cachetools"
+   ]
+  ]
+ ],
+ [
+  "PYPI|certifi|2026.10.23",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    "certifi"
+   ]
+  ]
+ ],
+ [
+  "PYPI|cffi|2.1.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "cffi"
+   ],
+   [
+    "setup.py",
+    "_cffi_backend"
+   ]
+  ]
+ ],
+ [
+  "PYPI|cfgv|3.5.0",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    "cfgv"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|charset-normalizer|3.5.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "charset-normalizer"
+   ],
+   [
+    "setup.py",
+    "charset-normalizer"
+   ]
+  ]
+ ],
+ [
+  "PYPI|click|8.5.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "click"
+   ]
+  ]
+ ],
+ [
+  "PYPI|cloudpickle|3.1.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "cloudpickle"
+   ]
+  ]
+ ],
+ [
+  "PYPI|colorama|0.4.6",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "colorama"
+   ]
+  ]
+ ],
+ [
+  "PYPI|contourpy|1.4.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "contourpy"
+   ]
+  ]
+ ],
+ [
+  "PYPI|coverage|7.17.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    "coverage"
+   ]
+  ]
+ ],
+ [
+  "PYPI|cryptography|50.0.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "cryptography"
+   ]
+  ]
+ ],
+ [
+  "PYPI|cuda-bindings|13.5.0",
+  "match elsewhere in repo @HEAD",
+  "cuda_bindings_12/pyproject.toml"
+ ],
+ [
+  "PYPI|cuda-pathfinder|1.8.6",
+  "match elsewhere in repo @HEAD",
+  "cuda_pathfinder/pyproject.toml"
+ ],
+ [
+  "PYPI|cycler|0.12.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "cycler"
+   ]
+  ]
+ ],
+ [
+  "PYPI|dill|0.4.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "dill"
+   ]
+  ]
+ ],
+ [
+  "PYPI|distlib|0.4.4",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    "distlib"
+   ]
+  ]
+ ],
+ [
+  "PYPI|filelock|4.2.10",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "filelock"
+   ]
+  ]
+ ],
+ [
+  "PYPI|fonttools|4.68.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "fonttools"
+   ]
+  ]
+ ],
+ [
+  "PYPI|frozenlist|1.8.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "frozenlist"
+   ],
+   [
+    "setup.cfg",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|fsspec|2026.9.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "fsspec"
+   ],
+   [
+    "setup.cfg",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|h11|0.16.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    "h11"
+   ]
+  ]
+ ],
+ [
+  "PYPI|httpcore|1.0.9",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "httpcore"
+   ]
+  ]
+ ],
+ [
+  "PYPI|id|1.6.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "id"
+   ]
+  ]
+ ],
+ [
+  "PYPI|identify|2.6.20",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    "identify"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|idna|3.20.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "idna"
+   ]
+  ]
+ ],
+ [
+  "PYPI|imagesize|2.0.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "imagesize"
+   ]
+  ]
+ ],
+ [
+  "PYPI|iniconfig|2.3.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "iniconfig"
+   ]
+  ]
+ ],
+ [
+  "PYPI|isort|9.0.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "isort"
+   ]
+  ]
+ ],
+ [
+  "PYPI|jaraco-classes|3.4.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "jaraco.classes"
+   ]
+  ]
+ ],
+ [
+  "PYPI|jaraco-context|6.1.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "jaraco.context"
+   ]
+  ]
+ ],
+ [
+  "PYPI|jaraco-functools|4.6.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "jaraco.functools"
+   ]
+  ]
+ ],
+ [
+  "PYPI|jinja2|3.1.6",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "Jinja2"
+   ]
+  ]
+ ],
+ [
+  "PYPI|jmespath|1.1.0",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "jmespath"
+   ]
+  ]
+ ],
+ [
+  "PYPI|joblib|1.6.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "joblib"
+   ]
+  ]
+ ],
+ [
+  "PYPI|keyring|25.7.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "keyring"
+   ]
+  ]
+ ],
+ [
+  "PYPI|kiwisolver|1.5.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "kiwisolver"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|librt|0.17.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "librt"
+   ]
+  ]
+ ],
+ [
+  "PYPI|markdown-it-py|4.3.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "markdown-it-py"
+   ]
+  ]
+ ],
+ [
+  "PYPI|markupsafe|3.0.4",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "MarkupSafe"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|matplotlib|3.11.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "matplotlib"
+   ]
+  ]
+ ],
+ [
+  "PYPI|mccabe|0.7.0",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "mccabe"
+   ]
+  ]
+ ],
+ [
+  "PYPI|mdurl|0.1.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "mdurl"
+   ]
+  ]
+ ],
+ [
+  "PYPI|more-itertools|11.2.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "more-itertools"
+   ],
+   [
+    "setup.cfg",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|mpmath|1.3.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "mpmath"
+   ]
+  ]
+ ],
+ [
+  "PYPI|multidict|7.2.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "multidict"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|mypy-extensions|1.2.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "mypy_extensions"
+   ]
+  ]
+ ],
+ [
+  "PYPI|narwhals|2.28.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "narwhals"
+   ]
+  ]
+ ],
+ [
+  "PYPI|networkx|3.7.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "networkx"
+   ]
+  ]
+ ],
+ [
+  "PYPI|nh3|0.3.7",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "nh3"
+   ]
+  ]
+ ],
+ [
+  "PYPI|nodeenv|1.12.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "nodeenv"
+   ]
+  ]
+ ],
+ [
+  "PYPI|numpy|2.5.4",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "numpy"
+   ]
+  ]
+ ],
+ [
+  "PYPI|packaging|26.3.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "packaging"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pandas|3.1.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pandas"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pathspec|1.1.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pathspec"
+   ],
+   [
+    "setup.cfg",
+    "pathspec"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|pillow|13.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pillow"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|platformdirs|4.14.5",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "platformdirs"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pluggy|1.7.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pluggy"
+   ]
+  ]
+ ],
+ [
+  "PYPI|propcache|0.5.4",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "propcache"
+   ],
+   [
+    "setup.cfg",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|pycparser|3.12.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pycparser"
+   ],
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|pydantic-core|2.50.4",
+  "match elsewhere in repo @HEAD",
+  "pydantic-core/pyproject.toml"
+ ],
+ [
+  "PYPI|pyflakes|4.1.0",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "pyflakes"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pygments|2.21.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "Pygments"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pyparsing|3.3.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pyparsing"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pyproject-api|1.12.5",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pyproject-api"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pyproject-hooks|1.3.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pyproject_hooks"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pytest|9.2.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pytest"
+   ]
+  ]
+ ],
+ [
+  "PYPI|python-dateutil|2.9.0.post0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "python-dateutil"
+   ]
+  ]
+ ],
+ [
+  "PYPI|python-dateutil|4.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "python-dateutil"
+   ]
+  ]
+ ],
+ [
+  "PYPI|python-discovery|1.9.5",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "python-discovery"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pytokens|0.4.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pytokens"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|pyyaml|6.0.3",
+  "plausible: repo files mention the name (generated or removed package) @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|readme-renderer|46.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "readme_renderer"
+   ]
+  ]
+ ],
+ [
+  "PYPI|requests|2.34.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "requests"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|requests-toolbelt|1.0.0",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "requests-toolbelt"
+   ]
+  ]
+ ],
+ [
+  "PYPI|rich|15.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "rich"
+   ]
+  ]
+ ],
+ [
+  "PYPI|roman-numerals|4.1.0",
+  "match elsewhere in repo @HEAD",
+  "python/pyproject.toml"
+ ],
+ [
+  "PYPI|s3transfer|0.19.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "s3transfer"
+   ]
+  ]
+ ],
+ [
+  "PYPI|scipy|1.18.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "scipy"
+   ]
+  ]
+ ],
+ [
+  "PYPI|secretstorage|3.5.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "SecretStorage"
+   ]
+  ]
+ ],
+ [
+  "PYPI|setuptools|84.2.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "setuptools"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|six|1.17.0",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "six"
+   ]
+  ]
+ ],
+ [
+  "PYPI|snowballstemmer|3.1.1",
+  "match elsewhere in repo @HEAD",
+  "python/setup.py"
+ ],
+ [
+  "PYPI|soupsieve|4.1.4",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "soupsieve"
+   ]
+  ]
+ ],
+ [
+  "PYPI|sphinx|9.2.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "Sphinx"
+   ]
+  ]
+ ],
+ [
+  "PYPI|sphinxcontrib-applehelp|2.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "sphinxcontrib-applehelp"
+   ]
+  ]
+ ],
+ [
+  "PYPI|sphinxcontrib-devhelp|2.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "sphinxcontrib-devhelp"
+   ]
+  ]
+ ],
+ [
+  "PYPI|sphinxcontrib-htmlhelp|2.1.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "sphinxcontrib-htmlhelp"
+   ]
+  ]
+ ],
+ [
+  "PYPI|sphinxcontrib-jquery|4.1.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "sphinxcontrib-jquery"
+   ]
+  ]
+ ],
+ [
+  "PYPI|sphinxcontrib-jsmath|2.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "sphinxcontrib-jsmath"
+   ]
+  ]
+ ],
+ [
+  "PYPI|sphinxcontrib-qthelp|2.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "sphinxcontrib-qthelp"
+   ]
+  ]
+ ],
+ [
+  "PYPI|sphinxcontrib-serializinghtml|2.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "sphinxcontrib-serializinghtml"
+   ]
+  ]
+ ],
+ [
+  "PYPI|sympy|1.14.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "sympy"
+   ]
+  ]
+ ],
+ [
+  "PYPI|threadpoolctl|3.8.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "threadpoolctl"
+   ]
+  ]
+ ],
+ [
+  "PYPI|tomli-w|1.2.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "tomli_w"
+   ]
+  ]
+ ],
+ [
+  "PYPI|tomlkit|0.15.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "tomlkit"
+   ]
+  ]
+ ],
+ [
+  "PYPI|triton|3.9.0",
+  "plausible: repo files mention the name (generated or removed package) @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|typing-extensions|4.16.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "typing_extensions"
+   ]
+  ]
+ ],
+ [
+  "PYPI|typing-inspection|0.4.5",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "typing-inspection"
+   ]
+  ]
+ ],
+ [
+  "PYPI|tzdata|2026.6.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    "tzdata"
+   ]
+  ]
+ ],
+ [
+  "PYPI|urllib3|2.8.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "urllib3"
+   ],
+   [
+    "setup.cfg",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|virtualenv|21.15.6",
+  "repo unavailable",
+  null
+ ],
+ [
+  "PYPI|yarl|1.25.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "yarl"
+   ],
+   [
+    "setup.cfg",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|zipp|4.1.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "zipp"
+   ]
+  ]
+ ]
+]

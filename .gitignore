@@ -1,0 +1,6 @@
+cache/
+upstream69/
+ISSUE_DRAFT.md
+verify_err.txt
+__pycache__/
+.pytest_cache/
