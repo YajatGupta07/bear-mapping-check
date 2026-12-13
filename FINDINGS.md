@@ -61,3 +61,24 @@ Published commit not in linked repo (24):
 - Roots (roots.csv) are not run through verify.py; only typescript checked by hand.
 - Recompute #69's question-2 shares with corrected mappings.
 - crates.io not covered.
+
+## Question 2 rerun (rerun.py, 2026-12-14)
+rerun.py rebuilds #69's "Overall score < t" table from its published CSVs (matches results.csv on all
+36 rows), then applies the corrections above. #69 already uses deps.dev casing and treats results
+older than 90 days as no data, so the case/stale findings do not change its numbers.
+
+Corrections touch 80 unique package versions (99 dependency rows; #69 had a score for 97 of them,
+2.0 to 7.3) under 4 well-scored roots: typescript, @typescript-eslint/eslint-plugin, webpack, tox.
+
+| scenario | ALL t<4 | ALL t<8 | npm t<1 | npm t<2 |
+|---|---|---|---|---|
+| #69 as published | 10/29 | 19/29 | 0/10 | 2/10 |
+| A: wrong repos fixed (typescript-go, virtualenv, republished) | 10/28 | 18/28 | 0/9 | 2/9 |
+| B: A + code-absent (Babel 6, commit not in repo) as no data | 10/28 | 18/28 | 0/9 | 2/9 |
+| C: A + code-absent as weak (worst case) | 10/28 | 18/28 | 2/9 | 3/9 |
+
+Full table: rerun_q2.csv. Result: the headline shares barely move. The one structural change is
+that typescript leaves the well-scored set (typescript-go has no Scorecard), and it was only flagged
+at t >= 8 because its own platform binaries carried its 7.3. "Any weak dependency" saturates on big
+trees, so mapping errors matter more for per-dependency numbers (coverage, which repo is blamed)
+than for this root-level share.
