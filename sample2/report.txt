@@ -1,0 +1,108 @@
+    55  CARGO canonical name differs only in case
+     6  CARGO mapped repo archived
+     7  CARGO mapped repo is a fork
+    19  CARGO no repo mapped
+   184  CARGO npm repository.directory set (monorepo package)
+    17  CARGO provenance=None
+   283  CARGO provenance=UNVERIFIED_METADATA
+    15  CARGO repo missing on GitHub (404)
+    13  CARGO repo renamed/moved (GitHub redirects)
+    16  CARGO scorecard RECOVERED via canonical name
+     1  CARGO scorecard differs: mapped vs canonical
+    94  CARGO scorecard found by canonical name
+    84  CARGO scorecard found by mapped name
+   300  CARGO total
+    28  NPM canonical name differs only in case
+    15  NPM mapped repo archived
+    60  NPM no repo mapped
+     7  NPM no repo mapped, registry declares one
+    45  NPM npm repository.directory set (monorepo package)
+    60  NPM provenance=None
+     1  NPM provenance=SLSA_ATTESTATION
+   239  NPM provenance=UNVERIFIED_METADATA
+    20  NPM repo missing on GitHub (404)
+    10  NPM repo renamed/moved (GitHub redirects)
+    16  NPM scorecard RECOVERED via canonical name
+     7  NPM scorecard differs: mapped vs canonical
+   156  NPM scorecard found by canonical name
+   147  NPM scorecard found by mapped name
+   300  NPM total
+    48  PYPI canonical name differs only in case
+    11  PYPI mapped repo archived
+     7  PYPI mapped repo is a fork
+    60  PYPI no repo mapped
+     4  PYPI no repo mapped, registry declares one
+    51  PYPI provenance=None
+     5  PYPI provenance=PYPI_PUBLISH_ATTESTATION
+   244  PYPI provenance=UNVERIFIED_METADATA
+     6  PYPI repo missing on GitHub (404)
+    10  PYPI repo renamed/moved (GitHub redirects)
+    27  PYPI scorecard RECOVERED via canonical name
+     3  PYPI scorecard differs: mapped vs canonical
+   136  PYPI scorecard found by canonical name
+   112  PYPI scorecard found by mapped name
+   300  PYPI total
+    38  package versions on a shared repo
+    14  repos backing >1 package version
+
+Top shared repos: [('babel/babel', 7), ('deepseek-ai/deepseek-harness', 4), ('definitelytyped/definitelytyped', 4), ('smithy-lang/smithy-rs', 3), ('rustcrypto/aeads', 2), ('anza-xyz/clone-solana-sdk', 2)]
+
+## renamed (33)
+   CARGO aegis-provider: druuugbug/aegis -> Druuugbug/Aegis-Agent
+   CARGO blockstore: eigerco/blockstore -> celestiaorg/blockstore
+   CARGO cosmic-space: cosmic-initiative/cosmic-initiative -> starlane-io/starlane
+   CARGO failure_derive: rust-lang-nursery/failure -> rust-lang-deprecated/failure
+   CARGO fluvio-protocol: infinyon/fluvio -> fluvio-community/fluvio
+   CARGO fusuma-render: dodai-tech/fusuma -> FusumaLabs/fusuma
+   CARGO gl: brendanzab/gl-rs -> rust-windowing/gl-rs
+   CARGO impeller-hal: jwinarske/impeller-rs -> jwinarske/emblema
+
+## recovered (59)
+   CARGO aes-gcm: rustcrypto/aeads 404 -> RustCrypto/AEADs 4.7 (2026-11-30)
+   CARGO chacha20poly1305: rustcrypto/aeads 404 -> RustCrypto/AEADs 4.7 (2026-11-30)
+   CARGO former: wandalen/wtools 404 -> Wandalen/wTools 2.7 (2026-11-30)
+   CARGO hex-literal: rustcrypto/utils 404 -> RustCrypto/utils 4.8 (2026-11-30)
+   CARGO include_dir: michael-f-bryan/include_dir 404 -> Michael-F-Bryan/include_dir 3.2 (2026-11-30)
+   CARGO mdbook: rust-lang/mdbook 404 -> rust-lang/mdBook 5.7 (2026-11-23)
+   CARGO memmap2: razrfalcon/memmap2-rs 404 -> RazrFalcon/memmap2-rs 4.1 (2026-11-30)
+   CARGO open: byron/open-rs 404 -> Byron/open-rs 3.7 (2026-12-14)
+
+## fork (14)
+   CARGO card-validate -> valeriansaliou/rs-card-validate (fork of olivedae/creditcardvalidator)
+   CARGO clone-agave-reserved-account-keys -> anza-xyz/agave (fork of solana-labs/solana)
+   CARGO lit-frost-core -> LIT-Protocol/frost (fork of ZcashFoundation/frost)
+   CARGO mavryk_crypto_rs -> mavryk-network/mavryk-rust (fork of trilitech/tezedge)
+   CARGO memmap2 -> RazrFalcon/memmap2-rs (fork of danburkert/memmap-rs)
+   CARGO napi-build-ohos -> ohos-rs/ohos-rs (fork of napi-rs/napi-rs)
+   CARGO yaml-rust2 -> Ethiraric/yaml-rust2 (fork of chyh1990/yaml-rust)
+   PYPI bdist_mpkg -> matthew-brett/bdist_mpkg (fork of MacPython/bdist_mpkg)
+
+## gh_404 (41)
+   CARGO clone-solana-define-syscall@2.2.1 -> anza-xyz/clone-solana-sdk
+   CARGO clone-solana-program-error@2.2.1 -> anza-xyz/clone-solana-sdk
+   CARGO clone-spl-pod@0.5.0 -> clone-solana-program/libraries
+   CARGO hyperlane-time@0.7.46 -> hyperlane-dev/hyperlane-time
+   CARGO iet-http-htmx-axum@0.3.0 -> maslazu/iet-fw
+   CARGO margaret_jwks_roller_server@0.5.0 -> intentee/margaret
+   CARGO muniment@0.1.0 -> mark-ik/muniment
+   CARGO pyra-accounts@0.9.3 -> pyra-labs/pyra-rust-sdk
+
+## differs (11)
+   CARGO wasmcloud-tracing: wasmcloud/wasmcloud 9 (2026-11-30) vs wasmCloud/wasmCloud 9.2 (2026-12-09)
+   NPM acl: optimalbits/node_acl 5.5 (2022-08-15) vs OptimalBits/node_acl 2.5 (2026-11-30)
+   NPM browser-sync: browsersync/browser-sync 3.7 (2022-08-15) vs BrowserSync/browser-sync 3.3 (2026-12-14)
+   NPM eslint-config-fnd: fnd/eslint-config 4.5 (2022-08-15) vs FND/eslint-config 1.5 (2026-12-14)
+   NPM release-script: alexkval/release-script 4.8 (2022-08-15) vs AlexKVal/release-script 2.1 (2026-11-30)
+   NPM rxjs: reactivex/rxjs 6.5 (2022-08-15) vs ReactiveX/rxjs 7.4 (2026-12-12)
+   NPM thunkify: visionmedia/node-thunkify 2.1 (2026-12-07) vs tj/node-thunkify 2.1 (2026-12-14)
+   NPM whatwg-fetch: github/fetch 5.2 (2026-11-30) vs JakeChampion/fetch 5.5 (2026-08-24)
+
+## unmapped_but_declared (11)
+   NPM @hishpr/aliquid-repudiandae-voluptate-repellat@0.0.1-security.0 -> npm/security-holder
+   NPM @synerise/ds-button@2.3.0 -> synerise/synerise-design
+   NPM cosmicchorus@0.0.1-security.1 -> npm/security-holder
+   NPM guess-ideology@0.0.1-security -> npm/security-holder
+   NPM moment@2.31.0 -> moment/moment
+   NPM random-color-selector@0.0.1-security -> npm/security-holder
+   NPM sherlock007@0.0.1-security -> npm/security-holder
+   PYPI capsule@0.2.1 -> tryexceptpass/capsule

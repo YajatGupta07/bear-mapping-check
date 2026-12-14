@@ -68,7 +68,7 @@ def sc_entry(slug):
 
 
 def main():
-    rows = list(csv.DictReader(open(os.path.join(HERE, "upstream69", "dependencies.csv"))))
+    rows = list(csv.DictReader(open(os.path.join(HERE, collect.SAMPLE, "dependencies.csv"))))
     rows = [r for r in rows if r["system"] in collect.SYSTEMS]
     pkgs = sorted({(r["system"], r["name"], r["version"], r["repo"]) for r in rows})
     out = collections.Counter()
@@ -146,7 +146,7 @@ def main():
             print("  ", line)
     json.dump(
         {"|".join(k): v for k, v in per_pkg.items()},
-        open(os.path.join(HERE, "per_package.json"), "w"),
+        open(collect.out("per_package.json"), "w"),
         indent=1,
         default=list,
     )
@@ -158,7 +158,7 @@ _score_idx = None
 def rows_score(rows, k):
     global _score_idx
     if _score_idx is None:
-        _score_idx = {(r["system"], r["name"], r["version"]): r["score"] for r in rows}
+        _score_idx = {(r["system"], r["name"], r["version"]): r.get("score") for r in rows}
     return _score_idx.get(k)
 
 

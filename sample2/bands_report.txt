@@ -1,0 +1,78 @@
+eco   band                         n |  no GitHub repo mapped |        repo gone (404) |           repo renamed |          repo archived | Scorecard by lowercase | Scorecard only via rig | verified at published  | own metadata: differen | published commit not i | package not found in r
+NPM   high                       100 |                     15 |                      7 |                      2 |                      3 |                     58 |                      1 |                     57 |                      0 |                      1 |                     10
+NPM   medium                     100 |                     28 |                      8 |                      2 |                      4 |                     44 |                      6 |                     47 |                      0 |                      3 |                      4
+NPM   tail                       100 |                     17 |                      5 |                      6 |                      8 |                     45 |                      9 |                     47 |                      0 |                      3 |                      8
+PYPI  high                       100 |                      9 |                      0 |                      2 |                      4 |                     65 |                      8 |                      0 |                      0 |                      0 |                      7
+PYPI  medium                     100 |                     15 |                      1 |                      7 |                      4 |                     30 |                     10 |                      0 |                      0 |                      0 |                      9
+PYPI  tail                       100 |                     36 |                      5 |                      1 |                      3 |                     17 |                      9 |                      0 |                      0 |                      0 |                     10
+CARGO high                       100 |                      2 |                      0 |                      3 |                      3 |                     62 |                     11 |                     93 |                      0 |                      2 |                      1
+CARGO medium                     100 |                      5 |                     10 |                      6 |                      3 |                     15 |                      5 |                     75 |                      0 |                      2 |                      2
+CARGO tail                       100 |                     12 |                      5 |                      4 |                      0 |                      7 |                      0 |                     77 |                      0 |                      1 |                      1
+
+## commit not in repo (12)
+   CARGO|aws-credential-types|1.3.2 -> smithy-lang/smithy-rs: match elsewhere in repo @HEAD (published commit not in repo)
+   CARGO|chio-fincred|0.1.2 -> backbay-labs/chio: match @HEAD (published commit not in repo)
+   CARGO|failure_derive|0.1.8 -> rust-lang-deprecated/failure: match elsewhere in repo @HEAD (published commit not in repo)
+   CARGO|stak-time|0.12.36 -> raviqqe/stak: match @HEAD (published commit not in repo)
+   CARGO|vercel_runtime|2.4.1 -> vercel/vercel: match @HEAD (published commit not in repo)
+   NPM|@ckeditor/ckeditor5-ckbox|49.2.1 -> ckeditor/ckeditor5: match @HEAD (published commit not in repo)
+   NPM|@dulcetjs/webpack|3.5.2 -> webpack/webpack: no match: manifest names another package @HEAD (published commit not in repo)
+   NPM|@stdlib/assert-is-ndarray-like|0.2.3 -> stdlib-js/assert-is-ndarray-like: match @HEAD (published commit not in repo)
+   NPM|aid-guard1|2.7.35 -> aid-guard1/aid-guard1: no match: no manifest found @HEAD (published commit not in repo)
+   NPM|branch-body-web3-feel|5.93.416 -> branch-body-web3-feel/branch-body-web3-feel: no match: no manifest found @HEAD (published commit not in repo)
+   NPM|decimal.js|10.6.0 -> MikeMcl/decimal.js: match @HEAD (published commit not in repo)
+   NPM|fastpriorityqueue|0.8.0 -> lemire/FastPriorityQueue.js: match @HEAD (published commit not in repo)
+
+## not found (52)
+   CARGO|aws-smithy-http-tower|0.60.3 -> smithy-lang/smithy-rs: no match: no manifest found @HEAD
+   CARGO|clone-agave-reserved-account-keys|2.2.12 -> anza-xyz/agave: no match: manifest names another package @commit
+   CARGO|stm32f7|0.16.0 -> stm32-rs/stm32-rs: no match: no manifest found @HEAD
+   CARGO|unrest_tmp_synom|0.1.0 -> dtolnay/syn: no match: manifest names another package @HEAD
+   NPM|@babel/plugin-syntax-dynamic-import|7.8.3 -> babel/babel: no match: manifest names another package @HEAD
+   NPM|@bentley/imodeljs-i18n|2.19.53 -> iTwin/itwinjs-core: no match: manifest names another package @HEAD
+   NPM|@monotykamary/cordis-plugin-include|1.0.6 -> deepseek-ai/deepseek-harness: no match: manifest names another package @HEAD
+   NPM|@react-native/normalize-color|2.1.0 -> react/react-native: no match: manifest names another package @HEAD
+   NPM|@trivikr-test/fetch-http-handler-esm-wrapper|3.58.0 -> aws/aws-sdk-js-v3: no match: manifest names another package @commit
+   NPM|@trivikr-test/service-client-documentation-generator-esm-wrapper|3.58.0 -> aws/aws-sdk-js-v3: no match: no manifest found @commit
+   NPM|@tsconfig/esm|1.0.5 -> tsconfig/bases: no match: no manifest found @commit
+   NPM|@types/hyper-function-component|2.1.3 -> DefinitelyTyped/DefinitelyTyped: no match: no manifest found @HEAD
+   NPM|@uidu/build-utils|0.1.24 -> uidu-org/guidu: no match: manifest names another package @HEAD
+   NPM|@vue/devtools|8.2.1 -> vuejs/devtools: no match: no manifest found @HEAD
+   NPM|babel-cli|6.26.0 -> babel/babel: no match: manifest names another package @HEAD
+   NPM|babel-plugin-external-helpers|6.22.0 -> babel/babel: no match: manifest names another package @HEAD
+   NPM|babel-plugin-transform-es2015-modules-commonjs|6.26.2 -> babel/babel: no match: manifest names another package @HEAD
+   NPM|babel-preset-es2015|6.24.1 -> babel/babel: no match: manifest names another package @HEAD
+   NPM|babel-runtime|6.26.0 -> babel/babel: no match: manifest names another package @HEAD
+   NPM|conditional-type-checks|1.0.6 -> dsherret/conditional-type-checks: no match: no manifest found @commit
+   NPM|crypto|1.0.1 -> npm/deprecate-holder: no match: manifest names another package @commit
+   NPM|hubot-mock-adapter-v3|1.0.1 -> hubotio/hubot-mock-adapter: no match: manifest names another package @commit
+   NPM|jQuery|1.7.4 -> HorseAJ86/node-jquery: no match: manifest names another package @HEAD
+   NPM|lynxfaktor|1.0.1 -> Lynxalysa/Lynxfaktor: no match: no manifest found @commit
+   NPM|postcss-reduce-transforms|9.0.6 -> cssnano/cssnano: no match: manifest names another package @HEAD
+   NPM|shortamo|0.1.0 -> am0xilin/shortamo: no match: no manifest found @commit
+   PYPI|alibabacloud-oss-sdk-py2|0.0.2 -> aliyun/alibabacloud-oss-sdk: no match: no manifest found @HEAD
+   PYPI|asyncio|4.0.0 -> python/asyncio: no match: no manifest found @HEAD
+   PYPI|atomli|0.2.4.1 -> atomag/atomli-assets: no match: no manifest found @HEAD
+   PYPI|bdist_mpkg|0.5.0 -> matthew-brett/bdist_mpkg: no match: no manifest found @HEAD
+   PYPI|boto3-dataclass-cloudhsm|1.40.0 -> MacHu-GWU/boto3_dataclass-project: no match: manifest names another package @HEAD
+   PYPI|botocore-a-la-carte-batch|1.34.144 -> thejcannon/botocore-a-la-carte: no match: no manifest found @HEAD
+   PYPI|deepcopyall|0.10 -> hansalemaos/deepcopyall: no match: no manifest found @HEAD
+   PYPI|gcloud|0.18.3 -> googleapis/google-cloud-python: no match: no manifest found @HEAD
+   PYPI|googleapis-common-protos|1.76.0 -> googleapis/google-cloud-python: no match: no manifest found @HEAD
+   PYPI|hepyy-fastjet|3.5.3.5 -> matplo/hepyy-recipes: no match: no manifest found @HEAD
+   PYPI|hull-core|0.6.0 -> n24q02m/hull: no match: manifest names another package @HEAD
+   PYPI|neo4j-driver|5.28.8 -> neo4j/neo4j-python-driver: no match: manifest names another package @HEAD
+   PYPI|odoo-addon-mis-builder-total-committed-purchase|16.0.1.0.0.6 -> OCA/mis-builder-contrib: no match: no manifest found @HEAD
+   PYPI|odoo-addon-product-uom-reference|18.0.1.0.0.2 -> OCA/product-attribute: no match: no manifest found @HEAD
+   PYPI|odoo12-addon-attribute-set|12.0.0.0.3.99.dev7 -> OCA/odoo-pim: no match: no manifest found @HEAD
+   PYPI|odoo12-addon-base-tier-validation|12.0.3.9.3 -> OCA/server-ux: no match: no manifest found @HEAD
+   PYPI|odoo13-addon-stock-picking-invoice-link|13.0.2.0.4 -> OCA/stock-logistics-workflow: no match: no manifest found @HEAD
+   PYPI|odoo14-addon-l10n-ro-account-bank-statement-import-mt940-base|14.0.1.5.0 -> OCA/l10n-romania: no match: no manifest found @HEAD
+   PYPI|odoo14-addon-survey-description|14.0.1.0.1.dev4 -> OCA/survey: no match: no manifest found @HEAD
+   PYPI|opencv-contrib-python|5.1.0.95 -> opencv/opencv-python: no match: no manifest found @HEAD
+   PYPI|opencv-python-headless|5.1.0.95 -> opencv/opencv-python: no match: no manifest found @HEAD
+   PYPI|pycryptodomex|3.24.2 -> Legrandin/pycryptodome: no match: manifest names another package @HEAD
+   PYPI|pyqtads|3.8.1 -> githubuser0xFFFF/Qt-Advanced-Docking-System: no match: no manifest found @HEAD
+   PYPI|robotpy-hal|2026.2.2 -> robotpy/mostrobotpy: no match: no manifest found @HEAD
+   PYPI|types-jsonschema|4.26.0.20261006 -> python/typeshed: no match: manifest names another package @HEAD
+   PYPI|types-psutil|7.2.2.20261206 -> python/typeshed: no match: manifest names another package @HEAD

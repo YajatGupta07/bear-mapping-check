@@ -151,7 +151,7 @@ def check(item):
 
 
 def main():
-    per = json.load(open(f"{collect.HERE}/per_package.json"))
+    per = json.load(open(collect.out("per_package.json")))
     attested = set()
     for key in per:
         s, n, ver = key.split("|")
@@ -173,7 +173,7 @@ def main():
     print(f"\n## needs a look ({len(bad)})")
     for b in bad:
         print("  ", b)
-    json.dump([list(r) for r in results], open(f"{collect.HERE}/verify_results.json", "w"), indent=1, default=str)
+    json.dump([list(r) for r in results], open(collect.out("verify_results.json"), "w"), indent=1, default=str)
     print("transient:", sum(1 for r in results if r[1] == "transient"), file=sys.stderr)
 
 

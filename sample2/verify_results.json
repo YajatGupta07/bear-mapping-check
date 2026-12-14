@@ -1,0 +1,7281 @@
+[
+ [
+  "CARGO|Inflector|0.11.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "Inflector"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ab_glyph|0.2.32",
+  "match @commit",
+  [
+   [
+    "glyph/Cargo.toml",
+    "ab_glyph"
+   ]
+  ]
+ ],
+ [
+  "CARGO|accesskit|0.25.2",
+  "match @commit",
+  [
+   [
+    "accesskit/Cargo.toml",
+    "accesskit"
+   ]
+  ]
+ ],
+ [
+  "CARGO|actix-web|4.23.1",
+  "match @commit",
+  [
+   [
+    "actix-web/Cargo.toml",
+    "actix-web"
+   ]
+  ]
+ ],
+ [
+  "CARGO|aegis-provider|1.0.7",
+  "match @commit",
+  [
+   [
+    "crates/aegis-provider/Cargo.toml",
+    "aegis-provider"
+   ]
+  ]
+ ],
+ [
+  "CARGO|aes-gcm|0.11.1",
+  "match @commit",
+  [
+   [
+    "aes-gcm/Cargo.toml",
+    "aes-gcm"
+   ]
+  ]
+ ],
+ [
+  "CARGO|agg-gui|0.8.2",
+  "match @commit",
+  [
+   [
+    "agg-gui/Cargo.toml",
+    "agg-gui"
+   ]
+  ]
+ ],
+ [
+  "CARGO|agglayer-interop-types|0.18.0",
+  "match @commit",
+  [
+   [
+    "crates/agglayer-interop-types/Cargo.toml",
+    "agglayer-interop-types"
+   ]
+  ]
+ ],
+ [
+  "CARGO|air-interpreter-cid|0.9.0",
+  "match elsewhere in repo @HEAD",
+  "crates/air-lib/interpreter-cid/Cargo.toml"
+ ],
+ [
+  "CARGO|akar-transaction|0.3.4",
+  "match elsewhere in repo @HEAD",
+  "akar-core/akar-transaction/Cargo.toml"
+ ],
+ [
+  "CARGO|alberta-buck-identity|0.3.0",
+  "match @commit",
+  [
+   [
+    "core/rust/buck-identity/Cargo.toml",
+    "alberta-buck-identity"
+   ]
+  ]
+ ],
+ [
+  "CARGO|alopex-chirps-wire|0.6.3",
+  "match @commit",
+  [
+   [
+    "crates/chirps-wire/Cargo.toml",
+    "alopex-chirps-wire"
+   ]
+  ]
+ ],
+ [
+  "CARGO|alpha2-audio|0.11.0",
+  "match @commit",
+  [
+   [
+    "crates/audio/Cargo.toml",
+    "alpha2-audio"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ansi_term|0.12.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ansi_term"
+   ]
+  ]
+ ],
+ [
+  "CARGO|anstyle|1.0.15",
+  "match @commit",
+  [
+   [
+    "crates/anstyle/Cargo.toml",
+    "anstyle"
+   ]
+  ]
+ ],
+ [
+  "CARGO|arbitrary|1.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "arbitrary"
+   ]
+  ]
+ ],
+ [
+  "CARGO|arcbox-constants|0.11.3",
+  "match @commit",
+  [
+   [
+    "common/arcbox-constants/Cargo.toml",
+    "arcbox-constants"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ark-std|0.6.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ark-std"
+   ]
+  ]
+ ],
+ [
+  "CARGO|arty_tokio|0.3.0",
+  "match @commit",
+  [
+   [
+    "crates/arty_tokio/Cargo.toml",
+    "arty_tokio"
+   ]
+  ]
+ ],
+ [
+  "CARGO|assert2|0.4.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "assert2"
+   ]
+  ]
+ ],
+ [
+  "CARGO|async-std|1.13.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "async-std"
+   ]
+  ]
+ ],
+ [
+  "CARGO|atomicbox|0.4.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "atomicbox"
+   ]
+  ]
+ ],
+ [
+  "CARGO|atuin-client|18.27.0",
+  "match @commit",
+  [
+   [
+    "crates/atuin-client/Cargo.toml",
+    "atuin-client"
+   ]
+  ]
+ ],
+ [
+  "CARGO|aws-credential-types|1.3.2",
+  "match elsewhere in repo @HEAD (published commit not in repo)",
+  "aws/rust-runtime/aws-credential-types/Cargo.toml"
+ ],
+ [
+  "CARGO|aws-smithy-http|0.64.3",
+  "match elsewhere in repo @HEAD",
+  "rust-runtime/aws-smithy-http/Cargo.toml"
+ ],
+ [
+  "CARGO|aws-smithy-http-tower|0.60.3",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "CARGO|axiolid-curve|0.3.12",
+  "match @commit",
+  [
+   [
+    "crates/representations/analytic/curve/Cargo.toml",
+    "axiolid-curve"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bcode_workflow|0.0.1-alpha.0",
+  "match elsewhere in repo @HEAD",
+  "packages/workflow/Cargo.toml"
+ ],
+ [
+  "CARGO|better_tokio_select|0.2.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "better_tokio_select"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bip39|3.0.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "bip39"
+   ]
+  ]
+ ],
+ [
+  "CARGO|blazesym|0.2.8",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "blazesym"
+   ]
+  ]
+ ],
+ [
+  "CARGO|blockstore|0.8.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "blockstore"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bobcat-host|0.11.10",
+  "match @commit",
+  [
+   [
+    "bobcat-host/Cargo.toml",
+    "bobcat-host"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bp-asset-hub-rococo|0.35.0",
+  "match @commit",
+  [
+   [
+    "cumulus/parachains/runtimes/assets/asset-hub-rococo/bridge-primitives/Cargo.toml",
+    "bp-asset-hub-rococo"
+   ]
+  ]
+ ],
+ [
+  "CARGO|bpmnkit-feel|0.9.1",
+  "match @commit",
+  [
+   [
+    "crates/bpmnkit-feel/Cargo.toml",
+    "bpmnkit-feel"
+   ]
+  ]
+ ],
+ [
+  "CARGO|brotli|9.1.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "brotli"
+   ]
+  ]
+ ],
+ [
+  "CARGO|builder-pattern|0.4.2",
+  "match elsewhere in repo @commit",
+  "builder-pattern/Cargo.toml"
+ ],
+ [
+  "CARGO|bynk-render|0.510.34",
+  "match @commit",
+  [
+   [
+    "bynk-render/Cargo.toml",
+    "bynk-render"
+   ]
+  ]
+ ],
+ [
+  "CARGO|byte-unit|5.2.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "byte-unit"
+   ]
+  ]
+ ],
+ [
+  "CARGO|candid|0.10.42",
+  "match @commit",
+  [
+   [
+    "rust/candid/Cargo.toml",
+    "candid"
+   ]
+  ]
+ ],
+ [
+  "CARGO|card-validate|2.4.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "card-validate"
+   ]
+  ]
+ ],
+ [
+  "CARGO|chacha20poly1305|0.11.0",
+  "match @commit",
+  [
+   [
+    "chacha20poly1305/Cargo.toml",
+    "chacha20poly1305"
+   ]
+  ]
+ ],
+ [
+  "CARGO|chio-fincred|0.1.2",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "crates/economy/chio-fincred/Cargo.toml",
+    "chio-fincred"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clap|4.6.10",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "clap"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clap-noun-verb-macros|26.9.1",
+  "match @commit",
+  [
+   [
+    "clap-noun-verb-macros/Cargo.toml",
+    "clap-noun-verb-macros"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clone-agave-reserved-account-keys|2.2.12",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "reserved-account-keys/Cargo.toml",
+    "agave-reserved-account-keys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|clone-solana-define-syscall|2.2.1",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|clone-solana-program-error|2.2.1",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|clone-spl-pod|0.5.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|cmake|0.1.58",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "cmake"
+   ]
+  ]
+ ],
+ [
+  "CARGO|codewhale-localization|0.10.4",
+  "match @commit",
+  [
+   [
+    "crates/localization/Cargo.toml",
+    "codewhale-localization"
+   ]
+  ]
+ ],
+ [
+  "CARGO|comrak|1.4.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "comrak"
+   ]
+  ]
+ ],
+ [
+  "CARGO|conjure-object|5.22.0",
+  "match @commit",
+  [
+   [
+    "conjure-object/Cargo.toml",
+    "conjure-object"
+   ]
+  ]
+ ],
+ [
+  "CARGO|console|0.16.8",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "console"
+   ]
+  ]
+ ],
+ [
+  "CARGO|core-foundation|0.10.1",
+  "match @commit",
+  [
+   [
+    "core-foundation/Cargo.toml",
+    "core-foundation"
+   ]
+  ]
+ ],
+ [
+  "CARGO|corvid_fixed|0.1.2",
+  "match @commit",
+  [
+   [
+    "crates/corvid_fixed/Cargo.toml",
+    "corvid_fixed"
+   ]
+  ]
+ ],
+ [
+  "CARGO|cosmic-space|0.3.14",
+  "match @commit",
+  [
+   [
+    "rust/cosmic/cosmic-space/Cargo.toml",
+    "cosmic-space"
+   ]
+  ]
+ ],
+ [
+  "CARGO|crabwurcs-pdb|0.4.1",
+  "match @commit",
+  [
+   [
+    "crabwurcs-pdb/Cargo.toml",
+    "crabwurcs-pdb"
+   ]
+  ]
+ ],
+ [
+  "CARGO|crc|3.4.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "crc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|crc32fast|1.5.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "crc32fast"
+   ]
+  ]
+ ],
+ [
+  "CARGO|crypto-glue|0.2.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "crypto-glue"
+   ]
+  ]
+ ],
+ [
+  "CARGO|dao-testing|2.5.0",
+  "match @commit",
+  [
+   [
+    "packages/dao-testing/Cargo.toml",
+    "dao-testing"
+   ]
+  ]
+ ],
+ [
+  "CARGO|datafusion-functions-window|56.0.0",
+  "match elsewhere in repo @HEAD",
+  "datafusion/functions-window/Cargo.toml"
+ ],
+ [
+  "CARGO|deadpool|0.13.1",
+  "match @commit",
+  [
+   [
+    "crates/deadpool/Cargo.toml",
+    "deadpool"
+   ]
+  ]
+ ],
+ [
+  "CARGO|dear-imgui-sys|0.24.0",
+  "match @commit",
+  [
+   [
+    "dear-imgui-sys/Cargo.toml",
+    "dear-imgui-sys"
+   ]
+  ]
+ ],
+ [
+  "CARGO|defmt|1.2.0",
+  "match @commit",
+  [
+   [
+    "defmt/Cargo.toml",
+    "defmt"
+   ]
+  ]
+ ],
+ [
+  "CARGO|del-geo|0.1.29",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "del-geo"
+   ]
+  ]
+ ],
+ [
+  "CARGO|dependency-factory-derive|0.0.1",
+  "match @commit",
+  [
+   [
+    "dependency-factory-derive/Cargo.toml",
+    "dependency-factory-derive"
+   ]
+  ]
+ ],
+ [
+  "CARGO|deprot-secrets|1.0.0",
+  "match @commit",
+  [
+   [
+    "crates/deprot-secrets/Cargo.toml",
+    "deprot-secrets"
+   ]
+  ]
+ ],
+ [
+  "CARGO|diesel|2.4.1",
+  "match @commit",
+  [
+   [
+    "diesel/Cargo.toml",
+    "diesel"
+   ]
+  ]
+ ],
+ [
+  "CARGO|divan|0.1.21",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "divan"
+   ]
+  ]
+ ],
+ [
+  "CARGO|dockertest|0.5.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "dockertest"
+   ]
+  ]
+ ],
+ [
+  "CARGO|docspec-blocknote-writer|1.21.11",
+  "match @commit",
+  [
+   [
+    "crates/docspec-blocknote-writer/Cargo.toml",
+    "docspec-blocknote-writer"
+   ]
+  ]
+ ],
+ [
+  "CARGO|dusk-plonk|0.24.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "dusk-plonk"
+   ]
+  ]
+ ],
+ [
+  "CARGO|egui-notify|0.24.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "egui-notify"
+   ]
+  ]
+ ],
+ [
+  "CARGO|embedded-hal-async|1.0.0",
+  "match @commit",
+  [
+   [
+    "embedded-hal-async/Cargo.toml",
+    "embedded-hal-async"
+   ]
+  ]
+ ],
+ [
+  "CARGO|embedded-nn|0.2.2",
+  "match @commit",
+  [
+   [
+    "crates/embedded-nn/Cargo.toml",
+    "embedded-nn"
+   ]
+  ]
+ ],
+ [
+  "CARGO|enum_discriminant_traits|1.0.1",
+  "match @commit",
+  [
+   [
+    "traits/Cargo.toml",
+    "enum_discriminant_traits"
+   ]
+  ]
+ ],
+ [
+  "CARGO|failure_derive|0.1.8",
+  "match elsewhere in repo @HEAD (published commit not in repo)",
+  "failure_derive/Cargo.toml"
+ ],
+ [
+  "CARGO|faucet-common-file|1.1.4",
+  "match @commit",
+  [
+   [
+    "crates/common/file/Cargo.toml",
+    "faucet-common-file"
+   ]
+  ]
+ ],
+ [
+  "CARGO|fc-traits-listings|2.4.0",
+  "match @commit",
+  [
+   [
+    "traits/listings/Cargo.toml",
+    "fc-traits-listings"
+   ]
+  ]
+ ],
+ [
+  "CARGO|fil_builtin_actors_builder|6.0.2",
+  "match @commit",
+  [
+   [
+    "builder/Cargo.toml",
+    "fil_builtin_actors_builder"
+   ]
+  ]
+ ],
+ [
+  "CARGO|filetime|0.2.30",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "filetime"
+   ]
+  ]
+ ],
+ [
+  "CARGO|fjord-schema|0.6.3",
+  "match @commit",
+  [
+   [
+    "crates/fjord-schema/Cargo.toml",
+    "fjord-schema"
+   ]
+  ]
+ ],
+ [
+  "CARGO|flight-requirement|0.6.0",
+  "match @commit",
+  [
+   [
+    "crates/flight-requirement/Cargo.toml",
+    "flight-requirement"
+   ]
+  ]
+ ],
+ [
+  "CARGO|fluvio-protocol|0.50.1",
+  "match @commit",
+  [
+   [
+    "crates/fluvio-protocol/Cargo.toml",
+    "fluvio-protocol"
+   ]
+  ]
+ ],
+ [
+  "CARGO|form_urlencoded|1.2.3",
+  "match @commit",
+  [
+   [
+    "form_urlencoded/Cargo.toml",
+    "form_urlencoded"
+   ]
+  ]
+ ],
+ [
+  "CARGO|former|2.53.1",
+  "match @commit",
+  [
+   [
+    "module/core/former/Cargo.toml",
+    "former"
+   ]
+  ]
+ ],
+ [
+  "CARGO|foundation_packager|0.1.7",
+  "match @commit",
+  [
+   [
+    "backends/foundation_packager/Cargo.toml",
+    "foundation_packager"
+   ]
+  ]
+ ],
+ [
+  "CARGO|frp-weave|0.1.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "frp-weave"
+   ]
+  ]
+ ],
+ [
+  "CARGO|fui_controls|0.19.2",
+  "match @commit",
+  [
+   [
+    "fui_controls/Cargo.toml",
+    "fui_controls"
+   ]
+  ]
+ ],
+ [
+  "CARGO|fusor-build|0.1.9",
+  "match @commit",
+  [
+   [
+    "crates/fusor-build/Cargo.toml",
+    "fusor-build"
+   ]
+  ]
+ ],
+ [
+  "CARGO|fusuma-render|0.1.0",
+  "match @commit",
+  [
+   [
+    "crates/fusuma-render/Cargo.toml",
+    "fusuma-render"
+   ]
+  ]
+ ],
+ [
+  "CARGO|futures-io|0.3.34",
+  "match @commit",
+  [
+   [
+    "futures-io/Cargo.toml",
+    "futures-io"
+   ]
+  ]
+ ],
+ [
+  "CARGO|fxhash|0.2.1",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "fxhash"
+   ]
+  ]
+ ],
+ [
+  "CARGO|fxrs-store|0.0.7",
+  "match @commit",
+  [
+   [
+    "crates/fx-store/Cargo.toml",
+    "fxrs-store"
+   ]
+  ]
+ ],
+ [
+  "CARGO|gaise|5.14.0",
+  "match @commit",
+  [
+   [
+    "gaise-core/Cargo.toml",
+    "gaise"
+   ]
+  ]
+ ],
+ [
+  "CARGO|geojson|1.0.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "geojson"
+   ]
+  ]
+ ],
+ [
+  "CARGO|gl|0.14.0",
+  "match elsewhere in repo @commit",
+  "gl/Cargo.toml"
+ ],
+ [
+  "CARGO|glob|0.3.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "glob"
+   ]
+  ]
+ ],
+ [
+  "CARGO|glutin|0.32.3",
+  "match @commit",
+  [
+   [
+    "glutin/Cargo.toml",
+    "glutin"
+   ]
+  ]
+ ],
+ [
+  "CARGO|googleapis-tonic-google-api|0.30.0",
+  "match @commit",
+  [
+   [
+    "generated/googleapis-tonic-google-api/Cargo.toml",
+    "googleapis-tonic-google-api"
+   ]
+  ]
+ ],
+ [
+  "CARGO|greentic-desktop-recorder|0.1.18",
+  "match @commit",
+  [
+   [
+    "crates/greentic-desktop-recorder/Cargo.toml",
+    "greentic-desktop-recorder"
+   ]
+  ]
+ ],
+ [
+  "CARGO|group|0.14.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "group"
+   ]
+  ]
+ ],
+ [
+  "CARGO|handlebars|6.4.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "handlebars"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hex-literal|1.1.0",
+  "match @commit",
+  [
+   [
+    "hex-literal/Cargo.toml",
+    "hex-literal"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hidapi|2.6.7",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "hidapi"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hns-hrm|0.5.0",
+  "match @commit",
+  [
+   [
+    "crates/hns-hrm/Cargo.toml",
+    "hns-hrm"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hoosh|1.3.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "hoosh"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hound|3.5.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "hound"
+   ]
+  ]
+ ],
+ [
+  "CARGO|humantime-serde|1.1.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "humantime-serde"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hylo-fix|0.9.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "hylo-fix"
+   ]
+  ]
+ ],
+ [
+  "CARGO|hyperchad_router|0.5.0",
+  "match elsewhere in repo @HEAD",
+  "packages/hyperchad/router/Cargo.toml"
+ ],
+ [
+  "CARGO|hyperlane-time|0.7.46",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|icedtea|0.17.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "icedtea"
+   ]
+  ]
+ ],
+ [
+  "CARGO|iet-http-htmx-axum|0.3.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|image|0.25.10",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "image"
+   ]
+  ]
+ ],
+ [
+  "CARGO|impeller-hal|0.1.0",
+  "match @commit",
+  [
+   [
+    "crates/impeller-hal/Cargo.toml",
+    "impeller-hal"
+   ]
+  ]
+ ],
+ [
+  "CARGO|include_dir|0.7.4",
+  "match @commit",
+  [
+   [
+    "include_dir/Cargo.toml",
+    "include_dir"
+   ]
+  ]
+ ],
+ [
+  "CARGO|instant|0.1.13",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "instant"
+   ]
+  ]
+ ],
+ [
+  "CARGO|iris-runtime|0.9.1",
+  "match @commit",
+  [
+   [
+    "crates/iris-runtime/Cargo.toml",
+    "iris-runtime"
+   ]
+  ]
+ ],
+ [
+  "CARGO|itertools|0.16.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "itertools"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ixc_message_api|0.0.4",
+  "match @commit",
+  [
+   [
+    "rust/message_api/Cargo.toml",
+    "ixc_message_api"
+   ]
+  ]
+ ],
+ [
+  "CARGO|jsonrpsee|0.26.2",
+  "match @commit",
+  [
+   [
+    "jsonrpsee/Cargo.toml",
+    "jsonrpsee"
+   ]
+  ]
+ ],
+ [
+  "CARGO|jsonschema|0.66.0",
+  "match @commit",
+  [
+   [
+    "crates/jsonschema/Cargo.toml",
+    "jsonschema"
+   ]
+  ]
+ ],
+ [
+  "CARGO|kafka-protocol|0.17.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "kafka-protocol"
+   ]
+  ]
+ ],
+ [
+  "CARGO|kallo-raw|0.1.0",
+  "match @commit",
+  [
+   [
+    "crates/kallo-raw/Cargo.toml",
+    "kallo-raw"
+   ]
+  ]
+ ],
+ [
+  "CARGO|klayout-geom|0.0.1",
+  "match @commit",
+  [
+   [
+    "klayout-geom/Cargo.toml",
+    "klayout-geom"
+   ]
+  ]
+ ],
+ [
+  "CARGO|kule-engine|0.0.1",
+  "match @commit",
+  [
+   [
+    "crates/kule-engine/Cargo.toml",
+    "kule-engine"
+   ]
+  ]
+ ],
+ [
+  "CARGO|lex-ast|0.11.75",
+  "match @commit",
+  [
+   [
+    "crates/lex-ast/Cargo.toml",
+    "lex-ast"
+   ]
+  ]
+ ],
+ [
+  "CARGO|lexical-sort|0.3.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "lexical-sort"
+   ]
+  ]
+ ],
+ [
+  "CARGO|limnifs-format|0.3.64",
+  "match @commit",
+  [
+   [
+    "limnifs-format/Cargo.toml",
+    "limnifs-format"
+   ]
+  ]
+ ],
+ [
+  "CARGO|linked-hash-map|0.5.6",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "linked-hash-map"
+   ]
+  ]
+ ],
+ [
+  "CARGO|lit-frost-core|1.0.0",
+  "match @commit",
+  [
+   [
+    "frost-core/Cargo.toml",
+    "lit-frost-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|llmcc-core|0.2.65",
+  "match @commit",
+  [
+   [
+    "crates/llmcc-core/Cargo.toml",
+    "llmcc-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|loadsmith-platform|0.3.1",
+  "match @commit",
+  [
+   [
+    "crates/loadsmith-platform/Cargo.toml",
+    "loadsmith-platform"
+   ]
+  ]
+ ],
+ [
+  "CARGO|manas_access_control|0.1.0",
+  "match elsewhere in repo @HEAD",
+  "crates/manas_access_control/Cargo.toml"
+ ],
+ [
+  "CARGO|margaret_jwks_roller_server|0.5.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|mavryk_crypto_rs|0.6.0",
+  "match @commit",
+  [
+   [
+    "crypto/Cargo.toml",
+    "mavryk_crypto_rs"
+   ]
+  ]
+ ],
+ [
+  "CARGO|maybenot|2.2.2",
+  "match @commit",
+  [
+   [
+    "crates/maybenot/Cargo.toml",
+    "maybenot"
+   ]
+  ]
+ ],
+ [
+  "CARGO|mbus-core|0.16.0",
+  "match @commit",
+  [
+   [
+    "mbus-core/Cargo.toml",
+    "mbus-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|mdbook|0.5.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "mdbook"
+   ]
+  ]
+ ],
+ [
+  "CARGO|memmap2|0.9.12",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "memmap2"
+   ]
+  ]
+ ],
+ [
+  "CARGO|mln-rs-engine|0.0.26",
+  "match @commit",
+  [
+   [
+    "crates/core/engine/Cargo.toml",
+    "mln-rs-engine"
+   ]
+  ]
+ ],
+ [
+  "CARGO|mogglo|0.1.1",
+  "match @commit",
+  [
+   [
+    "crates/mogglo/Cargo.toml",
+    "mogglo"
+   ]
+  ]
+ ],
+ [
+  "CARGO|mogi_sleigh|0.1.0",
+  "match @commit",
+  [
+   [
+    "sleigh/Cargo.toml",
+    "mogi_sleigh"
+   ]
+  ]
+ ],
+ [
+  "CARGO|moka|0.12.16",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "moka"
+   ]
+  ]
+ ],
+ [
+  "CARGO|mouse_position|0.1.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "mouse_position"
+   ]
+  ]
+ ],
+ [
+  "CARGO|mrs-proof-kernel|0.3.0",
+  "match @commit",
+  [
+   [
+    "crates/mrs-proof-kernel/Cargo.toml",
+    "mrs-proof-kernel"
+   ]
+  ]
+ ],
+ [
+  "CARGO|muniment|0.1.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|nalgebra|0.35.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "nalgebra"
+   ]
+  ]
+ ],
+ [
+  "CARGO|nametrics-core|2.0.1",
+  "match @commit",
+  [
+   [
+    "nametrics-core/Cargo.toml",
+    "nametrics-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|napi-build-ohos|1.2.0",
+  "match @commit",
+  [
+   [
+    "crates/build/Cargo.toml",
+    "napi-build-ohos"
+   ]
+  ]
+ ],
+ [
+  "CARGO|nats-wasip3|0.12.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "nats-wasip3"
+   ]
+  ]
+ ],
+ [
+  "CARGO|navree-access|1.6.0",
+  "match @commit",
+  [
+   [
+    "crates/navree-access/Cargo.toml",
+    "navree-access"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ndarray|0.17.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ndarray"
+   ]
+  ]
+ ],
+ [
+  "CARGO|new_zealand|1.0.13",
+  "match @commit",
+  [
+   [
+    "packages/new_zealand/Cargo.toml",
+    "new_zealand"
+   ]
+  ]
+ ],
+ [
+  "CARGO|nohash-hasher|0.2.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "nohash-hasher"
+   ]
+  ]
+ ],
+ [
+  "CARGO|nom|8.0.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "nom"
+   ]
+  ]
+ ],
+ [
+  "CARGO|notan_macro|0.14.0",
+  "match @commit",
+  [
+   [
+    "crates/notan_macro/Cargo.toml",
+    "notan_macro"
+   ]
+  ]
+ ],
+ [
+  "CARGO|notify-rust|4.19.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "notify-rust"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ntuple|0.10.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ntuple"
+   ]
+  ]
+ ],
+ [
+  "CARGO|nydus-error|0.2.3",
+  "match @commit",
+  [
+   [
+    "error/Cargo.toml",
+    "nydus-error"
+   ]
+  ]
+ ],
+ [
+  "CARGO|nym-topology|3.0.1",
+  "match @commit",
+  [
+   [
+    "common/topology/Cargo.toml",
+    "nym-topology"
+   ]
+  ]
+ ],
+ [
+  "CARGO|objc2-core-graphics|0.3.2",
+  "match @commit",
+  [
+   [
+    "framework-crates/objc2-core-graphics/Cargo.toml",
+    "objc2-core-graphics"
+   ]
+  ]
+ ],
+ [
+  "CARGO|open|5.4.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "open"
+   ]
+  ]
+ ],
+ [
+  "CARGO|opentelemetry-semantic-conventions|0.33.1",
+  "match @commit",
+  [
+   [
+    "opentelemetry-semantic-conventions/Cargo.toml",
+    "opentelemetry-semantic-conventions"
+   ]
+  ]
+ ],
+ [
+  "CARGO|orca-mcp|0.3.2",
+  "match @commit",
+  [
+   [
+    "crates/orca-mcp/Cargo.toml",
+    "orca-mcp"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ordered-float|5.5.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ordered-float"
+   ]
+  ]
+ ],
+ [
+  "CARGO|oxc_ast|0.162.0",
+  "match @commit",
+  [
+   [
+    "crates/oxc_ast/Cargo.toml",
+    "oxc_ast"
+   ]
+  ]
+ ],
+ [
+  "CARGO|oxc_parser|0.162.0",
+  "match @commit",
+  [
+   [
+    "crates/oxc_parser/Cargo.toml",
+    "oxc_parser"
+   ]
+  ]
+ ],
+ [
+  "CARGO|oximedia-effects|0.2.1",
+  "match @commit",
+  [
+   [
+    "crates/oximedia-effects/Cargo.toml",
+    "oximedia-effects"
+   ]
+  ]
+ ],
+ [
+  "CARGO|oxixml-turtle|0.1.2",
+  "match @commit",
+  [
+   [
+    "rdf/oxixml-turtle/Cargo.toml",
+    "oxixml-turtle"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pageon-env|0.6.0",
+  "match @commit",
+  [
+   [
+    "crates/pageon-env/Cargo.toml",
+    "pageon-env"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pallet-ismp-runtime-api|2606.0.0",
+  "match @commit",
+  [
+   [
+    "modules/pallets/ismp/runtime-api/Cargo.toml",
+    "pallet-ismp-runtime-api"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pezsp-npos-elections|26.0.0",
+  "match @commit",
+  [
+   [
+    "bizinikiwi/primitives/npos-elections/Cargo.toml",
+    "pezsp-npos-elections"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pingap-core|0.16.1",
+  "match @commit",
+  [
+   [
+    "pingap-core/Cargo.toml",
+    "pingap-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pistoncore-window|1.0.0",
+  "match @commit",
+  [
+   [
+    "src/window/Cargo.toml",
+    "pistoncore-window"
+   ]
+  ]
+ ],
+ [
+  "CARGO|predawn-schema|0.9.0",
+  "match @commit",
+  [
+   [
+    "predawn-schema/Cargo.toml",
+    "predawn-schema"
+   ]
+  ]
+ ],
+ [
+  "CARGO|premix-core|1.0.9-alpha",
+  "match @commit",
+  [
+   [
+    "premix-core/Cargo.toml",
+    "premix-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pretty_env_logger|0.6.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "pretty_env_logger"
+   ]
+  ]
+ ],
+ [
+  "CARGO|processkit|3.3.4",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "processkit"
+   ]
+  ]
+ ],
+ [
+  "CARGO|protox|0.10.0",
+  "match @commit",
+  [
+   [
+    "protox/Cargo.toml",
+    "protox"
+   ]
+  ]
+ ],
+ [
+  "CARGO|pyra-accounts|0.9.3",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|qcow2-core|0.3.4",
+  "match @commit",
+  [
+   [
+    "core/Cargo.toml",
+    "qcow2-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|qk-executor|0.27.0",
+  "match @commit",
+  [
+   [
+    "crates/qk-executor/Cargo.toml",
+    "qk-executor"
+   ]
+  ]
+ ],
+ [
+  "CARGO|quireink-plugin-profiles|0.1.1",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|raps-kernel|4.15.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|recursive-kernel-core|0.1.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|reproto-manifest|0.3.36",
+  "match elsewhere in repo @HEAD",
+  "lib/manifest/Cargo.toml"
+ ],
+ [
+  "CARGO|rewrit-model|0.1.0",
+  "match @commit",
+  [
+   [
+    "crates/rewrit-model/Cargo.toml",
+    "rewrit-model"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rex-runner-registrar-utils|0.1.0",
+  "match @commit",
+  [
+   [
+    "core/rex-registrar-utils/Cargo.toml",
+    "rex-runner-registrar-utils"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rf-executor|1.0.0-rc.18",
+  "match @commit",
+  [
+   [
+    "crates/rf-executor/Cargo.toml",
+    "rf-executor"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rhai-fs|0.1.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rhai-fs"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ristretto_jit|0.36.0",
+  "match @commit",
+  [
+   [
+    "ristretto_jit/Cargo.toml",
+    "ristretto_jit"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rkg-db|1.0.12",
+  "match @commit",
+  [
+   [
+    "crates/rkg-db/Cargo.toml",
+    "rkg-db"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rmcp|3.13.0",
+  "match @commit",
+  [
+   [
+    "crates/rmcp/Cargo.toml",
+    "rmcp"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rml_rtmp|0.8.0",
+  "match @commit",
+  [
+   [
+    "rtmp/Cargo.toml",
+    "rml_rtmp"
+   ]
+  ]
+ ],
+ [
+  "CARGO|roas-overlay|0.5.1",
+  "match @commit",
+  [
+   [
+    "crates/roas-overlay/Cargo.toml",
+    "roas-overlay"
+   ]
+  ]
+ ],
+ [
+  "CARGO|roder-extension-host|0.7.7",
+  "match @commit",
+  [
+   [
+    "crates/roder-extension-host/Cargo.toml",
+    "roder-extension-host"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ron|0.12.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "ron"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rshyper-algo|0.1.9",
+  "match @commit",
+  [
+   [
+    "algo/Cargo.toml",
+    "rshyper-algo"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rtsc|0.4.5",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rtsc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rust_decimal|1.43.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rust_decimal"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustc-demangle|0.1.28",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rustc-demangle"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustfs-io-metrics|1.0.1",
+  "match @commit",
+  [
+   [
+    "crates/io-metrics/Cargo.toml",
+    "rustfs-io-metrics"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustls|0.23.49",
+  "match @commit",
+  [
+   [
+    "rustls/Cargo.toml",
+    "rustls"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rustpython-pylib|0.6.0",
+  "match @commit",
+  [
+   [
+    "crates/pylib/Cargo.toml",
+    "rustpython-pylib"
+   ]
+  ]
+ ],
+ [
+  "CARGO|rusty_jpeg|0.5.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "rusty_jpeg"
+   ]
+  ]
+ ],
+ [
+  "CARGO|ryo-source|0.2.0",
+  "match @commit",
+  [
+   [
+    "crates/ryo-source/Cargo.toml",
+    "ryo-source"
+   ]
+  ]
+ ],
+ [
+  "CARGO|sa-token-macro|0.2.1",
+  "match @commit",
+  [
+   [
+    "sa-token-macro/Cargo.toml",
+    "sa-token-macro"
+   ]
+  ]
+ ],
+ [
+  "CARGO|salvor-wasm|0.10.0",
+  "match @commit",
+  [
+   [
+    "crates/salvor-wasm/Cargo.toml",
+    "salvor-wasm"
+   ]
+  ]
+ ],
+ [
+  "CARGO|sawp-flags|0.14.0",
+  "match @commit",
+  [
+   [
+    "sawp-flags/Cargo.toml",
+    "sawp-flags"
+   ]
+  ]
+ ],
+ [
+  "CARGO|schemafy|0.6.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "schemafy"
+   ]
+  ]
+ ],
+ [
+  "CARGO|schematic|0.21.0",
+  "match @commit",
+  [
+   [
+    "crates/schematic/Cargo.toml",
+    "schematic"
+   ]
+  ]
+ ],
+ [
+  "CARGO|sciencekit_metrics|0.8.0",
+  "match @commit",
+  [
+   [
+    "crates/sciencekit_metrics/Cargo.toml",
+    "sciencekit_metrics"
+   ]
+  ]
+ ],
+ [
+  "CARGO|sekejap-kernel|0.20.1",
+  "match @commit",
+  [
+   [
+    "core/kernel/Cargo.toml",
+    "sekejap-kernel"
+   ]
+  ]
+ ],
+ [
+  "CARGO|semver|1.0.28",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "semver"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serde-xml-rs|0.8.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "serde-xml-rs"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serde_json|1.0.157",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "serde_json"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serde_norway|0.9.42",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "serde_norway"
+   ]
+  ]
+ ],
+ [
+  "CARGO|serialport|4.10.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "serialport"
+   ]
+  ]
+ ],
+ [
+  "CARGO|servo-media-audio|0.8.0",
+  "match @commit",
+  [
+   [
+    "components/media/audio/Cargo.toml",
+    "servo-media-audio"
+   ]
+  ]
+ ],
+ [
+  "CARGO|sge_color|1.2.0",
+  "match @commit",
+  [
+   [
+    "crates/sge_color/Cargo.toml",
+    "sge_color"
+   ]
+  ]
+ ],
+ [
+  "CARGO|short-uuid|0.2.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "short-uuid"
+   ]
+  ]
+ ],
+ [
+  "CARGO|signalsmith-stretch|0.1.3",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "signalsmith-stretch"
+   ]
+  ]
+ ],
+ [
+  "CARGO|simien_npmrc|0.1.1",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|slog|2.8.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "slog"
+   ]
+  ]
+ ],
+ [
+  "CARGO|sochdb-core|2.1.0",
+  "match @commit",
+  [
+   [
+    "sochdb-core/Cargo.toml",
+    "sochdb-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|soldb-rpc|0.4.2",
+  "match @commit",
+  [
+   [
+    "crates/soldb-rpc/Cargo.toml",
+    "soldb-rpc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|sova-activity|0.1.0",
+  "match @commit",
+  [
+   [
+    "plugins/sova-activity/Cargo.toml",
+    "sova-activity"
+   ]
+  ]
+ ],
+ [
+  "CARGO|stak-time|0.12.36",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "time/Cargo.toml",
+    "stak-time"
+   ]
+  ]
+ ],
+ [
+  "CARGO|stardust-xr-wire|0.51.0",
+  "match @commit",
+  [
+   [
+    "wire/Cargo.toml",
+    "stardust-xr-wire"
+   ]
+  ]
+ ],
+ [
+  "CARGO|stm32f7|0.16.0",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "CARGO|streaming-iterator|0.1.9",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "streaming-iterator"
+   ]
+  ]
+ ],
+ [
+  "CARGO|surge-hvdc|0.1.9",
+  "match @commit",
+  [
+   [
+    "src/surge-hvdc/Cargo.toml",
+    "surge-hvdc"
+   ]
+  ]
+ ],
+ [
+  "CARGO|synaptic-models|0.4.0",
+  "match @commit",
+  [
+   [
+    "crates/synaptic-models/Cargo.toml",
+    "synaptic-models"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tc_asym_encoding|0.2.0",
+  "match @commit",
+  [
+   [
+    "tc_asym_encoding/Cargo.toml",
+    "tc_asym_encoding"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tepin-core|0.5.1",
+  "match @commit",
+  [
+   [
+    "tepin-core/Cargo.toml",
+    "tepin-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tera|2.4.0",
+  "match @commit",
+  [
+   [
+    "tera/Cargo.toml",
+    "tera"
+   ]
+  ]
+ ],
+ [
+  "CARGO|testcontainers|0.28.0",
+  "match @commit",
+  [
+   [
+    "testcontainers/Cargo.toml",
+    "testcontainers"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tl-ast|0.3.1",
+  "match @commit",
+  [
+   [
+    "crates/tl-ast/Cargo.toml",
+    "tl-ast"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tokio-test|0.4.6",
+  "match @commit",
+  [
+   [
+    "tokio-test/Cargo.toml",
+    "tokio-test"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tokn-session-client|0.1.1",
+  "match @commit",
+  [
+   [
+    "crates/client/Cargo.toml",
+    "tokn-session-client"
+   ]
+  ]
+ ],
+ [
+  "CARGO|toml|1.2.3+spec-1.1.0",
+  "match @commit",
+  [
+   [
+    "crates/toml/Cargo.toml",
+    "toml"
+   ]
+  ]
+ ],
+ [
+  "CARGO|toolshed|0.8.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "toolshed"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tower-layer|0.3.3",
+  "match @commit",
+  [
+   [
+    "tower-layer/Cargo.toml",
+    "tower-layer"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tracing-subscriber|0.3.23",
+  "match @commit",
+  [
+   [
+    "tracing-subscriber/Cargo.toml",
+    "tracing-subscriber"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tree-sitter-language|0.1.9",
+  "match @commit",
+  [
+   [
+    "crates/language/Cargo.toml",
+    "tree-sitter-language"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tree-sitter-ruby|0.23.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "tree-sitter-ruby"
+   ]
+  ]
+ ],
+ [
+  "CARGO|trie-root|0.19.0",
+  "match elsewhere in repo @HEAD",
+  "trie-root/Cargo.toml"
+ ],
+ [
+  "CARGO|tropel-ext|0.6.0",
+  "match @commit",
+  [
+   [
+    "crates/tropel-ext/Cargo.toml",
+    "tropel-ext"
+   ]
+  ]
+ ],
+ [
+  "CARGO|trybuild|1.0.127",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "trybuild"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tsift-digest|0.1.111",
+  "match @commit",
+  [
+   [
+    "packages/tsift-digest/Cargo.toml",
+    "tsift-digest"
+   ]
+  ]
+ ],
+ [
+  "CARGO|tsz-common|0.1.9",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|turul-mcp-ext-server-card|0.1.2",
+  "match @commit",
+  [
+   [
+    "crates/turul-mcp-ext-server-card/Cargo.toml",
+    "turul-mcp-ext-server-card"
+   ]
+  ]
+ ],
+ [
+  "CARGO|typename|0.1.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "typename"
+   ]
+  ]
+ ],
+ [
+  "CARGO|typstify-core|0.1.8",
+  "match @commit",
+  [
+   [
+    "crates/typstify-core/Cargo.toml",
+    "typstify-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|udgraph|0.8.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|unicase|2.10.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "unicase"
+   ]
+  ]
+ ],
+ [
+  "CARGO|unm_engine_joox|0.4.0",
+  "match @commit",
+  [
+   [
+    "engines/joox/Cargo.toml",
+    "unm_engine_joox"
+   ]
+  ]
+ ],
+ [
+  "CARGO|unrest_tmp_synom|0.1.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "syn"
+   ]
+  ]
+ ],
+ [
+  "CARGO|urlparse|0.7.3",
+  "match @HEAD",
+  [
+   [
+    "Cargo.toml",
+    "urlparse"
+   ]
+  ]
+ ],
+ [
+  "CARGO|validator|0.21.0",
+  "match @commit",
+  [
+   [
+    "validator/Cargo.toml",
+    "validator"
+   ]
+  ]
+ ],
+ [
+  "CARGO|vercel_runtime|2.4.1",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "crates/vercel_runtime/Cargo.toml",
+    "vercel_runtime"
+   ]
+  ]
+ ],
+ [
+  "CARGO|vest|0.2.4",
+  "match @commit",
+  [
+   [
+    "vest/Cargo.toml",
+    "vest"
+   ]
+  ]
+ ],
+ [
+  "CARGO|vix-convert-from-html-into-markdown-tool|3.2.0",
+  "match @commit",
+  [
+   [
+    "crates/vix-convert-from-html-into-markdown-tool/Cargo.toml",
+    "vix-convert-from-html-into-markdown-tool"
+   ]
+  ]
+ ],
+ [
+  "CARGO|volmark|0.1.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "CARGO|wasmcloud-tracing|0.16.1",
+  "match @commit",
+  [
+   [
+    "crates/tracing/Cargo.toml",
+    "wasmcloud-tracing"
+   ]
+  ]
+ ],
+ [
+  "CARGO|web-transport|0.14.1",
+  "match @commit",
+  [
+   [
+    "rs/web-transport/Cargo.toml",
+    "web-transport"
+   ]
+  ]
+ ],
+ [
+  "CARGO|webbrowser|1.2.8",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "webbrowser"
+   ]
+  ]
+ ],
+ [
+  "CARGO|webp-rust|0.3.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "webp-rust"
+   ]
+  ]
+ ],
+ [
+  "CARGO|websocket-lite|0.5.2",
+  "match @commit",
+  [
+   [
+    "websocket-lite/Cargo.toml",
+    "websocket-lite"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wickra-core|2.2.0",
+  "match @commit",
+  [
+   [
+    "crates/wickra-core/Cargo.toml",
+    "wickra-core"
+   ]
+  ]
+ ],
+ [
+  "CARGO|wide|1.7.1",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "wide"
+   ]
+  ]
+ ],
+ [
+  "CARGO|xql-sqlx-mysql|0.2.0",
+  "match @commit",
+  [
+   [
+    "mysql/Cargo.toml",
+    "xql-sqlx-mysql"
+   ]
+  ]
+ ],
+ [
+  "CARGO|xxhash-rust|0.8.21",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "xxhash-rust"
+   ]
+  ]
+ ],
+ [
+  "CARGO|yaml-rust2|0.13.2",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "yaml-rust2"
+   ]
+  ]
+ ],
+ [
+  "CARGO|yammer|0.16.0",
+  "match @commit",
+  [
+   [
+    "Cargo.toml",
+    "yammer"
+   ]
+  ]
+ ],
+ [
+  "CARGO|zbus|6.6.0",
+  "match @commit",
+  [
+   [
+    "zbus/Cargo.toml",
+    "zbus"
+   ]
+  ]
+ ],
+ [
+  "CARGO|zksync_da_client|0.1.0",
+  "match elsewhere in repo @HEAD",
+  "core/lib/da_client/Cargo.toml"
+ ],
+ [
+  "NPM|@0x/order-utils|10.4.28",
+  "match elsewhere in repo @commit",
+  "packages/order-utils/package.json"
+ ],
+ [
+  "NPM|@alcalzone/release-script-plugin-license|5.2.2",
+  "match elsewhere in repo @commit",
+  "packages/plugin-license/package.json"
+ ],
+ [
+  "NPM|@alifd/next|1.27.34",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@alifd/next"
+   ]
+  ]
+ ],
+ [
+  "NPM|@arcblock/eslint-config-ts|0.3.3",
+  "match elsewhere in repo @HEAD",
+  "packages/eslint-config-ts/package.json"
+ ],
+ [
+  "NPM|@arcjet/protocol|1.17.0",
+  "match @commit",
+  [
+   [
+    "protocol/package.json",
+    "@arcjet/protocol"
+   ]
+  ]
+ ],
+ [
+  "NPM|@babel/plugin-syntax-dynamic-import|7.8.3",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|@bablr/agast-helpers|0.11.4",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "@bablr/agast-helpers"
+   ]
+  ]
+ ],
+ [
+  "NPM|@basementuniverse/utils|1.8.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@basementuniverse/utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|@bentley/imodeljs-i18n|2.19.53",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "itwinjs-core"
+   ]
+  ]
+ ],
+ [
+  "NPM|@buckeyestudio/toh-client-ui-slots|0.1.1-rc.2",
+  "match @HEAD",
+  [
+   [
+    "packages/client/ui-slots/package.json",
+    "@buckeyestudio/toh-client-ui-slots"
+   ]
+  ]
+ ],
+ [
+  "NPM|@ckb-lumos/rpc|0.23.0",
+  "match elsewhere in repo @HEAD",
+  "packages/rpc/package.json"
+ ],
+ [
+  "NPM|@ckeditor/ckeditor5-ckbox|49.2.1",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "packages/ckeditor5-ckbox/package.json",
+    "@ckeditor/ckeditor5-ckbox"
+   ]
+  ]
+ ],
+ [
+  "NPM|@crabas0npm/blanditiis-est-molestias-a|1.0.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|@data-driven-forms/react-form-renderer|4.2.1",
+  "match @commit",
+  [
+   [
+    "packages/react-form-renderer/package.json",
+    "@data-driven-forms/react-form-renderer"
+   ]
+  ]
+ ],
+ [
+  "NPM|@deepseek-ai/cordis|4.2.0",
+  "match @HEAD",
+  [
+   [
+    "vendor/cordis/package.json",
+    "@deepseek-ai/cordis"
+   ]
+  ]
+ ],
+ [
+  "NPM|@deepseek-ai/dsh-client-ui-workspace|0.0.1-rc.1",
+  "match @HEAD",
+  [
+   [
+    "packages/client/ui-workspace/package.json",
+    "@deepseek-ai/dsh-client-ui-workspace"
+   ]
+  ]
+ ],
+ [
+  "NPM|@deepseek-ai/dsh-jobs|0.0.1-rc.3",
+  "match @HEAD",
+  [
+   [
+    "packages/jobs/jobs/package.json",
+    "@deepseek-ai/dsh-jobs"
+   ]
+  ]
+ ],
+ [
+  "NPM|@dulcetjs/webpack|3.5.2",
+  "no match: manifest names another package @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "webpack"
+   ]
+  ]
+ ],
+ [
+  "NPM|@dxos/schema|0.17.0",
+  "match elsewhere in repo @HEAD",
+  "packages/sdk/schema/package.json"
+ ],
+ [
+  "NPM|@effect/build-utils|0.8.9",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "@effect/build-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|@electron/remote|2.1.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@electron/remote"
+   ]
+  ]
+ ],
+ [
+  "NPM|@emotion/babel-plugin-jsx-pragmatic|0.3.0",
+  "match elsewhere in repo @commit",
+  "packages/babel-plugin-jsx-pragmatic/package.json"
+ ],
+ [
+  "NPM|@emotion/react|11.14.0",
+  "match elsewhere in repo @commit",
+  "packages/react/package.json"
+ ],
+ [
+  "NPM|@eslint/compat|2.1.1",
+  "match @commit",
+  [
+   [
+    "packages/compat/package.json",
+    "@eslint/compat"
+   ]
+  ]
+ ],
+ [
+  "NPM|@expo/config-plugins|58.0.14",
+  "match @HEAD",
+  [
+   [
+    "packages/@expo/config-plugins/package.json",
+    "@expo/config-plugins"
+   ]
+  ]
+ ],
+ [
+  "NPM|@f1stnpm/dolor-officia-est-asperiores|1.0.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|@glimmer/tracking|1.1.2",
+  "match elsewhere in repo @commit",
+  "packages/@glimmer/tracking/package.json"
+ ],
+ [
+  "NPM|@google-cloud/compute|7.10.0",
+  "match @HEAD",
+  [
+   [
+    "packages/google-cloud-compute/package.json",
+    "@google-cloud/compute"
+   ]
+  ]
+ ],
+ [
+  "NPM|@hamzahamru/spafind|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@hamzahamru/spafind"
+   ]
+  ]
+ ],
+ [
+  "NPM|@hapi/inert|7.1.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@hapi/inert"
+   ]
+  ]
+ ],
+ [
+  "NPM|@ianvs/prettier-plugin-sort-imports|4.7.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@ianvs/prettier-plugin-sort-imports"
+   ]
+  ]
+ ],
+ [
+  "NPM|@instructure/ui-utils|11.7.11",
+  "match elsewhere in repo @HEAD",
+  "packages/ui-utils/package.json"
+ ],
+ [
+  "NPM|@jsonforms/vue-vanilla|3.8.0",
+  "match @HEAD",
+  [
+   [
+    "packages/vue-vanilla/package.json",
+    "@jsonforms/vue-vanilla"
+   ]
+  ]
+ ],
+ [
+  "NPM|@lbnqduy180500/automatic-rotary-phone|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@lbnqduy180500/automatic-rotary-phone"
+   ]
+  ]
+ ],
+ [
+  "NPM|@lbnqduy180500/fantastic-rotary-phone|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@lbnqduy180500/fantastic-rotary-phone"
+   ]
+  ]
+ ],
+ [
+  "NPM|@lbnqduy180500/legendary-octo-disco|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@lbnqduy180500/legendary-octo-disco"
+   ]
+  ]
+ ],
+ [
+  "NPM|@lbnqduy180500/musical-octo-fishstick|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@lbnqduy180500/musical-octo-fishstick"
+   ]
+  ]
+ ],
+ [
+  "NPM|@lbnqduy180500/ubiquitous-giggle|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@lbnqduy180500/ubiquitous-giggle"
+   ]
+  ]
+ ],
+ [
+  "NPM|@microsoft/applicationinsights-web|3.4.7",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "@microsoft/applicationinsights-web"
+   ]
+  ]
+ ],
+ [
+  "NPM|@modelcontextprotocol/sdk|1.32.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@modelcontextprotocol/sdk"
+   ]
+  ]
+ ],
+ [
+  "NPM|@monotykamary/cordis-plugin-include|1.0.6",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "vendor/include/package.json",
+    "@deepseek-ai/cordis-plugin-include"
+   ]
+  ]
+ ],
+ [
+  "NPM|@nestjs/core|12.6.3",
+  "match @commit",
+  [
+   [
+    "packages/core/package.json",
+    "@nestjs/core"
+   ]
+  ]
+ ],
+ [
+  "NPM|@nestjs/cqrs|12.1.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@nestjs/cqrs"
+   ]
+  ]
+ ],
+ [
+  "NPM|@noble/post-quantum|0.8.0",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "@noble/post-quantum"
+   ]
+  ]
+ ],
+ [
+  "NPM|@nodesecure/eslint-config|2.0.0-beta.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@nodesecure/eslint-config"
+   ]
+  ]
+ ],
+ [
+  "NPM|@ot-builder/variance|1.8.1",
+  "match @commit",
+  [
+   [
+    "packages/variance/package.json",
+    "@ot-builder/variance"
+   ]
+  ]
+ ],
+ [
+  "NPM|@owlmeans/error|0.2.8",
+  "match @HEAD",
+  [
+   [
+    "packages/error/package.json",
+    "@owlmeans/error"
+   ]
+  ]
+ ],
+ [
+  "NPM|@pancakeswap/sdk|5.9.4",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|@parcel/watcher|2.6.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@parcel/watcher"
+   ]
+  ]
+ ],
+ [
+  "NPM|@radix-ui/react-slot|1.5.3",
+  "match @HEAD",
+  [
+   [
+    "packages/react/slot/package.json",
+    "@radix-ui/react-slot"
+   ]
+  ]
+ ],
+ [
+  "NPM|@react-native/normalize-color|2.1.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "packages/normalize-color/package.json",
+    "@react-native/normalize-colors"
+   ]
+  ]
+ ],
+ [
+  "NPM|@rollup/plugin-alias|6.1.0",
+  "match @HEAD",
+  [
+   [
+    "packages/alias/package.json",
+    "@rollup/plugin-alias"
+   ]
+  ]
+ ],
+ [
+  "NPM|@saeedha/math-power-dev|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@saeedha/math-power-dev"
+   ]
+  ]
+ ],
+ [
+  "NPM|@saoviettest/maxime-corporis-numquam-est|1.0.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|@semantic-release/changelog|8.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@semantic-release/changelog"
+   ]
+  ]
+ ],
+ [
+  "NPM|@size-limit/esbuild|14.3.0",
+  "match elsewhere in repo @commit",
+  "packages/esbuild/package.json"
+ ],
+ [
+  "NPM|@skypack/package-check|0.2.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "@skypack/package-check"
+   ]
+  ]
+ ],
+ [
+  "NPM|@spinajs/configuration-common|3.0.29",
+  "match elsewhere in repo @commit",
+  "packages/configuration-common/package.json"
+ ],
+ [
+  "NPM|@stdlib/assert-is-ndarray-like|0.2.3",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "@stdlib/assert-is-ndarray-like"
+   ]
+  ]
+ ],
+ [
+  "NPM|@stoplight/spectral-core|1.24.1",
+  "match elsewhere in repo @commit",
+  "packages/core/package.json"
+ ],
+ [
+  "NPM|@storybook/addon-essentials|8.6.14",
+  "match @commit",
+  [
+   [
+    "code/addons/essentials/package.json",
+    "@storybook/addon-essentials"
+   ]
+  ]
+ ],
+ [
+  "NPM|@storybook/blocks|8.6.14",
+  "match @commit",
+  [
+   [
+    "code/lib/blocks/package.json",
+    "@storybook/blocks"
+   ]
+  ]
+ ],
+ [
+  "NPM|@sveltejs/package|3.0.3",
+  "match @HEAD",
+  [
+   [
+    "packages/package/package.json",
+    "@sveltejs/package"
+   ]
+  ]
+ ],
+ [
+  "NPM|@theia/navigator|1.78.0",
+  "match elsewhere in repo @commit",
+  "packages/navigator/package.json"
+ ],
+ [
+  "NPM|@treecg/connector-types|1.2.1",
+  "match @commit",
+  [
+   [
+    "packages/types/package.json",
+    "@treecg/connector-types"
+   ]
+  ]
+ ],
+ [
+  "NPM|@trivikr-test/fetch-http-handler-esm-wrapper|3.58.0",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "packages/fetch-http-handler/package.json",
+    "@aws-sdk/fetch-http-handler"
+   ]
+  ]
+ ],
+ [
+  "NPM|@trivikr-test/service-client-documentation-generator-esm-wrapper|3.58.0",
+  "no match: no manifest found @commit",
+  []
+ ],
+ [
+  "NPM|@tsconfig/esm|1.0.5",
+  "no match: no manifest found @commit",
+  []
+ ],
+ [
+  "NPM|@tsrx/react|0.5.21",
+  "match @HEAD",
+  [
+   [
+    "packages/tsrx-react/package.json",
+    "@tsrx/react"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/cfn-response|1.0.9",
+  "match @HEAD",
+  [
+   [
+    "types/cfn-response/package.json",
+    "@types/cfn-response"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/gradient-string|1.1.6",
+  "match @HEAD",
+  [
+   [
+    "types/gradient-string/package.json",
+    "@types/gradient-string"
+   ]
+  ]
+ ],
+ [
+  "NPM|@types/hyper-function-component|2.1.3",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "NPM|@types/whatwg-encoding|2.0.3",
+  "match @HEAD",
+  [
+   [
+    "types/whatwg-encoding/package.json",
+    "@types/whatwg-encoding"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typescript-eslint/parser|8.75.0",
+  "match @HEAD",
+  [
+   [
+    "packages/parser/package.json",
+    "@typescript-eslint/parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|@typespec/streams|0.88.0",
+  "match elsewhere in repo @HEAD",
+  "packages/streams/package.json"
+ ],
+ [
+  "NPM|@uidu/build-utils|0.1.24",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "guidu"
+   ]
+  ]
+ ],
+ [
+  "NPM|@uppy/aws-s3|6.3.1",
+  "match elsewhere in repo @commit",
+  "packages/@uppy/aws-s3/package.json"
+ ],
+ [
+  "NPM|@v-act/vjs.framework.extension.platform.interface.exception|1.0.8",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|@visx/shape|4.0.0",
+  "match elsewhere in repo @commit",
+  "packages/visx-shape/package.json"
+ ],
+ [
+  "NPM|@vue/cli-plugin-router|5.0.9",
+  "match @commit",
+  [
+   [
+    "packages/@vue/cli-plugin-router/package.json",
+    "@vue/cli-plugin-router"
+   ]
+  ]
+ ],
+ [
+  "NPM|@vue/devtools|8.2.1",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "NPM|@web5/user-agent|0.7.1",
+  "match @commit",
+  [
+   [
+    "packages/user-agent/package.json",
+    "@web5/user-agent"
+   ]
+  ]
+ ],
+ [
+  "NPM|@xyo-network/payload-plugin|3.4.2",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|@xyo-network/previous-hash-store-model|7.0.15",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|abimanyun00|1.1.4",
+  "match elsewhere in repo @commit",
+  "abimanyun00/package.json"
+ ],
+ [
+  "NPM|acertea|1.1.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "acertea"
+   ]
+  ]
+ ],
+ [
+  "NPM|acl|0.4.11",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "acl"
+   ]
+  ]
+ ],
+ [
+  "NPM|adm-zip|0.6.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "adm-zip"
+   ]
+  ]
+ ],
+ [
+  "NPM|aid-guard1|2.7.35",
+  "no match: no manifest found @HEAD (published commit not in repo)",
+  []
+ ],
+ [
+  "NPM|alert|6.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "alert"
+   ]
+  ]
+ ],
+ [
+  "NPM|angular-cli|1.0.0-beta.28.3",
+  "plausible: repo files mention the name (generated or removed package) @HEAD",
+  [
+   [
+    "package.json",
+    "@angular/devkit-repo"
+   ]
+  ]
+ ],
+ [
+  "NPM|ansi-cyan|0.1.1",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "ansi-cyan"
+   ]
+  ]
+ ],
+ [
+  "NPM|antd|6.7.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "antd"
+   ]
+  ]
+ ],
+ [
+  "NPM|app-bin|0.1.19",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "app-bin"
+   ]
+  ]
+ ],
+ [
+  "NPM|arg|5.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "arg"
+   ]
+  ]
+ ],
+ [
+  "NPM|array.prototype.findlast|1.2.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "array.prototype.findlast"
+   ]
+  ]
+ ],
+ [
+  "NPM|astro-eslint-parser|3.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "astro-eslint-parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|autannew|0.1.44",
+  "match elsewhere in repo @commit",
+  "autannew/package.json"
+ ],
+ [
+  "NPM|babel|6.23.0",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-cli|6.26.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-const-enum|1.2.0",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "babel-plugin-const-enum"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-external-helpers|6.22.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-plugin-transform-es2015-modules-commonjs|6.26.2",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-preset-es2015|6.24.1",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|babel-runtime|6.26.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "babel"
+   ]
+  ]
+ ],
+ [
+  "NPM|branch-body-web3-feel|5.93.416",
+  "no match: no manifest found @HEAD (published commit not in repo)",
+  []
+ ],
+ [
+  "NPM|broadway|4.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "broadway"
+   ]
+  ]
+ ],
+ [
+  "NPM|browser-sync|3.0.4",
+  "match elsewhere in repo @commit",
+  "packages/browser-sync/package.json"
+ ],
+ [
+  "NPM|captured-human-curve|7.2.701",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|chain-aloud-web3-plain|58.3.683",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|cli-argparse|1.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "cli-argparse"
+   ]
+  ]
+ ],
+ [
+  "NPM|cli-width|4.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "cli-width"
+   ]
+  ]
+ ],
+ [
+  "NPM|codacy-coverage|3.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "codacy-coverage"
+   ]
+  ]
+ ],
+ [
+  "NPM|coffee-script|1.12.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "coffee-script"
+   ]
+  ]
+ ],
+ [
+  "NPM|commander|15.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "commander"
+   ]
+  ]
+ ],
+ [
+  "NPM|conditional-type-checks|1.0.6",
+  "no match: no manifest found @commit",
+  []
+ ],
+ [
+  "NPM|connect-history-api-fallback|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "connect-history-api-fallback"
+   ]
+  ]
+ ],
+ [
+  "NPM|cookie-parser|1.4.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "cookie-parser"
+   ]
+  ]
+ ],
+ [
+  "NPM|copy-webpack-plugin|14.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "copy-webpack-plugin"
+   ]
+  ]
+ ],
+ [
+  "NPM|core-js|3.51.0",
+  "match @HEAD",
+  [
+   [
+    "packages/core-js/package.json",
+    "core-js"
+   ]
+  ]
+ ],
+ [
+  "NPM|crypto|1.0.1",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "XXXXXXX"
+   ]
+  ]
+ ],
+ [
+  "NPM|crypto-js|4.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "crypto-js"
+   ]
+  ]
+ ],
+ [
+  "NPM|d3|7.9.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "d3"
+   ]
+  ]
+ ],
+ [
+  "NPM|d3-format|3.1.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "d3-format"
+   ]
+  ]
+ ],
+ [
+  "NPM|db73|1.0.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|debug|4.4.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "debug"
+   ]
+  ]
+ ],
+ [
+  "NPM|decimal.js|10.6.0",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "decimal.js"
+   ]
+  ]
+ ],
+ [
+  "NPM|decompress|4.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "decompress"
+   ]
+  ]
+ ],
+ [
+  "NPM|deepai|1.0.23",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "deepai"
+   ]
+  ]
+ ],
+ [
+  "NPM|dotty|0.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "dotty"
+   ]
+  ]
+ ],
+ [
+  "NPM|downshift|9.6.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "downshift"
+   ]
+  ]
+ ],
+ [
+  "NPM|ejs|7.0.2",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "ejs"
+   ]
+  ]
+ ],
+ [
+  "NPM|enzyme-adapter-react-16|1.15.8",
+  "match @commit",
+  [
+   [
+    "packages/enzyme-adapter-react-16/package.json",
+    "enzyme-adapter-react-16"
+   ]
+  ]
+ ],
+ [
+  "NPM|es-module-shims|2.8.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "es-module-shims"
+   ]
+  ]
+ ],
+ [
+  "NPM|es6-promise-pool|2.5.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "es6-promise-pool"
+   ]
+  ]
+ ],
+ [
+  "NPM|esbuild|0.28.2",
+  "match elsewhere in repo @commit",
+  "npm/esbuild/package.json"
+ ],
+ [
+  "NPM|esbuild-scss-modules-plugin|1.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "esbuild-scss-modules-plugin"
+   ]
+  ]
+ ],
+ [
+  "NPM|eslint-config-ag|4.0.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "eslint-config-ag"
+   ]
+  ]
+ ],
+ [
+  "NPM|eslint-config-fnd|1.13.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "eslint-config-fnd"
+   ]
+  ]
+ ],
+ [
+  "NPM|eslint-config-salesforce-typescript|7.0.15",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "eslint-config-salesforce-typescript"
+   ]
+  ]
+ ],
+ [
+  "NPM|eslint-html-reporter|0.7.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "eslint-html-reporter"
+   ]
+  ]
+ ],
+ [
+  "NPM|eslint-module-utils|2.14.0",
+  "match @commit",
+  [
+   [
+    "utils/package.json",
+    "eslint-module-utils"
+   ]
+  ]
+ ],
+ [
+  "NPM|eslint-plugin-no-loops|0.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "eslint-plugin-no-loops"
+   ]
+  ]
+ ],
+ [
+  "NPM|exa2tea|1.1.4",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|fast-wrap-ansi|0.2.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fast-wrap-ansi"
+   ]
+  ]
+ ],
+ [
+  "NPM|fastpriorityqueue|0.8.0",
+  "match @HEAD (published commit not in repo)",
+  [
+   [
+    "package.json",
+    "fastpriorityqueue"
+   ]
+  ]
+ ],
+ [
+  "NPM|father|4.6.45",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "father"
+   ]
+  ]
+ ],
+ [
+  "NPM|fdir|6.5.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "fdir"
+   ]
+  ]
+ ],
+ [
+  "NPM|format|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "format"
+   ]
+  ]
+ ],
+ [
+  "NPM|gatsby-plugin-mdx|5.16.0",
+  "match @commit",
+  [
+   [
+    "packages/gatsby-plugin-mdx/package.json",
+    "gatsby-plugin-mdx"
+   ]
+  ]
+ ],
+ [
+  "NPM|gatsby-plugin-robots-txt|1.8.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "gatsby-plugin-robots-txt"
+   ]
+  ]
+ ],
+ [
+  "NPM|gitbook-cli|2.3.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "gitbook-cli"
+   ]
+  ]
+ ],
+ [
+  "NPM|github-flavored-markdown|1.0.1",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "github-flavored-markdown"
+   ]
+  ]
+ ],
+ [
+  "NPM|gpu.js|2.24.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "gpu.js"
+   ]
+  ]
+ ],
+ [
+  "NPM|grunt-contrib-jshint|3.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "grunt-contrib-jshint"
+   ]
+  ]
+ ],
+ [
+  "NPM|gulp-mocha|10.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "gulp-mocha"
+   ]
+  ]
+ ],
+ [
+  "NPM|gulp-rename|2.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "gulp-rename"
+   ]
+  ]
+ ],
+ [
+  "NPM|halfway-so-reason|39.14.13",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|hot-import|0.2.14",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "hot-import"
+   ]
+  ]
+ ],
+ [
+  "NPM|html-webpack-plugin|5.6.8",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "html-webpack-plugin"
+   ]
+  ]
+ ],
+ [
+  "NPM|hubot-mock-adapter-v3|1.0.1",
+  "no match: manifest names another package @commit",
+  [
+   [
+    "package.json",
+    "hubot-mock-adapter"
+   ]
+  ]
+ ],
+ [
+  "NPM|identity-obj-proxy|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "identity-obj-proxy"
+   ]
+  ]
+ ],
+ [
+  "NPM|install-peers|1.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "install-peers"
+   ]
+  ]
+ ],
+ [
+  "NPM|invariant|2.2.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "invariant"
+   ]
+  ]
+ ],
+ [
+  "NPM|is-interactive|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "is-interactive"
+   ]
+  ]
+ ],
+ [
+  "NPM|jQuery|1.7.4",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "jquery"
+   ]
+  ]
+ ],
+ [
+  "NPM|jsonpointer|5.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "jsonpointer"
+   ]
+  ]
+ ],
+ [
+  "NPM|karma-cli|2.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "karma-cli"
+   ]
+  ]
+ ],
+ [
+  "NPM|ldiconfont|0.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "ldiconfont"
+   ]
+  ]
+ ],
+ [
+  "NPM|less-plugin-sass2less|1.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "less-plugin-sass2less"
+   ]
+  ]
+ ],
+ [
+  "NPM|libp2p-tcp|0.17.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "libp2p-tcp"
+   ]
+  ]
+ ],
+ [
+  "NPM|load-grunt-tasks|5.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "load-grunt-tasks"
+   ]
+  ]
+ ],
+ [
+  "NPM|loadmulkim|1.0.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|lynxfaktor|1.0.1",
+  "no match: no manifest found @commit",
+  []
+ ],
+ [
+  "NPM|matea2|1.1.4",
+  "match elsewhere in repo @commit",
+  "matea2/package.json"
+ ],
+ [
+  "NPM|meow|14.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "meow"
+   ]
+  ]
+ ],
+ [
+  "NPM|microbundle|0.15.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "microbundle"
+   ]
+  ]
+ ],
+ [
+  "NPM|mikrositer|1.1.2",
+  "match elsewhere in repo @commit",
+  "mikrositer/package.json"
+ ],
+ [
+  "NPM|mongodb-connection-string-url|7.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "mongodb-connection-string-url"
+   ]
+  ]
+ ],
+ [
+  "NPM|mysql2|3.26.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "mysql2"
+   ]
+  ]
+ ],
+ [
+  "NPM|namaa|1.0.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|naraonline|1.1.6",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "naraonline"
+   ]
+  ]
+ ],
+ [
+  "NPM|neonnebulay|1.1.2",
+  "match elsewhere in repo @commit",
+  "neonnebulay/package.json"
+ ],
+ [
+  "NPM|nock|15.0.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "nock"
+   ]
+  ]
+ ],
+ [
+  "NPM|node-addon-api|8.9.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "node-addon-api"
+   ]
+  ]
+ ],
+ [
+  "NPM|npm-publish|0.4.7",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "npm-publish"
+   ]
+  ]
+ ],
+ [
+  "NPM|npm-run-all2|9.1.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "npm-run-all2"
+   ]
+  ]
+ ],
+ [
+  "NPM|parcel|2.16.4",
+  "match elsewhere in repo @commit",
+  "packages/core/parcel/package.json"
+ ],
+ [
+  "NPM|path-to-regexp|9.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "path-to-regexp"
+   ]
+  ]
+ ],
+ [
+  "NPM|paths-js|0.4.11",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "paths-js"
+   ]
+  ]
+ ],
+ [
+  "NPM|phantomjs-prebuilt|2.1.16",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "phantomjs-prebuilt"
+   ]
+  ]
+ ],
+ [
+  "NPM|pino|10.4.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "pino"
+   ]
+  ]
+ ],
+ [
+  "NPM|postcss-opacity-percentage|3.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "postcss-opacity-percentage"
+   ]
+  ]
+ ],
+ [
+  "NPM|postcss-reduce-transforms|9.0.6",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "package.json",
+    "cssnano-core"
+   ]
+  ]
+ ],
+ [
+  "NPM|postcss-selector-replace|1.0.2",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "postcss-selector-replace"
+   ]
+  ]
+ ],
+ [
+  "NPM|publint|0.3.25",
+  "match @HEAD",
+  [
+   [
+    "packages/publint/package.json",
+    "publint"
+   ]
+  ]
+ ],
+ [
+  "NPM|punchcard-semantic-release|2.0.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "punchcard-semantic-release"
+   ]
+  ]
+ ],
+ [
+  "NPM|qrcode|1.5.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "qrcode"
+   ]
+  ]
+ ],
+ [
+  "NPM|randomly-password-generator|1.3.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|react-app|1.1.2",
+  "match elsewhere in repo @HEAD",
+  "packages/react-app/package.json"
+ ],
+ [
+  "NPM|react-dropbox-chooser|0.0.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "react-dropbox-chooser"
+   ]
+  ]
+ ],
+ [
+  "NPM|react-final-form-arrays|5.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "react-final-form-arrays"
+   ]
+  ]
+ ],
+ [
+  "NPM|react-native|0.89.0",
+  "match @commit",
+  [
+   [
+    "packages/react-native/package.json",
+    "react-native"
+   ]
+  ]
+ ],
+ [
+  "NPM|react-native-pager-view|10.0.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "react-native-pager-view"
+   ]
+  ]
+ ],
+ [
+  "NPM|regenerate|1.5.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "regenerate"
+   ]
+  ]
+ ],
+ [
+  "NPM|release-script|1.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "release-script"
+   ]
+  ]
+ ],
+ [
+  "NPM|remark-typography|0.8.11",
+  "match @HEAD",
+  [
+   [
+    "packages/remark-typography/package.json",
+    "remark-typography"
+   ]
+  ]
+ ],
+ [
+  "NPM|remove-children-web3-rope|7.7.584",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|rfc4648|1.5.4",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "rfc4648"
+   ]
+  ]
+ ],
+ [
+  "NPM|ridha14|0.1.4",
+  "match elsewhere in repo @commit",
+  "ridha14/package.json"
+ ],
+ [
+  "NPM|rxjs|7.8.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "rxjs"
+   ]
+  ]
+ ],
+ [
+  "NPM|sass-loader|17.1.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "sass-loader"
+   ]
+  ]
+ ],
+ [
+  "NPM|shortamo|0.1.0",
+  "no match: no manifest found @commit",
+  []
+ ],
+ [
+  "NPM|slash-connecter|1.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "slash-connecter"
+   ]
+  ]
+ ],
+ [
+  "NPM|sonipopi|1.0.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|source-map-support|0.5.21",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "source-map-support"
+   ]
+  ]
+ ],
+ [
+  "NPM|stylelint|18.2.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "stylelint"
+   ]
+  ]
+ ],
+ [
+  "NPM|supertap|3.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "supertap"
+   ]
+  ]
+ ],
+ [
+  "NPM|svelte|5.61.0",
+  "match @HEAD",
+  [
+   [
+    "packages/svelte/package.json",
+    "svelte"
+   ]
+  ]
+ ],
+ [
+  "NPM|sync-rpc|1.3.7",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "sync-rpc"
+   ]
+  ]
+ ],
+ [
+  "NPM|tasuku|2.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "tasuku"
+   ]
+  ]
+ ],
+ [
+  "NPM|tealotnok|1.1.2",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|three|0.187.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "three"
+   ]
+  ]
+ ],
+ [
+  "NPM|thunkify|2.1.2",
+  "match @HEAD",
+  [
+   [
+    "package.json",
+    "thunkify"
+   ]
+  ]
+ ],
+ [
+  "NPM|typedoc-plugin-markdown|4.14.1",
+  "match @commit",
+  [
+   [
+    "packages/typedoc-plugin-markdown/package.json",
+    "typedoc-plugin-markdown"
+   ]
+  ]
+ ],
+ [
+  "NPM|typescript-styled-plugin|0.18.3",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "typescript-styled-plugin"
+   ]
+  ]
+ ],
+ [
+  "NPM|uncontrollable|9.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "uncontrollable"
+   ]
+  ]
+ ],
+ [
+  "NPM|undici|8.14.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "undici"
+   ]
+  ]
+ ],
+ [
+  "NPM|util|0.12.5",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "util"
+   ]
+  ]
+ ],
+ [
+  "NPM|v-mask|2.3.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "v-mask"
+   ]
+  ]
+ ],
+ [
+  "NPM|vite-plugin-externals|0.6.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "vite-plugin-externals"
+   ]
+  ]
+ ],
+ [
+  "NPM|vite-plugin-libcss|1.1.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "vite-plugin-libcss"
+   ]
+  ]
+ ],
+ [
+  "NPM|vkey|1.0.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "vkey"
+   ]
+  ]
+ ],
+ [
+  "NPM|vue3-quill|0.3.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "vue3-quill"
+   ]
+  ]
+ ],
+ [
+  "NPM|walk-sync|4.0.2",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "walk-sync"
+   ]
+  ]
+ ],
+ [
+  "NPM|whatwg-fetch|3.6.20",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "whatwg-fetch"
+   ]
+  ]
+ ],
+ [
+  "NPM|wickrio_addon|7.2.1",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "wickrio_addon"
+   ]
+  ]
+ ],
+ [
+  "NPM|win693|1.0.0",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|x256|0.0.2",
+  "repo unavailable",
+  null
+ ],
+ [
+  "NPM|zuul-ngrok|4.0.0",
+  "match @commit",
+  [
+   [
+    "package.json",
+    "zuul-ngrok"
+   ]
+  ]
+ ],
+ [
+  "PYPI|absurd-sdk|0.5.1",
+  "match elsewhere in repo @HEAD",
+  "sdks/python/pyproject.toml"
+ ],
+ [
+  "PYPI|agi-pages|2026.12.14",
+  "match elsewhere in repo @HEAD",
+  "src/agilab/lib/agi-pages/pyproject.toml"
+ ],
+ [
+  "PYPI|ak_file|0.1.4",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "ak_file"
+   ]
+  ]
+ ],
+ [
+  "PYPI|alibabacloud-oss-sdk-py2|0.0.2",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|ankipandas|0.3.15",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    "ankipandas"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|ansi|0.3.7",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    "ansi"
+   ]
+  ]
+ ],
+ [
+  "PYPI|ansibleawx-client|0.1.1",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "ansibleawx-client"
+   ]
+  ]
+ ],
+ [
+  "PYPI|anthropic|2.21.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "anthropic"
+   ]
+  ]
+ ],
+ [
+  "PYPI|apache-tvm-ffi|0.1.16",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "apache-tvm-ffi"
+   ]
+  ]
+ ],
+ [
+  "PYPI|appdirs|1.4.4",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "appdirs"
+   ]
+  ]
+ ],
+ [
+  "PYPI|arfs|6.0.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "arfs"
+   ]
+  ]
+ ],
+ [
+  "PYPI|arp-standard-model|0.3.7",
+  "match elsewhere in repo @HEAD",
+  "models/python/pyproject.toml"
+ ],
+ [
+  "PYPI|asgiref|3.13.0",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    "asgiref"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|asn1crypto|1.5.1",
+  "plausible: repo files mention the name (generated or removed package) @HEAD",
+  [
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|astropy|8.0.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "astropy"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|astroquery|0.4.12",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "astroquery"
+   ]
+  ]
+ ],
+ [
+  "PYPI|astunparse|1.6.3",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "astunparse"
+   ]
+  ]
+ ],
+ [
+  "PYPI|asyncio|4.0.0",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|atomforge-sevennet|0.1.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "atomforge-sevennet"
+   ]
+  ]
+ ],
+ [
+  "PYPI|atomli|0.2.4.1",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|axislar-core|0.18.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "axislar-core"
+   ]
+  ]
+ ],
+ [
+  "PYPI|basicpy|2.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    "BaSiCPy"
+   ]
+  ]
+ ],
+ [
+  "PYPI|bdist_mpkg|0.5.0",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|better-profanity|0.7.0",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "better_profanity"
+   ]
+  ]
+ ],
+ [
+  "PYPI|bioformats-jar|2020.5.27",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    "bioformats_jar"
+   ]
+  ]
+ ],
+ [
+  "PYPI|bitslice|0.3.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "bitslice"
+   ]
+  ]
+ ],
+ [
+  "PYPI|borzoi-pytorch|0.5.1",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "borzoi-pytorch"
+   ]
+  ]
+ ],
+ [
+  "PYPI|boto3-dataclass-cloudhsm|1.40.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "boto3_dataclass"
+   ]
+  ]
+ ],
+ [
+  "PYPI|botocore-a-la-carte-batch|1.34.144",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|build|1.6.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "build"
+   ]
+  ]
+ ],
+ [
+  "PYPI|bumpversion|0.6.0",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "bumpversion"
+   ]
+  ]
+ ],
+ [
+  "PYPI|cachetools|8.0.5",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "cachetools"
+   ]
+  ]
+ ],
+ [
+  "PYPI|caped-ai|1.0.4",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "caped-ai"
+   ]
+  ]
+ ],
+ [
+  "PYPI|capo-sts|0.25.0",
+  "plausible: repo files mention the name (generated or removed package) @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "aws-sdk-python-tests"
+   ]
+  ]
+ ],
+ [
+  "PYPI|celery|5.7.0",
+  "plausible: repo files mention the name (generated or removed package) @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|cf-xarray|0.11.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "cf_xarray"
+   ]
+  ]
+ ],
+ [
+  "PYPI|click-loglevel|0.7.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "click-loglevel"
+   ]
+  ]
+ ],
+ [
+  "PYPI|cloudvision|1.35.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "cloudvision"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|cmap|0.8.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "cmap"
+   ]
+  ]
+ ],
+ [
+  "PYPI|code-meters|0.0.3",
+  "repo unavailable",
+  null
+ ],
+ [
+  "PYPI|codeallybasic|1.41.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "codeallybasic"
+   ]
+  ]
+ ],
+ [
+  "PYPI|codecraftai-foundations|1.5.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "codecraftai-foundations"
+   ]
+  ]
+ ],
+ [
+  "PYPI|codespell|2.4.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "codespell"
+   ]
+  ]
+ ],
+ [
+  "PYPI|cohere|7.3.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "cohere"
+   ]
+  ]
+ ],
+ [
+  "PYPI|compound-split|1.0.2",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "compound_split"
+   ]
+  ]
+ ],
+ [
+  "PYPI|confluent-kafka|2.16.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "confluent-kafka"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|controlnet-aux|0.0.10",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "controlnet_aux"
+   ]
+  ]
+ ],
+ [
+  "PYPI|croniter|7.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "croniter"
+   ]
+  ]
+ ],
+ [
+  "PYPI|csv-reconcile|0.3.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "csv-reconcile"
+   ]
+  ]
+ ],
+ [
+  "PYPI|cwltool|3.3.20261106131234",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "cwltool"
+   ]
+  ]
+ ],
+ [
+  "PYPI|dacite|1.9.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    "dacite"
+   ]
+  ]
+ ],
+ [
+  "PYPI|dash|4.5.2",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "dash"
+   ]
+  ]
+ ],
+ [
+  "PYPI|dash-uis|0.3.19",
+  "repo unavailable",
+  null
+ ],
+ [
+  "PYPI|data-analysis-tools-jms-seg|0.0.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    "data-analysis-tools-jms-seg"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|data-ecosystem-services|202308.0.7",
+  "repo unavailable",
+  null
+ ],
+ [
+  "PYPI|datamodel-code-generator|0.112.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "datamodel-code-generator"
+   ]
+  ]
+ ],
+ [
+  "PYPI|debugpy|1.8.22",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "debugpy"
+   ]
+  ]
+ ],
+ [
+  "PYPI|deepcopyall|0.10",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|dehb|0.1.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "DEHB"
+   ]
+  ]
+ ],
+ [
+  "PYPI|deovi|1.0.0",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    "deovi"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|distributed|2026.11.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "distributed"
+   ]
+  ]
+ ],
+ [
+  "PYPI|django|6.1.4",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "Django"
+   ]
+  ]
+ ],
+ [
+  "PYPI|django-unicorn|0.67.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "django-unicorn"
+   ]
+  ]
+ ],
+ [
+  "PYPI|ee-s1-ard|1.0.6",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "ee_s1_ard"
+   ]
+  ]
+ ],
+ [
+  "PYPI|emcee|3.1.6",
+  "plausible: repo files mention the name (generated or removed package) @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|esy-osmfilter|1.0.11",
+  "repo unavailable",
+  null
+ ],
+ [
+  "PYPI|ethereum_input_decoder|0.2.2",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "ethereum_input_decoder"
+   ]
+  ]
+ ],
+ [
+  "PYPI|executing|2.3.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "executing"
+   ]
+  ]
+ ],
+ [
+  "PYPI|fancy-collections|0.3.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "fancy_collections"
+   ]
+  ]
+ ],
+ [
+  "PYPI|fastcore|2.3.20",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "fastcore"
+   ]
+  ]
+ ],
+ [
+  "PYPI|fastmcp|4.2.9",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "fastmcp"
+   ]
+  ]
+ ],
+ [
+  "PYPI|fasttext-langdetect|1.2.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "fasttext-langdetect"
+   ]
+  ]
+ ],
+ [
+  "PYPI|fido2|2.3.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "fido2"
+   ]
+  ]
+ ],
+ [
+  "PYPI|flake8-comprehensions|3.17.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "flake8-comprehensions"
+   ]
+  ]
+ ],
+ [
+  "PYPI|flamapy-fw|2.9.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "flamapy-fw"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|foamlib|1.10.7",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "foamlib"
+   ]
+  ]
+ ],
+ [
+  "PYPI|forktex|1.3.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "forktex"
+   ]
+  ]
+ ],
+ [
+  "PYPI|frozenlist|1.8.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "frozenlist"
+   ],
+   [
+    "setup.cfg",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|gcl-sdk|3.10.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "gcl_sdk"
+   ]
+  ]
+ ],
+ [
+  "PYPI|gcloud|0.18.3",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|gdown|6.5.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "gdown"
+   ]
+  ]
+ ],
+ [
+  "PYPI|genro-routes|0.30.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "genro-routes"
+   ]
+  ]
+ ],
+ [
+  "PYPI|geopandas|1.2.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "geopandas"
+   ]
+  ]
+ ],
+ [
+  "PYPI|goldenmatch|3.23.2",
+  "match elsewhere in repo @HEAD",
+  "packages/python/goldenmatch/pyproject.toml"
+ ],
+ [
+  "PYPI|google-cloud-monitoring|2.32.0",
+  "match elsewhere in repo @HEAD",
+  "packages/google-cloud-monitoring/setup.py"
+ ],
+ [
+  "PYPI|google-genai|3.9.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "google-genai"
+   ],
+   [
+    "setup.cfg",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|google-generativeai|0.8.6",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    "google-generativeai"
+   ]
+  ]
+ ],
+ [
+  "PYPI|googleapis-common-protos|1.76.0",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|gradientai|1.13.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "gradientai"
+   ]
+  ]
+ ],
+ [
+  "PYPI|grakel|0.1.11",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "GraKeL"
+   ],
+   [
+    "setup.py",
+    "grakel.kernels._c_functions"
+   ]
+  ]
+ ],
+ [
+  "PYPI|gtts|2.5.4",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "gTTS"
+   ]
+  ]
+ ],
+ [
+  "PYPI|harmonypy|2.1.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "harmonypy"
+   ]
+  ]
+ ],
+ [
+  "PYPI|hepyy-fastjet|3.5.3.5",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|hexdoc-hexchanting|1.2.0.1.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "hexdoc-hexchanting"
+   ]
+  ]
+ ],
+ [
+  "PYPI|httpx-aiohttp|0.3.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "httpx-aiohttp"
+   ]
+  ]
+ ],
+ [
+  "PYPI|hubspot-api-client|13.0.0",
+  "plausible: repo files mention the name (generated or removed package) @HEAD",
+  [
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|hull-core|0.6.0",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "n24q02m-hull"
+   ]
+  ]
+ ],
+ [
+  "PYPI|humanize|4.17.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "humanize"
+   ]
+  ]
+ ],
+ [
+  "PYPI|importlib-resources|7.1.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "importlib_resources"
+   ]
+  ]
+ ],
+ [
+  "PYPI|inquirerpy|0.3.4",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "InquirerPy"
+   ]
+  ]
+ ],
+ [
+  "PYPI|insipid-sphinx-theme|0.4.4",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "insipid-sphinx-theme"
+   ]
+  ]
+ ],
+ [
+  "PYPI|instabox-sdk|0.5.17",
+  "repo unavailable",
+  null
+ ],
+ [
+  "PYPI|isort|9.0.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "isort"
+   ]
+  ]
+ ],
+ [
+  "PYPI|jsons|1.6.3",
+  "plausible: repo files mention the name (generated or removed package) @HEAD",
+  [
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|jsx-lexer|2.0.1",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "jsx-lexer"
+   ]
+  ]
+ ],
+ [
+  "PYPI|jupyter-dash|0.4.2",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "jupyter-dash"
+   ]
+  ]
+ ],
+ [
+  "PYPI|jupyter-sphinx|0.5.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "jupyter-sphinx"
+   ]
+  ]
+ ],
+ [
+  "PYPI|jupyterlab-code-formatter|3.1.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "jupyterlab_code_formatter"
+   ]
+  ]
+ ],
+ [
+  "PYPI|kaldi-python-io|1.2.2",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "kaldi-python-io"
+   ]
+  ]
+ ],
+ [
+  "PYPI|kiwisolver|1.5.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "kiwisolver"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|kmeans-pytorch|0.3",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "kmeans_pytorch"
+   ]
+  ]
+ ],
+ [
+  "PYPI|langchain-google-genai|4.6.0",
+  "match elsewhere in repo @HEAD",
+  "libs/genai/pyproject.toml"
+ ],
+ [
+  "PYPI|language-check|1.1",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    "language-check"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|larry-dataset|0.0.1",
+  "repo unavailable",
+  null
+ ],
+ [
+  "PYPI|lifetimes|0.11.3",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "Lifetimes"
+   ]
+  ]
+ ],
+ [
+  "PYPI|lightkurve|2.6.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "lightkurve"
+   ]
+  ]
+ ],
+ [
+  "PYPI|linkify-it-py|2.2.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "linkify-it-py"
+   ]
+  ]
+ ],
+ [
+  "PYPI|lnschema_bionty|0.44.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "lnschema_bionty"
+   ]
+  ]
+ ],
+ [
+  "PYPI|logomaker|0.8.7",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "logomaker"
+   ]
+  ]
+ ],
+ [
+  "PYPI|lz4|4.4.5",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "lz4"
+   ]
+  ]
+ ],
+ [
+  "PYPI|massive|2.14.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "massive"
+   ]
+  ]
+ ],
+ [
+  "PYPI|megatron-bridge|0.7.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "megatron-bridge"
+   ]
+  ]
+ ],
+ [
+  "PYPI|memoize|1.0.0",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "memoize"
+   ]
+  ]
+ ],
+ [
+  "PYPI|metamagic.json|0.9.6",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "metamagic.json"
+   ]
+  ]
+ ],
+ [
+  "PYPI|mindin|0.22.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "mindin"
+   ]
+  ]
+ ],
+ [
+  "PYPI|mini-amf|0.9.1",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    "Mini-AMF"
+   ],
+   [
+    "setup.py",
+    "Mini-AMF"
+   ]
+  ]
+ ],
+ [
+  "PYPI|mixedbread|0.54.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "mixedbread"
+   ]
+  ]
+ ],
+ [
+  "PYPI|mkdocs|1.6.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "mkdocs"
+   ],
+   [
+    "setup.py",
+    "mkdocs"
+   ]
+  ]
+ ],
+ [
+  "PYPI|mkdocs-gen-files|0.6.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "mkdocs-gen-files"
+   ]
+  ]
+ ],
+ [
+  "PYPI|mkdocs-git-committers-plugin-2|2.5.0",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "mkdocs-git-committers-plugin-2"
+   ]
+  ]
+ ],
+ [
+  "PYPI|mock|5.2.0",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    "mock"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|moto|5.2.7",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    "moto"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|msrest|0.7.1",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "msrest"
+   ]
+  ]
+ ],
+ [
+  "PYPI|myst-parser|5.2.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "myst-parser"
+   ]
+  ]
+ ],
+ [
+  "PYPI|mytb|0.1.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "mytb"
+   ]
+  ]
+ ],
+ [
+  "PYPI|nab-resolver|0.0.34",
+  "match elsewhere in repo @HEAD",
+  "nab-resolver/pyproject.toml"
+ ],
+ [
+  "PYPI|napari|0.10.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "napari"
+   ]
+  ]
+ ],
+ [
+  "PYPI|narwhals-datafusion|0.2.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "narwhals-datafusion"
+   ]
+  ]
+ ],
+ [
+  "PYPI|nats-py|2.17.0",
+  "match elsewhere in repo @HEAD",
+  "nats/pyproject.toml"
+ ],
+ [
+  "PYPI|nbdime|4.0.4",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "nbdime"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|neo4j-driver|5.28.8",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "neo4j"
+   ]
+  ]
+ ],
+ [
+  "PYPI|nuspace-ui|0.8.4",
+  "match elsewhere in repo @HEAD",
+  "pkgs/ts/nuspace-ui/pyproject.toml"
+ ],
+ [
+  "PYPI|oauth2client|4.1.3",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "oauth2client"
+   ]
+  ]
+ ],
+ [
+  "PYPI|odoo-addon-mis-builder-total-committed-purchase|16.0.1.0.0.6",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|odoo-addon-product-uom-reference|18.0.1.0.0.2",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|odoo12-addon-attribute-set|12.0.0.0.3.99.dev7",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|odoo12-addon-base-tier-validation|12.0.3.9.3",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|odoo13-addon-stock-picking-invoice-link|13.0.2.0.4",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|odoo14-addon-l10n-ro-account-bank-statement-import-mt940-base|14.0.1.5.0",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|odoo14-addon-survey-description|14.0.1.0.1.dev4",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|odswriter|0.5.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "odswriter"
+   ]
+  ]
+ ],
+ [
+  "PYPI|omnicloudmask|1.8.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "omnicloudmask"
+   ]
+  ]
+ ],
+ [
+  "PYPI|onnx|1.23.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "onnx"
+   ]
+  ]
+ ],
+ [
+  "PYPI|opencv-contrib-python|5.1.0.95",
+  "no match: no manifest found @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|opencv-python-headless|5.1.0.95",
+  "no match: no manifest found @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|opentelemetry-exporter-otlp-proto-http|1.46.1",
+  "match elsewhere in repo @HEAD",
+  "exporter/opentelemetry-exporter-otlp-proto-http/pyproject.toml"
+ ],
+ [
+  "PYPI|packaging|26.4",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "packaging"
+   ]
+  ]
+ ],
+ [
+  "PYPI|parallel-web|1.8.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "parallel-web"
+   ]
+  ]
+ ],
+ [
+  "PYPI|paramax|0.0.5",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "paramax"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pathpick|0.1.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pathpick"
+   ]
+  ]
+ ],
+ [
+  "PYPI|peewee|4.5.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "peewee"
+   ],
+   [
+    "setup.py",
+    "peewee"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pg0-embedded|0.18.1",
+  "match elsewhere in repo @HEAD",
+  "sdk/python/pyproject.toml"
+ ],
+ [
+  "PYPI|pgvector|0.5.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pgvector"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pillow|13.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pillow"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|pip|26.3.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pip"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pipe|2.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pipe"
+   ]
+  ]
+ ],
+ [
+  "PYPI|plone.app.intid|3.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "plone.app.intid"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|plumber|3.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "plumber"
+   ]
+  ]
+ ],
+ [
+  "PYPI|postgres|4.0",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    "postgres"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|pretend|1.0.9",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "pretend"
+   ]
+  ]
+ ],
+ [
+  "PYPI|publication|0.0.3",
+  "plausible: repo files mention the name (generated or removed package) @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|py7zr|1.1.4",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "py7zr"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pyale|1.2.0",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "PyALE"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pyaml|26.7.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pyaml"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|pyaml-test-lattice|0.5.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pyaml-test-lattice"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pyap|0.3.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pyap"
+   ],
+   [
+    "setup.py",
+    "pyap"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pyasn|1.6.2",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "pyasn"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pycryptodomex|3.24.2",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pycryptodome"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|pyct|0.6.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pyct"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pyinstaller|6.22.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pyinstaller"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pymongo|4.20.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pymongo"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|pynastran|1.4.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pyNastran"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|pypoman|3.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pypoman"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pyqt5ac|1.2.1",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "pyqt5ac"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pyqtads|3.8.1",
+  "no match: no manifest found @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|pyrocksdb|0.4",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "pyrocksdb"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pysqlite3|0.6.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pysqlite3"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|pystemmer|3.2.1",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "PyStemmer"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pytest-httpx|0.36.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pytest-httpx"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pytest-qt|4.5.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pytest-qt"
+   ]
+  ]
+ ],
+ [
+  "PYPI|python-docx|1.2.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "python-docx"
+   ]
+  ]
+ ],
+ [
+  "PYPI|python-gitlab|9.0.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "python-gitlab"
+   ]
+  ]
+ ],
+ [
+  "PYPI|python-jsonpath|2.4.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "python-jsonpath"
+   ]
+  ]
+ ],
+ [
+  "PYPI|python-semantic-release|10.7.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "python-semantic-release"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pythontk|0.31.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pythontk"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pytoolconfig|1.4.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pytoolconfig"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pytorch-msssim|1.0.0",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "pytorch_msssim"
+   ]
+  ]
+ ],
+ [
+  "PYPI|pytr|0.4.10",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "pytr"
+   ]
+  ]
+ ],
+ [
+  "PYPI|qis|6.3.5",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "qis"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|ranger|0.10",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "ranger"
+   ]
+  ]
+ ],
+ [
+  "PYPI|requests-cache|1.3.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "requests-cache"
+   ]
+  ]
+ ],
+ [
+  "PYPI|responses|0.26.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    "responses"
+   ]
+  ]
+ ],
+ [
+  "PYPI|rich-argparse|1.8.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "rich-argparse"
+   ]
+  ]
+ ],
+ [
+  "PYPI|robotpy-hal|2026.2.2",
+  "no match: no manifest found @HEAD",
+  []
+ ],
+ [
+  "PYPI|safety|3.8.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "safety"
+   ]
+  ]
+ ],
+ [
+  "PYPI|sentry-sdk|3.1.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    "sentry-sdk"
+   ]
+  ]
+ ],
+ [
+  "PYPI|serde2|1.9.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "serde2"
+   ]
+  ]
+ ],
+ [
+  "PYPI|siphash24|1.9",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "siphash24"
+   ]
+  ]
+ ],
+ [
+  "PYPI|six|1.17.0",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "six"
+   ]
+  ]
+ ],
+ [
+  "PYPI|snowflake-connector-python|5.4.0",
+  "match elsewhere in repo @HEAD",
+  "python/pyproject.toml"
+ ],
+ [
+  "PYPI|snownlp|0.12.3",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "snownlp"
+   ]
+  ]
+ ],
+ [
+  "PYPI|sphinx-ape|0.1.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "sphinx-ape"
+   ],
+   [
+    "setup.cfg",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|sphinx-math-dollar|1.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "sphinx-math-dollar"
+   ]
+  ]
+ ],
+ [
+  "PYPI|swarmauri_process_docker|0.1.0",
+  "match elsewhere in repo @HEAD",
+  "pkgs/40-standards/swarmauri_process_docker/pyproject.toml"
+ ],
+ [
+  "PYPI|tai42-sandbox-docker|4.1.22",
+  "match elsewhere in repo @HEAD",
+  "plugins/sandbox-docker/pyproject.toml"
+ ],
+ [
+  "PYPI|tenacity|9.2.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "tenacity"
+   ]
+  ]
+ ],
+ [
+  "PYPI|threedi-api-client|5.0.7",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "threedi-api-client"
+   ]
+  ]
+ ],
+ [
+  "PYPI|tkcalendar|1.6.1",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "tkcalendar"
+   ]
+  ]
+ ],
+ [
+  "PYPI|tldextract|5.4.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "tldextract"
+   ]
+  ]
+ ],
+ [
+  "PYPI|trappist|1.1.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "trappist"
+   ]
+  ]
+ ],
+ [
+  "PYPI|tree-sitter-c|0.24.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "tree-sitter-c"
+   ],
+   [
+    "setup.py",
+    "_binding"
+   ]
+  ]
+ ],
+ [
+  "PYPI|tree-sitter-perl|2.1.3",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "tree-sitter-perl"
+   ],
+   [
+    "setup.py",
+    "_binding"
+   ]
+  ]
+ ],
+ [
+  "PYPI|trio|0.35.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "trio"
+   ]
+  ]
+ ],
+ [
+  "PYPI|tsv|1.2",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "tsv"
+   ]
+  ]
+ ],
+ [
+  "PYPI|twobitreader|4.0.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "twobitreader"
+   ]
+  ]
+ ],
+ [
+  "PYPI|types-jsonschema|4.26.0.20261006",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "typeshed"
+   ]
+  ]
+ ],
+ [
+  "PYPI|types-psutil|7.2.2.20261206",
+  "no match: manifest names another package @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "typeshed"
+   ]
+  ]
+ ],
+ [
+  "PYPI|typing|3.10.0.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "typing"
+   ]
+  ]
+ ],
+ [
+  "PYPI|varz|0.8.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    "varz"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|vcrpy-unittest|0.1.7",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "vcrpy-unittest"
+   ]
+  ]
+ ],
+ [
+  "PYPI|vhacdx|0.1.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "vhacdx"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ]
+ ],
+ [
+  "PYPI|wacz|0.6.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "wacz"
+   ]
+  ]
+ ],
+ [
+  "PYPI|wecom-aibot-python-sdk|1.0.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "wecom-aibot-python-sdk"
+   ]
+  ]
+ ],
+ [
+  "PYPI|woff2otf|1.0.1",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "woff2otf"
+   ]
+  ]
+ ],
+ [
+  "PYPI|xbatcher|0.4.0",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "xbatcher"
+   ]
+  ]
+ ],
+ [
+  "PYPI|xbee|2.3.2",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "XBee"
+   ]
+  ]
+ ],
+ [
+  "PYPI|xlogit|0.2.7",
+  "match @HEAD",
+  [
+   [
+    "setup.py",
+    "xlogit"
+   ]
+  ]
+ ],
+ [
+  "PYPI|xmltodict|1.1.1",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "xmltodict"
+   ]
+  ]
+ ],
+ [
+  "PYPI|yamldown|0.1.8",
+  "match @HEAD",
+  [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "yamldown"
+   ]
+  ]
+ ],
+ [
+  "PYPI|zipp|4.1.2",
+  "match @HEAD",
+  [
+   [
+    "pyproject.toml",
+    "zipp"
+   ]
+  ]
+ ]
+]

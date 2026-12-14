@@ -1,0 +1,621 @@
+{
+ "CARGO|aws-credential-types|1.3.2": {
+  "repo": "smithy-lang/smithy-rs",
+  "outcome": "match elsewhere in repo @HEAD (published commit not in repo)",
+  "hits": [
+   44,
+   [
+    "aws/rust-runtime/aws-credential-types/README.md",
+    "aws/rust-runtime/aws-credential-types/src/lib.rs",
+    "aws/rust-runtime/aws-credential-types/Cargo.toml"
+   ]
+  ]
+ },
+ "CARGO|aws-smithy-http-tower|0.60.3": {
+  "repo": "smithy-lang/smithy-rs",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   8,
+   [
+    "CHANGELOG.md",
+    "design/src/rfcs/rfc0014_timeout_config.md",
+    "tools/ci-build/publisher/src/subcommand/generate_version_manifest.rs"
+   ]
+  ]
+ },
+ "CARGO|chio-fincred|0.1.2": {
+  "repo": "backbay-labs/chio",
+  "outcome": "match @HEAD (published commit not in repo)",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "CARGO|clone-agave-reserved-account-keys|2.2.12": {
+  "repo": "anza-xyz/agave",
+  "outcome": "no match: manifest names another package @commit",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "CARGO|failure_derive|0.1.8": {
+  "repo": "rust-lang-deprecated/failure",
+  "outcome": "match elsewhere in repo @HEAD (published commit not in repo)",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "CARGO|stak-time|0.12.36": {
+  "repo": "raviqqe/stak",
+  "outcome": "match @HEAD (published commit not in repo)",
+  "hits": [
+   12,
+   [
+    "vm/Cargo.toml",
+    "sac/Cargo.toml",
+    "root/Cargo.toml"
+   ]
+  ]
+ },
+ "CARGO|stm32f7|0.16.0": {
+  "repo": "stm32-rs/stm32-rs",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   37,
+   [
+    "svd/download.sh",
+    "README.md",
+    "scripts/htmlcomparesvdall.sh"
+   ]
+  ]
+ },
+ "CARGO|unrest_tmp_synom|0.1.0": {
+  "repo": "dtolnay/syn",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "CARGO|vercel_runtime|2.4.1": {
+  "repo": "vercel/vercel",
+  "outcome": "match @HEAD (published commit not in repo)",
+  "hits": [
+   147,
+   [
+    "python/vercel-runtime/src/vercel_runtime/__init__.py",
+    "python/vercel-runtime/src/vercel_runtime/dev.py",
+    "python/vercel-runtime/src/vercel_runtime/asgi_server.py"
+   ]
+  ]
+ },
+ "NPM|@babel/plugin-syntax-dynamic-import|7.8.3": {
+  "repo": "babel/babel",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   4,
+   [
+    "packages/babel-plugin-transform-dynamic-import/src/index.ts",
+    "scripts/generators/archived-syntax-pkgs.json",
+    "tsconfig.paths.json"
+   ]
+  ]
+ },
+ "NPM|@bentley/imodeljs-i18n|2.19.53": {
+  "repo": "iTwin/itwinjs-core",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   1,
+   [
+    "docs/changehistory/3.0.0.md"
+   ]
+  ]
+ },
+ "NPM|@ckeditor/ckeditor5-ckbox|49.2.1": {
+  "repo": "ckeditor/ckeditor5",
+  "outcome": "match @HEAD (published commit not in repo)",
+  "hits": [
+   12,
+   [
+    "docs/_snippets/index.js",
+    "packages/ckeditor5-ckbox/README.md",
+    "packages/ckeditor5-ckbox/docs/api/ckbox.md"
+   ]
+  ]
+ },
+ "NPM|@dulcetjs/webpack|3.5.2": {
+  "repo": "webpack/webpack",
+  "outcome": "no match: manifest names another package @HEAD (published commit not in repo)",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "NPM|@monotykamary/cordis-plugin-include|1.0.6": {
+  "repo": "deepseek-ai/deepseek-harness",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "NPM|@react-native/normalize-color|2.1.0": {
+  "repo": "react/react-native",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   5,
+   [
+    "packages/normalize-color/README.md",
+    "packages/normalize-color/package.json",
+    "packages/react-native/package.json"
+   ]
+  ]
+ },
+ "NPM|@stdlib/assert-is-ndarray-like|0.2.3": {
+  "repo": "stdlib-js/assert-is-ndarray-like",
+  "outcome": "match @HEAD (published commit not in repo)",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "NPM|@trivikr-test/fetch-http-handler-esm-wrapper|3.58.0": {
+  "repo": "aws/aws-sdk-js-v3",
+  "outcome": "no match: manifest names another package @commit",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "NPM|@trivikr-test/service-client-documentation-generator-esm-wrapper|3.58.0": {
+  "repo": "aws/aws-sdk-js-v3",
+  "outcome": "no match: no manifest found @commit",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "NPM|@tsconfig/esm|1.0.5": {
+  "repo": "tsconfig/bases",
+  "outcome": "no match: no manifest found @commit",
+  "hits": [
+   1,
+   [
+    "README.md"
+   ]
+  ]
+ },
+ "NPM|@types/hyper-function-component|2.1.3": {
+  "repo": "DefinitelyTyped/DefinitelyTyped",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "NPM|@uidu/build-utils|0.1.24": {
+  "repo": "uidu-org/guidu",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "NPM|@vue/devtools|8.2.1": {
+  "repo": "vuejs/devtools",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   63,
+   [
+    "AGENTS.md",
+    "docs/plugins/api.md",
+    "packages/kit/README.md"
+   ]
+  ]
+ },
+ "NPM|aid-guard1|2.7.35": {
+  "repo": "aid-guard1/aid-guard1",
+  "outcome": "no match: no manifest found @HEAD (published commit not in repo)",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "NPM|babel-cli|6.26.0": {
+  "repo": "babel/babel",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   21,
+   [
+    "packages/babel-cli/README.md",
+    "packages/babel-cli/package.json",
+    "scripts/publint.ts"
+   ]
+  ]
+ },
+ "NPM|babel-plugin-external-helpers|6.22.0": {
+  "repo": "babel/babel",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   11,
+   [
+    "packages/babel-plugin-external-helpers/README.md",
+    "packages/babel-plugin-external-helpers/package.json",
+    "CHANGELOG.md"
+   ]
+  ]
+ },
+ "NPM|babel-plugin-transform-es2015-modules-commonjs|6.26.2": {
+  "repo": "babel/babel",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   2,
+   [
+    ".github/CHANGELOG-v6.md",
+    ".github/CHANGELOG-v7-prereleases.md"
+   ]
+  ]
+ },
+ "NPM|babel-preset-es2015|6.24.1": {
+  "repo": "babel/babel",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   2,
+   [
+    ".github/CHANGELOG-v6.md",
+    ".github/CHANGELOG-v7-prereleases.md"
+   ]
+  ]
+ },
+ "NPM|babel-runtime|6.26.0": {
+  "repo": "babel/babel",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   43,
+   [
+    "packages/babel-runtime/README.md",
+    "packages/babel-runtime-corejs3/README.md",
+    "Makefile.ts"
+   ]
+  ]
+ },
+ "NPM|branch-body-web3-feel|5.93.416": {
+  "repo": "branch-body-web3-feel/branch-body-web3-feel",
+  "outcome": "no match: no manifest found @HEAD (published commit not in repo)",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "NPM|conditional-type-checks|1.0.6": {
+  "repo": "dsherret/conditional-type-checks",
+  "outcome": "no match: no manifest found @commit",
+  "hits": [
+   2,
+   [
+    "README.md",
+    "scripts/build_npm.ts"
+   ]
+  ]
+ },
+ "NPM|crypto|1.0.1": {
+  "repo": "npm/deprecate-holder",
+  "outcome": "no match: manifest names another package @commit",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "NPM|decimal.js|10.6.0": {
+  "repo": "MikeMcl/decimal.js",
+  "outcome": "match @HEAD (published commit not in repo)",
+  "hits": [
+   12,
+   [
+    "decimal.js",
+    "README.md",
+    "CHANGELOG.md"
+   ]
+  ]
+ },
+ "NPM|fastpriorityqueue|0.8.0": {
+  "repo": "lemire/FastPriorityQueue.js",
+  "outcome": "match @HEAD (published commit not in repo)",
+  "hits": [
+   8,
+   [
+    "FastPriorityQueue.js",
+    "README.md",
+    "CONTRIBUTORS.md"
+   ]
+  ]
+ },
+ "NPM|hubot-mock-adapter-v3|1.0.1": {
+  "repo": "hubotio/hubot-mock-adapter",
+  "outcome": "no match: manifest names another package @commit",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "NPM|jQuery|1.7.4": {
+  "repo": "HorseAJ86/node-jquery",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "NPM|lynxfaktor|1.0.1": {
+  "repo": "Lynxalysa/Lynxfaktor",
+  "outcome": "no match: no manifest found @commit",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "NPM|postcss-reduce-transforms|9.0.6": {
+  "repo": "cssnano/cssnano",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   19,
+   [
+    "packages/cssnano/changelogs/postcss-reduce-transforms.md",
+    "packages/cssnano/script/postcss-reduce-transforms/lib/fuzzCheck.js",
+    "util/benchmark/cases/bench-cases-normalize.js"
+   ]
+  ]
+ },
+ "NPM|shortamo|0.1.0": {
+  "repo": "am0xilin/shortamo",
+  "outcome": "no match: no manifest found @commit",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|alibabacloud-oss-sdk-py2|0.0.2": {
+  "repo": "aliyun/alibabacloud-oss-sdk",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|asyncio|4.0.0": {
+  "repo": "python/asyncio",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|atomli|0.2.4.1": {
+  "repo": "atomag/atomli-assets",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|bdist_mpkg|0.5.0": {
+  "repo": "matthew-brett/bdist_mpkg",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|boto3-dataclass-cloudhsm|1.40.0": {
+  "repo": "MacHu-GWU/boto3_dataclass-project",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|botocore-a-la-carte-batch|1.34.144": {
+  "repo": "thejcannon/botocore-a-la-carte",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|deepcopyall|0.10": {
+  "repo": "hansalemaos/deepcopyall",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|gcloud|0.18.3": {
+  "repo": "googleapis/google-cloud-python",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   164,
+   [
+    "packages/google-cloud-cloudcontrolspartner/google/cloud/cloudcontrolspartner_v1/types/violations.py",
+    "packages/google-cloud-cloudcontrolspartner/google/cloud/cloudcontrolspartner_v1beta/types/violations.py",
+    "packages/google-cloud-assured-workloads/google/cloud/assuredworkloads_v1/types/assuredworkloads.py"
+   ]
+  ]
+ },
+ "PYPI|googleapis-common-protos|1.76.0": {
+  "repo": "googleapis/google-cloud-python",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   341,
+   [
+    "packages/googleapis-common-protos/README.rst",
+    "packages/googleapis-common-protos/CHANGELOG.md",
+    "packages/googleapis-common-protos/docs/index.rst"
+   ]
+  ]
+ },
+ "PYPI|hepyy-fastjet|3.5.3.5": {
+  "repo": "matplo/hepyy-recipes",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   3,
+   [
+    "wheels/verify.py",
+    "wheels/RELEASE.md",
+    "wheels/UPGRADING.md"
+   ]
+  ]
+ },
+ "PYPI|hull-core|0.6.0": {
+  "repo": "n24q02m/hull",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   5,
+   [
+    ".skret.yaml",
+    "packages/core-ts/src/skills/index.ts",
+    "packages/core-py/src/hull_core/model_selection/sources.py"
+   ]
+  ]
+ },
+ "PYPI|neo4j-driver|5.28.8": {
+  "repo": "neo4j/neo4j-python-driver",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   7,
+   [
+    "README.rst",
+    "CHANGELOG.md",
+    "docs/source/index.rst"
+   ]
+  ]
+ },
+ "PYPI|odoo-addon-mis-builder-total-committed-purchase|16.0.1.0.0.6": {
+  "repo": "OCA/mis-builder-contrib",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|odoo-addon-product-uom-reference|18.0.1.0.0.2": {
+  "repo": "OCA/product-attribute",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|odoo12-addon-attribute-set|12.0.0.0.3.99.dev7": {
+  "repo": "OCA/odoo-pim",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|odoo12-addon-base-tier-validation|12.0.3.9.3": {
+  "repo": "OCA/server-ux",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|odoo13-addon-stock-picking-invoice-link|13.0.2.0.4": {
+  "repo": "OCA/stock-logistics-workflow",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|odoo14-addon-l10n-ro-account-bank-statement-import-mt940-base|14.0.1.5.0": {
+  "repo": "OCA/l10n-romania",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|odoo14-addon-survey-description|14.0.1.0.1.dev4": {
+  "repo": "OCA/survey",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|opencv-contrib-python|5.1.0.95": {
+  "repo": "opencv/opencv-python",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   1,
+   [
+    "README.md"
+   ]
+  ]
+ },
+ "PYPI|opencv-python-headless|5.1.0.95": {
+  "repo": "opencv/opencv-python",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   1,
+   [
+    "README.md"
+   ]
+  ]
+ },
+ "PYPI|pycryptodomex|3.24.2": {
+  "repo": "Legrandin/pycryptodome",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   4,
+   [
+    "README.rst",
+    "SECURITY.md",
+    "INSTALL.rst"
+   ]
+  ]
+ },
+ "PYPI|pyqtads|3.8.1": {
+  "repo": "githubuser0xFFFF/Qt-Advanced-Docking-System",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|robotpy-hal|2026.2.2": {
+  "repo": "robotpy/mostrobotpy",
+  "outcome": "no match: no manifest found @HEAD",
+  "hits": [
+   21,
+   [
+    "subprojects/robotpy-hal/README.md",
+    "subprojects/robotpy-hal/meson.build",
+    "subprojects/robotpy-hal/pyproject.in.toml"
+   ]
+  ]
+ },
+ "PYPI|types-jsonschema|4.26.0.20261006": {
+  "repo": "python/typeshed",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   0,
+   []
+  ]
+ },
+ "PYPI|types-psutil|7.2.2.20261206": {
+  "repo": "python/typeshed",
+  "outcome": "no match: manifest names another package @HEAD",
+  "hits": [
+   1,
+   [
+    "stubs/gevent/METADATA.toml"
+   ]
+  ]
+ }
+}

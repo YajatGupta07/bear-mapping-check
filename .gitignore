@@ -8,3 +8,7 @@ COMMENT_DRAFT_101.md
 collect_err.txt
 COMMENT_DRAFT_*.md
 roots_err.txt
+COVER_LETTER_NOTES.md
+sample2/gone_owners.json
+sample2/verify_err.txt
+sample2_build.log

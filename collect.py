@@ -25,6 +25,13 @@ from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, "cache")
 SYSTEMS = {"NPM", "PYPI", "CARGO"}
+# Which sample to run on, and where its outputs go: default is #69's; BEAR_SAMPLE=sample2 for the banded one.
+SAMPLE = os.environ.get("BEAR_SAMPLE", "upstream69")
+OUT = os.path.join(HERE, "" if SAMPLE == "upstream69" else SAMPLE)
+
+
+def out(name):
+    return os.path.join(OUT, name)
 
 
 def cached(key, fetch):
@@ -43,12 +50,12 @@ def cached(key, fetch):
     return entry
 
 
-def http_get(url):
+def http_get(url, timeout=30):
     def fetch():
         req = urllib.request.Request(url, headers={"User-Agent": "bear-mapping-study"})
         for attempt in range(3):
             try:
-                with urllib.request.urlopen(req, timeout=30) as r:
+                with urllib.request.urlopen(req, timeout=timeout) as r:
                     return {"status": r.status, "final_url": r.geturl(), "body": json.loads(r.read() or b"null")}
             except urllib.error.HTTPError as e:
                 if e.code == 429 or e.code >= 500:
@@ -127,7 +134,7 @@ def scorecard(owner_repo):
 
 
 def main():
-    rows = list(csv.DictReader(open(os.path.join(HERE, "upstream69", "dependencies.csv"))))
+    rows = list(csv.DictReader(open(os.path.join(HERE, SAMPLE, "dependencies.csv"))))
     pkgs = sorted({(r["system"], r["name"], r["version"], r["repo"]) for r in rows if r["system"] in SYSTEMS})
     os.makedirs(CACHE, exist_ok=True)
     print(f"{len(pkgs)} package versions", file=sys.stderr)
