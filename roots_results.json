@@ -1,0 +1,2423 @@
+[
+ {
+  "key": "NPM|typescript|7.0.2",
+  "outcome": "plausible: repo files mention the name (generated or removed package) @HEAD (published commit not in repo)",
+  "detail": [
+   [
+    "package.json",
+    "@typescript/repo"
+   ]
+  ],
+  "mapped": "microsoft/typescript",
+  "declared": "microsoft/typescript",
+  "score69": "7.3",
+  "gh_status": 200,
+  "canon": "microsoft/TypeScript",
+  "declared_canon": null,
+  "flag": true
+ },
+ {
+  "key": "NPM|eslint|10.14.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "eslint"
+   ]
+  ],
+  "mapped": "eslint/eslint",
+  "declared": "eslint/eslint",
+  "score69": "6.6",
+  "gh_status": 200,
+  "canon": "eslint/eslint",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|react|19.1.10",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "packages/react/package.json",
+    "react"
+   ]
+  ],
+  "mapped": "react/react",
+  "declared": "react/react",
+  "score69": "",
+  "gh_status": 200,
+  "canon": "react/react",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|mocha|12.0.3",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "mocha"
+   ]
+  ],
+  "mapped": "mochajs/mocha",
+  "declared": "mochajs/mocha",
+  "score69": "6.2",
+  "gh_status": 200,
+  "canon": "mochajs/mocha",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|@types/node|26.6.11",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "types/node/package.json",
+    "@types/node"
+   ]
+  ],
+  "mapped": "definitelytyped/definitelytyped",
+  "declared": "definitelytyped/definitelytyped",
+  "score69": "6.6",
+  "gh_status": 200,
+  "canon": "DefinitelyTyped/DefinitelyTyped",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|jest|30.5.2",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "packages/jest/package.json",
+    "jest"
+   ]
+  ],
+  "mapped": "jestjs/jest",
+  "declared": "jestjs/jest",
+  "score69": "",
+  "gh_status": 200,
+  "canon": "jestjs/jest",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|prettier|3.9.10",
+  "outcome": "match @HEAD (published commit not in repo)",
+  "detail": [
+   [
+    "package.json",
+    "prettier"
+   ]
+  ],
+  "mapped": "prettier/prettier",
+  "declared": "prettier/prettier",
+  "score69": "6",
+  "gh_status": 200,
+  "canon": "prettier/prettier",
+  "declared_canon": null,
+  "flag": true
+ },
+ {
+  "key": "NPM|webpack|5.112.2",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "webpack"
+   ]
+  ],
+  "mapped": "webpack/webpack",
+  "declared": "webpack/webpack",
+  "score69": "7.2",
+  "gh_status": 200,
+  "canon": "webpack/webpack",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|react-dom|19.1.10",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "packages/react-dom/package.json",
+    "react-dom"
+   ]
+  ],
+  "mapped": "react/react",
+  "declared": "react/react",
+  "score69": "",
+  "gh_status": 200,
+  "canon": "react/react",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|@babel/core|7.29.17",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "packages/babel-core/package.json",
+    "@babel/core"
+   ]
+  ],
+  "mapped": "babel/babel",
+  "declared": "babel/babel",
+  "score69": "6.9",
+  "gh_status": 200,
+  "canon": "babel/babel",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|babel-loader|10.1.1",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "babel-loader"
+   ]
+  ],
+  "mapped": "babel/babel-loader",
+  "declared": "babel/babel-loader",
+  "score69": "6.2",
+  "gh_status": 200,
+  "canon": "babel/babel-loader",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|eslint-plugin-import|2.32.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "eslint-plugin-import"
+   ]
+  ],
+  "mapped": "import-js/eslint-plugin-import",
+  "declared": "import-js/eslint-plugin-import",
+  "score69": "4.7",
+  "gh_status": 200,
+  "canon": "import-js/eslint-plugin-import",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|rimraf|6.1.4",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "rimraf"
+   ]
+  ],
+  "mapped": "isaacs/rimraf",
+  "declared": "isaacs/rimraf",
+  "score69": "4.9",
+  "gh_status": 200,
+  "canon": "isaacs/rimraf",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|chai|6.3.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "chai"
+   ]
+  ],
+  "mapped": "chaijs/chai",
+  "declared": "chaijs/chai",
+  "score69": "7",
+  "gh_status": 200,
+  "canon": "chaijs/chai",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|@types/jest|30.0.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "types/jest/package.json",
+    "@types/jest"
+   ]
+  ],
+  "mapped": "definitelytyped/definitelytyped",
+  "declared": "definitelytyped/definitelytyped",
+  "score69": "6.6",
+  "gh_status": 200,
+  "canon": "DefinitelyTyped/DefinitelyTyped",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|lodash|4.18.1",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "lodash"
+   ]
+  ],
+  "mapped": "lodash/lodash",
+  "declared": "lodash/lodash",
+  "score69": "6.4",
+  "gh_status": 200,
+  "canon": "lodash/lodash",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|@babel/preset-env|8.1.5",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "packages/babel-preset-env/package.json",
+    "@babel/preset-env"
+   ]
+  ],
+  "mapped": "babel/babel",
+  "declared": "babel/babel",
+  "score69": "6.9",
+  "gh_status": 200,
+  "canon": "babel/babel",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|babel-core|6.26.3",
+  "outcome": "no match: manifest names another package @HEAD",
+  "detail": [
+   [
+    "package.json",
+    "babel"
+   ]
+  ],
+  "mapped": "babel/babel",
+  "declared": "babel/babel",
+  "score69": "6.9",
+  "gh_status": 200,
+  "canon": "babel/babel",
+  "declared_canon": null,
+  "flag": true
+ },
+ {
+  "key": "NPM|husky|9.1.7",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "husky"
+   ]
+  ],
+  "mapped": "typicode/husky",
+  "declared": "typicode/husky",
+  "score69": "4.7",
+  "gh_status": 200,
+  "canon": "typicode/husky",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|rollup|4.70.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "rollup"
+   ]
+  ],
+  "mapped": "rollup/rollup",
+  "declared": "rollup/rollup",
+  "score69": "7.1",
+  "gh_status": 200,
+  "canon": "rollup/rollup",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|chalk|6.0.1",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "chalk"
+   ]
+  ],
+  "mapped": "chalk/chalk",
+  "declared": "chalk/chalk",
+  "score69": "4.1",
+  "gh_status": 200,
+  "canon": "chalk/chalk",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|@typescript-eslint/eslint-plugin|8.72.2",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "packages/eslint-plugin/package.json",
+    "@typescript-eslint/eslint-plugin"
+   ]
+  ],
+  "mapped": "typescript-eslint/typescript-eslint",
+  "declared": "typescript-eslint/typescript-eslint",
+  "score69": "7",
+  "gh_status": 200,
+  "canon": "typescript-eslint/typescript-eslint",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|@typescript-eslint/parser|8.72.2",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "packages/parser/package.json",
+    "@typescript-eslint/parser"
+   ]
+  ],
+  "mapped": "typescript-eslint/typescript-eslint",
+  "declared": "typescript-eslint/typescript-eslint",
+  "score69": "7",
+  "gh_status": 200,
+  "canon": "typescript-eslint/typescript-eslint",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|tslib|2.9.1",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "package.json",
+    "tslib"
+   ]
+  ],
+  "mapped": "microsoft/tslib",
+  "declared": "microsoft/tslib",
+  "score69": "8.1",
+  "gh_status": 200,
+  "canon": "microsoft/tslib",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|ts-node|10.9.2",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "ts-node"
+   ]
+  ],
+  "mapped": "typestrong/ts-node",
+  "declared": "typestrong/ts-node",
+  "score69": "4.6",
+  "gh_status": 200,
+  "canon": "TypeStrong/ts-node",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|eslint-config-prettier|9.1.2",
+  "outcome": "match @HEAD (published commit not in repo)",
+  "detail": [
+   [
+    "package.json",
+    "eslint-config-prettier"
+   ]
+  ],
+  "mapped": "prettier/eslint-config-prettier",
+  "declared": "prettier/eslint-config-prettier",
+  "score69": "4.5",
+  "gh_status": 200,
+  "canon": "prettier/eslint-config-prettier",
+  "declared_canon": null,
+  "flag": true
+ },
+ {
+  "key": "NPM|webpack-cli|7.3.3",
+  "outcome": "match elsewhere in repo @commit",
+  "detail": "packages/webpack-cli/package.json",
+  "mapped": "webpack/webpack-cli",
+  "declared": "webpack/webpack-cli",
+  "score69": "5.8",
+  "gh_status": 200,
+  "canon": "webpack/webpack-cli",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|@types/react|19.3.3",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "types/react/package.json",
+    "@types/react"
+   ]
+  ],
+  "mapped": "definitelytyped/definitelytyped",
+  "declared": "definitelytyped/definitelytyped",
+  "score69": "6.6",
+  "gh_status": 200,
+  "canon": "DefinitelyTyped/DefinitelyTyped",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|ts-jest|29.4.15",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "ts-jest"
+   ]
+  ],
+  "mapped": "kulshekhar/ts-jest",
+  "declared": "kulshekhar/ts-jest",
+  "score69": "5.4",
+  "gh_status": 200,
+  "canon": "kulshekhar/ts-jest",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|css-loader|7.1.5",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "css-loader"
+   ]
+  ],
+  "mapped": "webpack/css-loader",
+  "declared": "webpack/css-loader",
+  "score69": "5.7",
+  "gh_status": 200,
+  "canon": "webpack/css-loader",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|eslint-plugin-react|7.37.5",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "eslint-plugin-react"
+   ]
+  ],
+  "mapped": "jsx-eslint/eslint-plugin-react",
+  "declared": "jsx-eslint/eslint-plugin-react",
+  "score69": "5.5",
+  "gh_status": 200,
+  "canon": "jsx-eslint/eslint-plugin-react",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|eslint-plugin-prettier|5.5.7",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "eslint-plugin-prettier"
+   ]
+  ],
+  "mapped": "prettier/eslint-plugin-prettier",
+  "declared": "prettier/eslint-plugin-prettier",
+  "score69": "5.9",
+  "gh_status": 200,
+  "canon": "prettier/eslint-plugin-prettier",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|cross-env|10.1.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "cross-env"
+   ]
+  ],
+  "mapped": "kentcdodds/cross-env",
+  "declared": "kentcdodds/cross-env",
+  "score69": "3.8",
+  "gh_status": 200,
+  "canon": "kentcdodds/cross-env",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|babel-cli|6.26.0",
+  "outcome": "no match: manifest names another package @HEAD",
+  "detail": [
+   [
+    "package.json",
+    "babel"
+   ]
+  ],
+  "mapped": "babel/babel",
+  "declared": "babel/babel",
+  "score69": "6.9",
+  "gh_status": 200,
+  "canon": "babel/babel",
+  "declared_canon": null,
+  "flag": true
+ },
+ {
+  "key": "NPM|axios|1.21.1",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "axios"
+   ]
+  ],
+  "mapped": "axios/axios",
+  "declared": "axios/axios",
+  "score69": "7.4",
+  "gh_status": 200,
+  "canon": "axios/axios",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|vue|3.5.45",
+  "outcome": "match elsewhere in repo @HEAD",
+  "detail": "packages/vue/package.json",
+  "mapped": "vuejs/core",
+  "declared": "vuejs/core",
+  "score69": "6.2",
+  "gh_status": 200,
+  "canon": "vuejs/core",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|express|5.3.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "express"
+   ]
+  ],
+  "mapped": "expressjs/express",
+  "declared": "expressjs/express",
+  "score69": "8.9",
+  "gh_status": 200,
+  "canon": "expressjs/express",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|autoprefixer|10.6.2",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "autoprefixer"
+   ]
+  ],
+  "mapped": "postcss/autoprefixer",
+  "declared": "postcss/autoprefixer",
+  "score69": "5.9",
+  "gh_status": 200,
+  "canon": "postcss/autoprefixer",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|webpack-dev-server|6.1.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "webpack-dev-server"
+   ]
+  ],
+  "mapped": "webpack/webpack-dev-server",
+  "declared": "webpack/webpack-dev-server",
+  "score69": "5.7",
+  "gh_status": 200,
+  "canon": "webpack/webpack-dev-server",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|babel-preset-env|1.7.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "babel-preset-env"
+   ]
+  ],
+  "mapped": "babel/babel-preset-env",
+  "declared": "babel/babel-preset-env",
+  "score69": "2.8",
+  "gh_status": 200,
+  "canon": "babel/babel-preset-env",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|style-loader|4.0.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "style-loader"
+   ]
+  ],
+  "mapped": "webpack-contrib/style-loader",
+  "declared": "webpack-contrib/style-loader",
+  "score69": "5.8",
+  "gh_status": 200,
+  "canon": "webpack/style-loader",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|tslint|5.20.1",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "package.json",
+    "tslint"
+   ]
+  ],
+  "mapped": "palantir/tslint",
+  "declared": "palantir/tslint",
+  "score69": "3.2",
+  "gh_status": 200,
+  "canon": "palantir/tslint",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|@babel/cli|7.29.17",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "packages/babel-cli/package.json",
+    "@babel/cli"
+   ]
+  ],
+  "mapped": "babel/babel",
+  "declared": "babel/babel",
+  "score69": "6.9",
+  "gh_status": 200,
+  "canon": "babel/babel",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|lint-staged|17.7.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "lint-staged"
+   ]
+  ],
+  "mapped": "lint-staged/lint-staged",
+  "declared": "lint-staged/lint-staged",
+  "score69": "",
+  "gh_status": 200,
+  "canon": "lint-staged/lint-staged",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|gulp|5.0.1",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "gulp"
+   ]
+  ],
+  "mapped": "gulpjs/gulp",
+  "declared": "gulpjs/gulp",
+  "score69": "4.3",
+  "gh_status": 200,
+  "canon": "gulpjs/gulp",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|sass-loader|17.1.1",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "sass-loader"
+   ]
+  ],
+  "mapped": "webpack/sass-loader",
+  "declared": "webpack/sass-loader",
+  "score69": "",
+  "gh_status": 200,
+  "canon": "webpack/sass-loader",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "NPM|commander|15.1.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "package.json",
+    "commander"
+   ]
+  ],
+  "mapped": "tj/commander.js",
+  "declared": "tj/commander.js",
+  "score69": "7.8",
+  "gh_status": 200,
+  "canon": "tj/commander.js",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|numpy|2.5.4",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "numpy"
+   ]
+  ],
+  "mapped": "numpy/numpy",
+  "declared": "numpy/numpy",
+  "score69": "8.7",
+  "gh_status": 200,
+  "canon": "numpy/numpy",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|requests|2.34.2",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "requests"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ],
+  "mapped": "psf/requests",
+  "declared": "psf/requests",
+  "score69": "7.7",
+  "gh_status": 200,
+  "canon": "psf/requests",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|pytest|9.2.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "pytest"
+   ]
+  ],
+  "mapped": "pytest-dev/pytest",
+  "declared": "pytest-dev/pytest",
+  "score69": "7.9",
+  "gh_status": 200,
+  "canon": "pytest-dev/pytest",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|pandas|3.1.1",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "pandas"
+   ]
+  ],
+  "mapped": "pandas-dev/pandas",
+  "declared": "pandas-dev/pandas",
+  "score69": "7.3",
+  "gh_status": 200,
+  "canon": "pandas-dev/pandas",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|matplotlib|3.11.2",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "matplotlib"
+   ]
+  ],
+  "mapped": "matplotlib/matplotlib",
+  "declared": "matplotlib/matplotlib",
+  "score69": "9.1",
+  "gh_status": 200,
+  "canon": "matplotlib/matplotlib",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|scipy|1.18.1",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "scipy"
+   ]
+  ],
+  "mapped": "scipy/scipy",
+  "declared": "scipy/scipy",
+  "score69": "7",
+  "gh_status": 200,
+  "canon": "scipy/scipy",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|pytest-cov|7.1.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "pytest-cov"
+   ]
+  ],
+  "mapped": "pytest-dev/pytest-cov",
+  "declared": "pytest-dev/pytest-cov",
+  "score69": "5.3",
+  "gh_status": 200,
+  "canon": "pytest-dev/pytest-cov",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|tqdm|4.70.1",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "tqdm"
+   ]
+  ],
+  "mapped": "tqdm/tqdm",
+  "declared": "tqdm/tqdm",
+  "score69": "5.9",
+  "gh_status": 200,
+  "canon": "tqdm/tqdm",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|click|8.5.1",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "click"
+   ]
+  ],
+  "mapped": "pallets/click",
+  "declared": "pallets/click",
+  "score69": "",
+  "gh_status": 200,
+  "canon": "pallets/click",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|pydantic|2.14.3",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "pydantic"
+   ]
+  ],
+  "mapped": "pydantic/pydantic",
+  "declared": "pydantic/pydantic",
+  "score69": "6.8",
+  "gh_status": 200,
+  "canon": "pydantic/pydantic",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|black|26.10.1",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "black"
+   ]
+  ],
+  "mapped": "psf/black",
+  "declared": "psf/black",
+  "score69": "7.9",
+  "gh_status": 200,
+  "canon": "psf/black",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|scikit-learn|1.9.1",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "scikit-learn"
+   ]
+  ],
+  "mapped": "scikit-learn/scikit-learn",
+  "declared": "scikit-learn/scikit-learn",
+  "score69": "9.4",
+  "gh_status": 200,
+  "canon": "scikit-learn/scikit-learn",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|pyyaml|6.0.3",
+  "outcome": "plausible: repo files mention the name (generated or removed package) @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ],
+  "mapped": "yaml/pyyaml",
+  "declared": "yaml/pyyaml",
+  "score69": "5.1",
+  "gh_status": 200,
+  "canon": "yaml/pyyaml",
+  "declared_canon": null,
+  "flag": true
+ },
+ {
+  "key": "PYPI|flake8|7.5.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "setup.cfg",
+    "flake8"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ],
+  "mapped": "pycqa/flake8",
+  "declared": "pycqa/flake8",
+  "score69": "5",
+  "gh_status": 200,
+  "canon": "PyCQA/flake8",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|setuptools|84.2.1",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "setuptools"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ],
+  "mapped": "pypa/setuptools",
+  "declared": "pypa/setuptools",
+  "score69": "4.7",
+  "gh_status": 200,
+  "canon": "pypa/setuptools",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|typing-extensions|4.16.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "typing_extensions"
+   ]
+  ],
+  "mapped": "python/typing_extensions",
+  "declared": "python/typing_extensions",
+  "score69": "8.7",
+  "gh_status": 200,
+  "canon": "python/typing_extensions",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|sphinx|9.2.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "Sphinx"
+   ]
+  ],
+  "mapped": "sphinx-doc/sphinx",
+  "declared": "sphinx-doc/sphinx",
+  "score69": "5.8",
+  "gh_status": 200,
+  "canon": "sphinx-doc/sphinx",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|torch|2.15.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "torch"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ],
+  "mapped": "pytorch/pytorch",
+  "declared": "pytorch/pytorch",
+  "score69": "",
+  "gh_status": 200,
+  "canon": "pytorch/pytorch",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|six|1.17.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "six"
+   ]
+  ],
+  "mapped": "benjaminp/six",
+  "declared": "benjaminp/six",
+  "score69": "3.7",
+  "gh_status": 200,
+  "canon": "benjaminp/six",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|mypy|2.4.1",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "mypy"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ],
+  "mapped": "python/mypy",
+  "declared": "python/mypy",
+  "score69": "6.8",
+  "gh_status": 200,
+  "canon": "python/mypy",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|python-dateutil|4.0.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "python-dateutil"
+   ]
+  ],
+  "mapped": "dateutil/dateutil",
+  "declared": "dateutil/dateutil",
+  "score69": "6.6",
+  "gh_status": 200,
+  "canon": "dateutil/dateutil",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|beautifulsoup4|4.15.0",
+  "outcome": "no repo mapped",
+  "detail": null,
+  "mapped": null,
+  "declared": null,
+  "score69": "",
+  "declared_canon": null,
+  "flag": true
+ },
+ {
+  "key": "PYPI|coverage|7.17.2",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    "coverage"
+   ]
+  ],
+  "mapped": "coveragepy/coveragepy",
+  "declared": "coveragepy/coveragepy",
+  "score69": "",
+  "gh_status": 200,
+  "canon": "coveragepy/coveragepy",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|twine|7.0.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "twine"
+   ]
+  ],
+  "mapped": "pypa/twine",
+  "declared": "pypa/twine",
+  "score69": "7.3",
+  "gh_status": 200,
+  "canon": "pypa/twine",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|urllib3|2.8.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "urllib3"
+   ],
+   [
+    "setup.cfg",
+    null
+   ]
+  ],
+  "mapped": "urllib3/urllib3",
+  "declared": "urllib3/urllib3",
+  "score69": "8.7",
+  "gh_status": 200,
+  "canon": "urllib3/urllib3",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|rich|15.0.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "rich"
+   ]
+  ],
+  "mapped": "textualize/rich",
+  "declared": "textualize/rich",
+  "score69": "6.4",
+  "gh_status": 200,
+  "canon": "Textualize/rich",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|pre-commit|4.7.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "setup.cfg",
+    "pre_commit"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ],
+  "mapped": "pre-commit/pre-commit",
+  "declared": "pre-commit/pre-commit",
+  "score69": "4.5",
+  "gh_status": 200,
+  "canon": "pre-commit/pre-commit",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|isort|9.0.2",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "isort"
+   ]
+  ],
+  "mapped": "pycqa/isort",
+  "declared": "pycqa/isort",
+  "score69": "5.8",
+  "gh_status": 200,
+  "canon": "PyCQA/isort",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|aiohttp|3.14.5",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "aiohttp"
+   ],
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ],
+  "mapped": "aio-libs/aiohttp",
+  "declared": "aio-libs/aiohttp",
+  "score69": "6.7",
+  "gh_status": 200,
+  "canon": "aio-libs/aiohttp",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|packaging|26.3.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "packaging"
+   ]
+  ],
+  "mapped": "pypa/packaging",
+  "declared": "pypa/packaging",
+  "score69": "8.8",
+  "gh_status": 200,
+  "canon": "pypa/packaging",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|importlib-metadata|10.2.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "importlib_metadata"
+   ]
+  ],
+  "mapped": "python/importlib_metadata",
+  "declared": "python/importlib_metadata",
+  "score69": "5.5",
+  "gh_status": 200,
+  "canon": "python/importlib_metadata",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|sphinx-rtd-theme|3.1.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "setup.cfg",
+    "sphinx_rtd_theme"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ],
+  "mapped": "readthedocs/sphinx_rtd_theme",
+  "declared": "readthedocs/sphinx_rtd_theme",
+  "score69": "2.9",
+  "gh_status": 200,
+  "canon": "readthedocs/sphinx_rtd_theme",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|pillow|13.0.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "pillow"
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ],
+  "mapped": "python-pillow/pillow",
+  "declared": "python-pillow/pillow",
+  "score69": "6.9",
+  "gh_status": 200,
+  "canon": "python-pillow/Pillow",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|python-dotenv|1.2.4",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "python-dotenv"
+   ]
+  ],
+  "mapped": "theskumar/python-dotenv",
+  "declared": "theskumar/python-dotenv",
+  "score69": "6.5",
+  "gh_status": 200,
+  "canon": "theskumar/python-dotenv",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|wheel|0.48.0",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "wheel"
+   ]
+  ],
+  "mapped": "pypa/wheel",
+  "declared": "pypa/wheel",
+  "score69": "4.9",
+  "gh_status": 200,
+  "canon": "pypa/wheel",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|lxml|6.1.3",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    "lxml"
+   ]
+  ],
+  "mapped": "lxml/lxml",
+  "declared": "lxml/lxml",
+  "score69": "5.7",
+  "gh_status": 200,
+  "canon": "lxml/lxml",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|jinja2|3.1.6",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "Jinja2"
+   ]
+  ],
+  "mapped": "pallets/jinja",
+  "declared": "pallets/jinja",
+  "score69": "",
+  "gh_status": 200,
+  "canon": "pallets/jinja",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|psutil|7.2.2",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    "psutil"
+   ]
+  ],
+  "mapped": "giampaolo/psutil",
+  "declared": "giampaolo/psutil",
+  "score69": "5.2",
+  "gh_status": 200,
+  "canon": "giampaolo/psutil",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|boto3|1.44.4",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.cfg",
+    null
+   ],
+   [
+    "setup.py",
+    "boto3"
+   ]
+  ],
+  "mapped": "boto/boto3",
+  "declared": "boto/boto3",
+  "score69": "7.4",
+  "gh_status": 200,
+  "canon": "boto/boto3",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|certifi|2026.10.23",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    "certifi"
+   ]
+  ],
+  "mapped": "certifi/python-certifi",
+  "declared": "certifi/python-certifi",
+  "score69": "",
+  "gh_status": 200,
+  "canon": "certifi/python-certifi",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|httpx|0.28.1",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "httpx"
+   ]
+  ],
+  "mapped": "encode/httpx",
+  "declared": "encode/httpx",
+  "score69": "5.6",
+  "gh_status": 200,
+  "canon": "encode/httpx",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|seaborn|0.13.2",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "seaborn"
+   ]
+  ],
+  "mapped": "mwaskom/seaborn",
+  "declared": "mwaskom/seaborn",
+  "score69": "5.2",
+  "gh_status": 200,
+  "canon": "mwaskom/seaborn",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|pytz|2026.6.0",
+  "outcome": "match elsewhere in repo @HEAD",
+  "detail": "src/setup.py",
+  "mapped": "stub42/pytz",
+  "declared": "stub42/pytz",
+  "score69": "5.1",
+  "gh_status": 200,
+  "canon": "stub42/pytz",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|opencv-python|4.14.0.94",
+  "outcome": "plausible: repo files mention the name (generated or removed package) @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    null
+   ],
+   [
+    "setup.py",
+    null
+   ]
+  ],
+  "mapped": "opencv/opencv-python",
+  "declared": "opencv/opencv-python",
+  "score69": "4.8",
+  "gh_status": 200,
+  "canon": "opencv/opencv-python",
+  "declared_canon": null,
+  "flag": true
+ },
+ {
+  "key": "PYPI|colorama|0.4.6",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "colorama"
+   ]
+  ],
+  "mapped": "tartley/colorama",
+  "declared": "tartley/colorama",
+  "score69": "4.1",
+  "gh_status": 200,
+  "canon": "tartley/colorama",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|cryptography|51.0.1",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "cryptography"
+   ]
+  ],
+  "mapped": "pyca/cryptography",
+  "declared": "pyca/cryptography",
+  "score69": "8.5",
+  "gh_status": 200,
+  "canon": "pyca/cryptography",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|tox|4.67.13",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "tox"
+   ]
+  ],
+  "mapped": "tox-dev/tox",
+  "declared": "tox-dev/tox",
+  "score69": "8.2",
+  "gh_status": 200,
+  "canon": "tox-dev/tox",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|pylint|4.1.3",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "pylint"
+   ]
+  ],
+  "mapped": "pylint-dev/pylint",
+  "declared": "pylint-dev/pylint",
+  "score69": "8.1",
+  "gh_status": 200,
+  "canon": "pylint-dev/pylint",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "PYPI|build|1.6.1",
+  "outcome": "match @HEAD",
+  "detail": [
+   [
+    "pyproject.toml",
+    "build"
+   ]
+  ],
+  "mapped": "pypa/build",
+  "declared": "pypa/build",
+  "score69": "7.3",
+  "gh_status": 200,
+  "canon": "pypa/build",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|serde|1.0.210",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "serde/Cargo.toml",
+    "serde"
+   ]
+  ],
+  "mapped": "serde-rs/serde",
+  "declared": "serde-rs/serde",
+  "score69": "5.2",
+  "gh_status": 200,
+  "canon": "serde-rs/serde",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|serde_json|1.0.143",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "serde_json"
+   ]
+  ],
+  "mapped": "serde-rs/json",
+  "declared": "serde-rs/json",
+  "score69": "6.5",
+  "gh_status": 200,
+  "canon": "serde-rs/json",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|log|0.4.17",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "log"
+   ]
+  ],
+  "mapped": "rust-lang/log",
+  "declared": "rust-lang/log",
+  "score69": "7.2",
+  "gh_status": 200,
+  "canon": "rust-lang/log",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|thiserror|2.0.16",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "thiserror"
+   ]
+  ],
+  "mapped": "dtolnay/thiserror",
+  "declared": "dtolnay/thiserror",
+  "score69": "5",
+  "gh_status": 200,
+  "canon": "dtolnay/thiserror",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|anyhow|1.0.99",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "anyhow"
+   ]
+  ],
+  "mapped": "dtolnay/anyhow",
+  "declared": "dtolnay/anyhow",
+  "score69": "5.1",
+  "gh_status": 200,
+  "canon": "dtolnay/anyhow",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|rand|0.8.8",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "rand"
+   ]
+  ],
+  "mapped": "rust-random/rand",
+  "declared": "rust-random/rand",
+  "score69": "6",
+  "gh_status": 200,
+  "canon": "rust-random/rand",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|futures|0.3.34",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "futures/Cargo.toml",
+    "futures"
+   ]
+  ],
+  "mapped": "rust-lang/futures-rs",
+  "declared": "rust-lang/futures-rs",
+  "score69": "6.6",
+  "gh_status": 200,
+  "canon": "rust-lang/futures-rs",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|chrono|0.4.44",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "chrono"
+   ]
+  ],
+  "mapped": "chronotope/chrono",
+  "declared": "chronotope/chrono",
+  "score69": "5.2",
+  "gh_status": 200,
+  "canon": "chronotope/chrono",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|lazy_static|1.5.1",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "lazy_static"
+   ]
+  ],
+  "mapped": "rust-lang-nursery/lazy-static.rs",
+  "declared": "rust-lang-nursery/lazy-static.rs",
+  "score69": "5.6",
+  "gh_status": 200,
+  "canon": "rust-lang-nursery/lazy-static.rs",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|regex|1.8.4",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "regex"
+   ]
+  ],
+  "mapped": "rust-lang/regex",
+  "declared": "rust-lang/regex",
+  "score69": "5.9",
+  "gh_status": 200,
+  "canon": "rust-lang/regex",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|reqwest|0.11.23",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "reqwest"
+   ]
+  ],
+  "mapped": "seanmonstar/reqwest",
+  "declared": "seanmonstar/reqwest",
+  "score69": "5",
+  "gh_status": 200,
+  "canon": "seanmonstar/reqwest",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|quote|1.0.40",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "quote"
+   ]
+  ],
+  "mapped": "dtolnay/quote",
+  "declared": "dtolnay/quote",
+  "score69": "4.3",
+  "gh_status": 200,
+  "canon": "dtolnay/quote",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|env_logger|0.10.2",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "env_logger"
+   ]
+  ],
+  "mapped": "rust-cli/env_logger",
+  "declared": "rust-cli/env_logger",
+  "score69": "6.9",
+  "gh_status": 200,
+  "canon": "rust-cli/env_logger",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|serde_derive|1.0.210",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "serde_derive/Cargo.toml",
+    "serde_derive"
+   ]
+  ],
+  "mapped": "serde-rs/serde",
+  "declared": "serde-rs/serde",
+  "score69": "5.2",
+  "gh_status": 200,
+  "canon": "serde-rs/serde",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|libc|0.2.191",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "libc"
+   ]
+  ],
+  "mapped": "rust-lang/libc",
+  "declared": "rust-lang/libc",
+  "score69": "7.7",
+  "gh_status": 200,
+  "canon": "rust-lang/libc",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|proc-macro2|1.0.107",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "proc-macro2"
+   ]
+  ],
+  "mapped": "dtolnay/proc-macro2",
+  "declared": "dtolnay/proc-macro2",
+  "score69": "5.1",
+  "gh_status": 200,
+  "canon": "dtolnay/proc-macro2",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|tracing|0.1.44",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "tracing/Cargo.toml",
+    "tracing"
+   ]
+  ],
+  "mapped": "tokio-rs/tracing",
+  "declared": "tokio-rs/tracing",
+  "score69": "5.8",
+  "gh_status": 200,
+  "canon": "tokio-rs/tracing",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|url|2.5.8",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "url/Cargo.toml",
+    "url"
+   ]
+  ],
+  "mapped": "servo/rust-url",
+  "declared": "servo/rust-url",
+  "score69": "6.8",
+  "gh_status": 200,
+  "canon": "servo/rust-url",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|async-trait|0.1.89",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "async-trait"
+   ]
+  ],
+  "mapped": "dtolnay/async-trait",
+  "declared": "dtolnay/async-trait",
+  "score69": "4.2",
+  "gh_status": 200,
+  "canon": "dtolnay/async-trait",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|once_cell|1.19.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "once_cell"
+   ]
+  ],
+  "mapped": "matklad/once_cell",
+  "declared": "matklad/once_cell",
+  "score69": "4",
+  "gh_status": 200,
+  "canon": "matklad/once_cell",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|itertools|0.15.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "itertools"
+   ]
+  ],
+  "mapped": "rust-itertools/itertools",
+  "declared": "rust-itertools/itertools",
+  "score69": "5.4",
+  "gh_status": 200,
+  "canon": "rust-itertools/itertools",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|criterion|0.5.1",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "criterion"
+   ]
+  ],
+  "mapped": "criterion-rs/criterion.rs",
+  "declared": "bheisler/criterion.rs",
+  "score69": "",
+  "gh_status": 200,
+  "canon": "criterion-rs/criterion.rs",
+  "declared_canon": "bheisler/criterion.rs",
+  "flag": true
+ },
+ {
+  "key": "CARGO|tempfile|3.27.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "tempfile"
+   ]
+  ],
+  "mapped": "stebalien/tempfile",
+  "declared": "stebalien/tempfile",
+  "score69": "6.2",
+  "gh_status": 200,
+  "canon": "Stebalien/tempfile",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|base64|0.22.1",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "base64"
+   ]
+  ],
+  "mapped": "marshallpierce/rust-base64",
+  "declared": "marshallpierce/rust-base64",
+  "score69": "5.6",
+  "gh_status": 200,
+  "canon": "marshallpierce/rust-base64",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|uuid|1.18.1",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "uuid"
+   ]
+  ],
+  "mapped": "uuid-rs/uuid",
+  "declared": "uuid-rs/uuid",
+  "score69": "5.8",
+  "gh_status": 200,
+  "canon": "uuid-rs/uuid",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|hex|0.4.3",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "hex"
+   ]
+  ],
+  "mapped": "kokakiwi/rust-hex",
+  "declared": "kokakiwi/rust-hex",
+  "score69": "4.4",
+  "gh_status": 200,
+  "canon": "KokaKiwi/rust-hex",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|num-traits|0.2.19",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "num-traits"
+   ]
+  ],
+  "mapped": "rust-num/num-traits",
+  "declared": "rust-num/num-traits",
+  "score69": "3.8",
+  "gh_status": 200,
+  "canon": "rust-num/num-traits",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|hyper|1.13.1",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "hyper"
+   ]
+  ],
+  "mapped": "hyperium/hyper",
+  "declared": "hyperium/hyper",
+  "score69": "5.9",
+  "gh_status": 200,
+  "canon": "hyperium/hyper",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|byteorder|1.5.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "byteorder"
+   ]
+  ],
+  "mapped": "burntsushi/byteorder",
+  "declared": "burntsushi/byteorder",
+  "score69": "4",
+  "gh_status": 200,
+  "canon": "BurntSushi/byteorder",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|structopt|0.3.26",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "structopt"
+   ]
+  ],
+  "mapped": "texitoi/structopt",
+  "declared": "texitoi/structopt",
+  "score69": "2.7",
+  "gh_status": 200,
+  "canon": "TeXitoi/structopt",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|tracing-subscriber|0.3.19",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "tracing-subscriber/Cargo.toml",
+    "tracing-subscriber"
+   ]
+  ],
+  "mapped": "tokio-rs/tracing",
+  "declared": "tokio-rs/tracing",
+  "score69": "5.8",
+  "gh_status": 200,
+  "canon": "tokio-rs/tracing",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|rayon|1.12.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "rayon"
+   ]
+  ],
+  "mapped": "rayon-rs/rayon",
+  "declared": "rayon-rs/rayon",
+  "score69": "4.3",
+  "gh_status": 200,
+  "canon": "rayon-rs/rayon",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|sha2|0.11.1",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "sha2/Cargo.toml",
+    "sha2"
+   ]
+  ],
+  "mapped": "rustcrypto/hashes",
+  "declared": "rustcrypto/hashes",
+  "score69": "5",
+  "gh_status": 200,
+  "canon": "RustCrypto/hashes",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|time|0.3.36",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "time/Cargo.toml",
+    "time"
+   ]
+  ],
+  "mapped": "time-rs/time",
+  "declared": "time-rs/time",
+  "score69": "5.7",
+  "gh_status": 200,
+  "canon": "time-rs/time",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|failure|0.1.8",
+  "outcome": "match @HEAD (published commit not in repo)",
+  "detail": [
+   [
+    "Cargo.toml",
+    "failure"
+   ]
+  ],
+  "mapped": "rust-lang-nursery/failure",
+  "declared": "rust-lang-nursery/failure",
+  "score69": "2.8",
+  "gh_status": 200,
+  "canon": "rust-lang-deprecated/failure",
+  "declared_canon": null,
+  "flag": true
+ },
+ {
+  "key": "CARGO|bincode|3.0.0",
+  "outcome": "no match: no manifest found @HEAD (published commit not in repo)",
+  "detail": [],
+  "mapped": "bincode-org/bincode",
+  "declared": "bincode-org/bincode",
+  "score69": "",
+  "gh_status": 200,
+  "canon": "bincode-org/bincode",
+  "declared_canon": null,
+  "flag": true
+ },
+ {
+  "key": "CARGO|bitflags|2.9.4",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "bitflags"
+   ]
+  ],
+  "mapped": "bitflags/bitflags",
+  "declared": "bitflags/bitflags",
+  "score69": "",
+  "gh_status": 200,
+  "canon": "bitflags/bitflags",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|parking_lot|0.12.5",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "parking_lot"
+   ]
+  ],
+  "mapped": "amanieu/parking_lot",
+  "declared": "amanieu/parking_lot",
+  "score69": "4",
+  "gh_status": 200,
+  "canon": "Amanieu/parking_lot",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|colored|3.1.1",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "colored"
+   ]
+  ],
+  "mapped": "mackwic/colored",
+  "declared": "mackwic/colored",
+  "score69": "3.8",
+  "gh_status": 200,
+  "canon": "colored-rs/colored",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|serde_yaml|0.9.34+deprecated",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "serde_yaml"
+   ]
+  ],
+  "mapped": "dtolnay/serde-yaml",
+  "declared": "dtolnay/serde-yaml",
+  "score69": "4.7",
+  "gh_status": 200,
+  "canon": "dtolnay/serde-yaml",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|futures-util|0.2.1",
+  "outcome": "match elsewhere in repo @HEAD",
+  "detail": "futures-util/Cargo.toml",
+  "mapped": "rust-lang/futures-rs",
+  "declared": "rust-lang-nursery/futures-rs",
+  "score69": "6.6",
+  "gh_status": 200,
+  "canon": "rust-lang/futures-rs",
+  "declared_canon": "rust-lang/futures-rs",
+  "flag": false
+ },
+ {
+  "key": "CARGO|dirs|7.0.0",
+  "outcome": "no repo mapped",
+  "detail": null,
+  "mapped": null,
+  "declared": null,
+  "score69": "",
+  "declared_canon": null,
+  "flag": true
+ },
+ {
+  "key": "CARGO|image|0.24.7",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "image"
+   ]
+  ],
+  "mapped": "image-rs/image",
+  "declared": "image-rs/image",
+  "score69": "6.2",
+  "gh_status": 200,
+  "canon": "image-rs/image",
+  "declared_canon": null,
+  "flag": false
+ },
+ {
+  "key": "CARGO|walkdir|2.5.0",
+  "outcome": "match @commit",
+  "detail": [
+   [
+    "Cargo.toml",
+    "walkdir"
+   ]
+  ],
+  "mapped": "burntsushi/walkdir",
+  "declared": "burntsushi/walkdir",
+  "score69": "4.2",
+  "gh_status": 200,
+  "canon": "BurntSushi/walkdir",
+  "declared_canon": null,
+  "flag": false
+ }
+]

@@ -113,3 +113,24 @@ Effect on question 2 (rerun.py, now including these 13): Cargo has only 2 well-s
 its shares do not change (worst case C adds 1 at t<1, t<2). Per dependency the weak flags do move:
 at t<4 sha1, regex-automata and the criterion crates become weak; at t<5 rand_hc and rand_pcg stop
 being weak.
+
+## Root packages (roots_check.py, 2026-12-15)
+The 140 roots in #69's roots.csv (44 Cargo, 47 npm, 49 PyPI) through the same check.
+137 have a mapped repo: 71 verified at the published commit, 55 match at HEAD only (all PyPI and
+crates/packages without a published commit), 3 match elsewhere in the repo, 3 plausible
+(typescript, pyyaml, opencv-python: name only in build files), 2 not found (babel-core 6.26.3,
+babel-cli 6.26.0: Babel 6, removed from babel/babel). Hand-checked:
+- typescript@7.0.2: built from microsoft/typescript-go (see above); the only root whose fix
+  changes the well-scored set.
+- prettier@3.9.10 (6.0) and eslint-config-prettier@9.1.2 (4.5): npm `gitHead` is not in the repo
+  (prettier's 3.9.10 tag points to 1172b82c, the published gitHead is bd676aae). The release was
+  made from a commit that was never pushed, so `gitHead` alone cannot always pin a release.
+- bincode@3.0.0: a tombstone release (README says development ceased; lib.rs is only a compile
+  error), repo archived. #69 picks the latest version with a graph, so this root measures a crate
+  with no code. It had no Scorecard result in #69, so it was not in the well-scored set.
+- criterion@0.5.1: own Cargo.toml says bheisler/criterion.rs (3.6), deps.dev says
+  criterion-rs/criterion.rs (no result). Below 7 either way.
+- failure@0.1.8 (2.8): deprecated crate, published commit not in rust-lang-nursery/failure.
+
+Effect on question 2: none beyond typescript, because every other flagged root scores below 7 or
+has no result under either mapping.

@@ -1,0 +1,31 @@
+   1  CARGO | match @HEAD (published commit not in repo)
+  40  CARGO | match @commit
+   1  CARGO | match elsewhere in repo @HEAD
+   1  CARGO | no match: no manifest found @HEAD (published commit not in repo)
+   1  CARGO | no repo mapped
+   1  CARGO | own metadata names a different repo
+  10  NPM | match @HEAD
+   2  NPM | match @HEAD (published commit not in repo)
+  30  NPM | match @commit
+   1  NPM | match elsewhere in repo @HEAD
+   1  NPM | match elsewhere in repo @commit
+   2  NPM | no match: manifest names another package @HEAD
+   1  NPM | plausible: repo files mention the name (generated or removed package) @HEAD (published commit not in repo)
+  45  PYPI | match @HEAD
+   1  PYPI | match elsewhere in repo @HEAD
+   1  PYPI | no repo mapped
+   2  PYPI | plausible: repo files mention the name (generated or removed package) @HEAD
+
+## needs a look
+   NPM|typescript|7.0.2 | microsoft/typescript | own: microsoft/typescript | plausible: repo files mention the name (generated or removed package) @HEAD (published commit not in repo) | #69 score 7.3
+   NPM|prettier|3.9.10 | prettier/prettier | own: prettier/prettier | match @HEAD (published commit not in repo) | #69 score 6
+   NPM|babel-core|6.26.3 | babel/babel | own: babel/babel | no match: manifest names another package @HEAD | #69 score 6.9
+   NPM|eslint-config-prettier|9.1.2 | prettier/eslint-config-prettier | own: prettier/eslint-config-prettier | match @HEAD (published commit not in repo) | #69 score 4.5
+   NPM|babel-cli|6.26.0 | babel/babel | own: babel/babel | no match: manifest names another package @HEAD | #69 score 6.9
+   PYPI|pyyaml|6.0.3 | yaml/pyyaml | own: yaml/pyyaml | plausible: repo files mention the name (generated or removed package) @HEAD | #69 score 5.1
+   PYPI|beautifulsoup4|4.15.0 | None | own: None | no repo mapped | #69 score 
+   PYPI|opencv-python|4.14.0.94 | opencv/opencv-python | own: opencv/opencv-python | plausible: repo files mention the name (generated or removed package) @HEAD | #69 score 4.8
+   CARGO|criterion|0.5.1 | criterion-rs/criterion.rs | own: bheisler/criterion.rs | match @commit | #69 score 
+   CARGO|failure|0.1.8 | rust-lang-nursery/failure | own: rust-lang-nursery/failure | match @HEAD (published commit not in repo) | #69 score 2.8
+   CARGO|bincode|3.0.0 | bincode-org/bincode | own: bincode-org/bincode | no match: no manifest found @HEAD (published commit not in repo) | #69 score 
+   CARGO|dirs|7.0.0 | None | own: None | no repo mapped | #69 score 
