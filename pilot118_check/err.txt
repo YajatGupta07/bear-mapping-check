@@ -1,0 +1,1 @@
+5392 links Counter({'NPM': 2794, 'CARGO': 1738, 'PYPI': 860})

@@ -1,0 +1,78 @@
+[
+ {
+  "system": "CARGO",
+  "name": "wasm-bindgen-backend",
+  "version": "0.2.69",
+  "repo": "github.com/wasm-bindgen/wasm-bindgen",
+  "canon": "wasm-bindgen/wasm-bindgen",
+  "outcome": "no match: manifest names another package @HEAD",
+  "detail": [
+   [
+    "Cargo.toml",
+    "wasm-bindgen"
+   ]
+  ],
+  "declared": "rustwasm/wasm-bindgen",
+  "provenance": "UNVERIFIED_METADATA"
+ },
+ {
+  "system": "NPM",
+  "name": "client-only",
+  "version": "0.0.1",
+  "repo": "github.com/facebook/react",
+  "canon": "react/react",
+  "outcome": "no match: no manifest found @HEAD",
+  "detail": [
+   [
+    "package.json",
+    null
+   ]
+  ],
+  "declared": null,
+  "provenance": null
+ },
+ {
+  "system": "PYPI",
+  "name": "microsoft-kiota-abstractions",
+  "version": "1.19.1",
+  "repo": "github.com/microsoft/kiota",
+  "canon": "microsoft/kiota",
+  "outcome": "no match: no manifest found @HEAD",
+  "detail": [],
+  "declared": "microsoft/kiota-python",
+  "provenance": "UNVERIFIED_METADATA"
+ },
+ {
+  "system": "PYPI",
+  "name": "microsoft-kiota-authentication-azure",
+  "version": "1.19.1",
+  "repo": "github.com/microsoft/kiota",
+  "canon": "microsoft/kiota",
+  "outcome": "no match: no manifest found @HEAD",
+  "detail": [],
+  "declared": "microsoft/kiota-python",
+  "provenance": "UNVERIFIED_METADATA"
+ },
+ {
+  "system": "PYPI",
+  "name": "microsoft-kiota-http",
+  "version": "1.19.1",
+  "repo": "github.com/microsoft/kiota",
+  "canon": "microsoft/kiota",
+  "outcome": "no match: no manifest found @HEAD",
+  "detail": [],
+  "declared": "microsoft/kiota-python",
+  "provenance": "UNVERIFIED_METADATA"
+ },
+ {
+  "system": "PYPI",
+  "name": "tbb",
+  "version": "2023.2.0",
+  "repo": "github.com/oneapi-src/onetbb",
+  "canon": "uxlfoundation/oneTBB",
+  "outcome": "no match: no manifest found @HEAD",
+  "detail": [],
+  "declared": null,
+  "provenance": "UNVERIFIED_METADATA"
+ }
+]

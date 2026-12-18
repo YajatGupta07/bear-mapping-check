@@ -1,0 +1,8 @@
+bundled nodes: 966 in 11 roots; recorded advisory counts: {'0': 966}
+no repo link: 113
+distinct real packages: 691; with OSV advisories under the real name: 31
+  github-release-notes: 18 packages, 59 advisories, e.g. [('ajv', '6.12.6'), ('ansi-regex', '3.0.0'), ('ansi-regex', '4.1.0')]
+  grunt-contrib-nodeunit: 11 packages, 25 advisories, e.g. [('@babel/core', '7.23.6'), ('@babel/helpers', '7.23.6'), ('brace-expansion', '1.1.11')]
+  npm: 3 packages, 28 advisories, e.g. [('glob', '13.0.6'), ('minimatch', '10.2.5'), ('tar', '7.5.22')]
+  semantic-release: 3 packages, 28 advisories, e.g. [('glob', '13.0.6'), ('minimatch', '10.2.5'), ('tar', '7.5.22')]
+  zuul: 2 packages, 3 advisories, e.g. [('form-data', '0.0.3'), ('mime', '1.2.7')]

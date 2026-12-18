@@ -1,0 +1,17 @@
+ 1608  CARGO  match
+  120  CARGO  match elsewhere in repo
+    3  CARGO  no match: manifest names another package
+    4  CARGO  no match: no manifest found
+    3  CARGO  repo unavailable
+ 2123  NPM    match
+  303  NPM    match elsewhere in repo
+  304  NPM    no match: manifest names another package
+   34  NPM    no match: no manifest found
+   12  NPM    plausible: repo files mention the name (generated or removed package)
+   18  NPM    repo unavailable
+  625  PYPI   match
+  120  PYPI   match elsewhere in repo
+    5  PYPI   no match: manifest names another package
+   80  PYPI   no match: no manifest found
+   28  PYPI   plausible: repo files mention the name (generated or removed package)
+    2  PYPI   repo unavailable
