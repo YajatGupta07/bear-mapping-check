@@ -183,3 +183,54 @@ Packages with fewer weekly downloads (2026-12-07..13) than dependent packages:
 - tail    11/100
 Example: db73 has 37,981 dependent packages and 32 downloads that week. So sampling the "top N
 by dependents" (one option in #44) pulls in these packages, about a quarter of npm's top band here.
+
+## wg-bear#118 pilot data (check118.py, 2026-12-18)
+
+Input: nishantharkut/scorecard-inherited-risk-pilot at e80892f, snapshots
+`2026-12-17-npm-pypi-top5000` and `2026-12-17-cargo-top5000-lock`. Links checked: dependencies of
+roots whose own repo scores 7 or more (npm/PyPI one link per package and repo, newest version;
+Cargo one per version). recompute118.py reproduces #118's medians first: npm 65% (47 roots),
+PyPI 17% (76), Cargo 53% (44). The non-lock Cargo snapshot gives 50% over 23 roots, so the
+headline Cargo figure comes from the lock snapshot.
+
+| ecosystem | match | elsewhere in repo | no match | plausible | unavailable |
+|---|---|---|---|---|---|
+| NPM | 2123 | 303 | 338 | 12 | 18 |
+| PYPI | 625 | 120 | 85 | 28 | 2 |
+| CARGO | 1608 | 120 | 7 | 0 | 3 |
+
+**Most "no match" results are not wrong links** (triage118.py, pilot118_check/left.json):
+- 129 npm links are bundled path names (`npm>12.2.3>tar`), see below.
+- 208 npm, 81 PyPI and 6 Cargo packages declare the same repo themselves (monorepos past the
+  300-manifest limit, generated binding packages, removed packages).
+- Left after that, wrong repo: 3 PyPI packages, `microsoft-kiota-abstractions`,
+  `-authentication-azure` and `-http`, linked to `microsoft/kiota` instead of
+  `microsoft/kiota-python`. Removing them leaves both medians unchanged (one PyPI root moves).
+- Not counted as wrong: wasm-bindgen (same repo via redirect), tbb (org move), client-only ->
+  facebook/react (no repo declared, unclear).
+- #118 already retries Scorecard with the canonical GitHub name (`scored_via_canonical_name`,
+  1,042 repos), so the casing problem from #101 is handled there.
+
+**Cargo version-level mismatch shows up again.** For 21 crate versions the published commit is not
+in the linked repo, e.g. `sha1@0.6.1` (published from mitsuhiko/sha1-smol, linked to
+RustCrypto/hashes) and `regex-automata@0.1.10`. Full list: bevy-glsl-to-spirv, bit-set, bitvec,
+console_error_panic_hook, ctor, ctr, directories, funty, hex_lit, hyper-timeout, radium,
+rand_hc 0.2.0, rand_pcg 0.9.0, regex-automata 0.1.10, rustc-hash, scoped-env, secp256k1,
+sha1 0.6.1, spirv-types, spirv_headers, strip-ansi-escapes. Not hand-checked one by one; some may be
+rewritten history. Dropping these 21 plus 4 other doubtful links moves the Cargo median 53% -> 52%
+(9 of 44 roots move).
+
+**Bundled npm dependencies always get 0 OSV advisories** (bundled118.py,
+pilot118_check/bundled_report.txt). deps.dev names bundled deps by path (`npm>12.2.3>tar`); #118
+sends that name to OSV unchanged and OSV returns `{}`.
+- `2026-12-17-npm-pypi-top5000/nodes.csv`: 966 such rows in 11 roots, all recorded as 0; 113 also
+  have no repo link.
+- Re-queried with the real name (after the last `>`): 31 of 691 distinct packages have advisories,
+  e.g. `tar@7.5.22` (23) and `glob@13.0.6` (3).
+- Roots affected: github-release-notes (18 packages, 59 advisories), grunt-contrib-nodeunit (11, 25),
+  npm (3, 28), semantic-release (3, 28), zuul (2, 3).
+- Effect on #118's advisory section: semantic-release (score 7.2) becomes a root with an advisory,
+  npm score >= 7 goes from 9 of 53 to 10 of 53; npm/cli (6.9) moves in the below-7 group.
+- Fix: strip up to the last `>` before the OSV query and the repo lookup.
+
+Posted on wg-bear#118: https://github.com/ossf/wg-bear/issues/118#issuecomment-7846337607
