@@ -216,8 +216,32 @@ in the linked repo, e.g. `sha1@0.6.1` (published from mitsuhiko/sha1-smol, linke
 RustCrypto/hashes) and `regex-automata@0.1.10`. Full list: bevy-glsl-to-spirv, bit-set, bitvec,
 console_error_panic_hook, ctor, ctr, directories, funty, hex_lit, hyper-timeout, radium,
 rand_hc 0.2.0, rand_pcg 0.9.0, regex-automata 0.1.10, rustc-hash, scoped-env, secp256k1,
-sha1 0.6.1, spirv-types, spirv_headers, strip-ansi-escapes. Not hand-checked one by one; some may be
-rewritten history. Dropping these 21 plus 4 other doubtful links moves the Cargo median 53% -> 52%
+sha1 0.6.1, spirv-types, spirv_headers, strip-ansi-escapes.
+
+Hand-checked 2026-12-19 (handcheck118.py writes pilot118_check/handcheck.json: published sha1,
+declared repo, GitHub commit lookup in the linked and declared repos, version tags, commit search;
+then release commits and Cargo.toml history read by hand). GitHub does not know any of the 21
+commits in the linked repo's fork network. None is plain rewritten history:
+- **Different project under the same name (1):** `sha1@0.6.1` is mitsuhiko's shim over sha1_smol,
+  published from mitsuhiko/sha1-smol (commit found there). The name later went to RustCrypto, so the
+  link scores a different project's repo for this version.
+- **Published from an older repo, code moved later without that history (6):** `ctr@0.6.0`
+  (RustCrypto/stream-ciphers, now block-modes), `funty@2.0.0` and `radium@0.7.0` (own repos, now
+  in ferrilab/ferrilab), `rand_hc@0.2.0` and `rand_pcg@0.9.0` (rust-random/rand, now rngs),
+  `regex-automata@0.1.10` (BurntSushi/regex-automata, now in rust-lang/regex). Each commit is in the
+  repo the version's own Cargo.toml declares. Same project, current home: link defensible.
+- **Release commit is in the linked repo under another hash (6):** bit-set 0.5.3, hyper-timeout
+  0.5.2, directories 6.0.0, spirv_headers 1.5.0 (same-day "v0.5.3 release" / "Release 0.5.2" /
+  "Release 6.0.0" / "Bump version number" commits that set the version), spirv-types
+  0.4.0-alpha.14 (squash-merged PR #905, tag v0.4.0-alpha.14), rustc-hash 1.1.0 (bump committed six
+  months after publishing, "already published"). Published from a local commit that was amended
+  or squashed before push. Link correct.
+- **Published version never pushed (8):** bevy-glsl-to-spirv 0.2.1, scoped-env 2.1.0 (repo still
+  says 2.0.0), bitvec 1.1.1 (repo says 1.1.0), secp256k1 0.29.100, hex_lit 0.1.1 (repo says
+  0.1.0), strip-ansi-escapes 0.2.1 (repo says 0.2.1-pre), console_error_panic_hook 0.1.7 (repo says
+  0.1.6; 0.1.7 only in an unmerged PR), ctor 0.1.26 (repo got a 0.1.26 bump five months later, after
+  a syn 2 upgrade). Repo link is right, but the released source cannot be matched to any commit in
+  it, so the repo's Scorecard is about code next to, not exactly, what was published. Dropping these 21 plus 4 other doubtful links moves the Cargo median 53% -> 52%
 (9 of 44 roots move).
 
 **Bundled npm dependencies always get 0 OSV advisories** (bundled118.py,

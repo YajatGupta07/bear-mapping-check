@@ -1,0 +1,375 @@
+[
+ {
+  "crate": "bevy-glsl-to-spirv@0.2.1",
+  "linked": "cart/glsl-to-spirv",
+  "declared": "https://github.com/cart/glsl-to-spirv",
+  "sha": "6710477fe27c40e8ce972b66a439b19c189cea82",
+  "path_in_vcs": null,
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: 6710477fe27c40e8ce972b66a439b19c189cea82"
+  },
+  "tags": {},
+  "search": []
+ },
+ {
+  "crate": "bit-set@0.5.3",
+  "linked": "contain-rs/bit-set",
+  "declared": "https://github.com/contain-rs/bit-set",
+  "sha": "9f1d0b3342f1defdd5ac59566dc6cff698d622a2",
+  "path_in_vcs": "",
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: 9f1d0b3342f1defdd5ac59566dc6cff698d622a2"
+  },
+  "tags": {
+   "v0.5.3": "6ecf66b6fd4f31c32b85842545ba3b505e74164a"
+  },
+  "search": []
+ },
+ {
+  "crate": "bitvec@1.1.1",
+  "linked": "ferrilab/bitvec",
+  "declared": "https://github.com/bitvecto-rs/bitvec",
+  "sha": "f90d81cac0eb1dfa24be848405d64f3a321b2502",
+  "path_in_vcs": null,
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: f90d81cac0eb1dfa24be848405d64f3a321b2502"
+  },
+  "in_declared": {
+   "found": false,
+   "why": "No commit found for SHA: f90d81cac0eb1dfa24be848405d64f3a321b2502"
+  },
+  "tags": {},
+  "search": []
+ },
+ {
+  "crate": "console_error_panic_hook@0.1.7",
+  "linked": "rustwasm/console_error_panic_hook",
+  "declared": "https://github.com/rustwasm/console_error_panic_hook",
+  "sha": "f998b08b76655c16b948fc329c26ba563e9b3384",
+  "path_in_vcs": null,
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: f998b08b76655c16b948fc329c26ba563e9b3384"
+  },
+  "tags": {},
+  "search": []
+ },
+ {
+  "crate": "ctor@0.1.26",
+  "linked": "mmastrac/linktime",
+  "declared": "https://github.com/mmastrac/rust-ctor",
+  "sha": "2bb37a7906534dabc3e2edcccdd0617dd329787d",
+  "path_in_vcs": "ctor",
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: 2bb37a7906534dabc3e2edcccdd0617dd329787d"
+  },
+  "in_declared": {
+   "found": false,
+   "why": "No commit found for SHA: 2bb37a7906534dabc3e2edcccdd0617dd329787d"
+  },
+  "tags": {},
+  "search": []
+ },
+ {
+  "crate": "ctr@0.6.0",
+  "linked": "RustCrypto/block-modes",
+  "declared": "https://github.com/RustCrypto/stream-ciphers",
+  "sha": "62a0d1a1165f20d1dd2553e2432b08cc0bcb1c88",
+  "path_in_vcs": null,
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: 62a0d1a1165f20d1dd2553e2432b08cc0bcb1c88"
+  },
+  "in_declared": {
+   "found": true,
+   "date": "2020-10-16T17:09:20Z",
+   "msg": "Release new versions"
+  },
+  "tags": {
+   "cts-v0.6.0": "6656862a924fbe59f1a5e028d0729032c424d084",
+   "ofb-v0.6.0": "d4583baf6a982244bfd87447055bc9b300afa484"
+  },
+  "search": []
+ },
+ {
+  "crate": "directories@6.0.0",
+  "linked": "dirs-dev/directories-rs",
+  "declared": "https://github.com/soc/directories-rs",
+  "sha": "7ff1b6d3222e752c76d0e9aa786b399f620320af",
+  "path_in_vcs": "",
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: 7ff1b6d3222e752c76d0e9aa786b399f620320af"
+  },
+  "in_declared": {
+   "found": false,
+   "why": "No commit found for SHA: 7ff1b6d3222e752c76d0e9aa786b399f620320af"
+  },
+  "tags": {},
+  "search": []
+ },
+ {
+  "crate": "funty@2.0.0",
+  "linked": "ferrilab/ferrilab",
+  "declared": "https://github.com/myrrlyn/funty",
+  "sha": "25ca048375e389d703a0cefb377e32c4cc0a9dc5",
+  "path_in_vcs": null,
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: 25ca048375e389d703a0cefb377e32c4cc0a9dc5"
+  },
+  "in_declared": {
+   "found": true,
+   "date": "2021-11-28T08:56:45Z",
+   "msg": "Finish 2.0 and publish"
+  },
+  "tags": {},
+  "search": [
+   "ferrilab/funty"
+  ]
+ },
+ {
+  "crate": "hex_lit@0.1.1",
+  "linked": "Kixunil/hex_lit",
+  "declared": "https://github.com/Kixunil/hex_lit",
+  "sha": "a1b61585654a3280103a9622c272b2f8ba278a47",
+  "path_in_vcs": null,
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: a1b61585654a3280103a9622c272b2f8ba278a47"
+  },
+  "tags": {},
+  "search": []
+ },
+ {
+  "crate": "hyper-timeout@0.5.2",
+  "linked": "hjr3/hyper-timeout",
+  "declared": "https://github.com/hjr3/hyper-timeout",
+  "sha": "b395dd6d5a8e655f6b2ea89e8a2673abc11ef945",
+  "path_in_vcs": "",
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: b395dd6d5a8e655f6b2ea89e8a2673abc11ef945"
+  },
+  "tags": {
+   "0.5.2": "5cfb2b6ed65ac58532a4057c39110e794eeb3f4b"
+  },
+  "search": []
+ },
+ {
+  "crate": "radium@0.7.0",
+  "linked": "ferrilab/ferrilab",
+  "declared": "https://github.com/bitvecto-rs/radium",
+  "sha": "3f27e0d827338aee919213fd071b99819a1b9fff",
+  "path_in_vcs": null,
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: 3f27e0d827338aee919213fd071b99819a1b9fff"
+  },
+  "in_declared": {
+   "found": true,
+   "date": "2021-11-10T20:19:55Z",
+   "msg": "Improve target coverage and raise to 0.7"
+  },
+  "tags": {},
+  "search": [
+   "ferrilab/radium"
+  ]
+ },
+ {
+  "crate": "rand_hc@0.2.0",
+  "linked": "rust-random/rngs",
+  "declared": "https://github.com/rust-random/rand",
+  "sha": "5610bdae3acdb0324f5636bb3e4a21e6324ead72",
+  "path_in_vcs": null,
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: 5610bdae3acdb0324f5636bb3e4a21e6324ead72"
+  },
+  "in_declared": {
+   "found": true,
+   "date": "2019-06-12T09:15:33Z",
+   "msg": "Merge pull request #823 from dhardy/master"
+  },
+  "tags": {},
+  "search": [
+   "fishpt/rust_rand",
+   "ziydai/demo",
+   "dustlang-packages/rand",
+   "debanjanbasu/rand_core",
+   "sailfishos-mirror/rust-rand"
+  ]
+ },
+ {
+  "crate": "rand_pcg@0.9.0",
+  "linked": "rust-random/rngs",
+  "declared": "https://github.com/rust-random/rand",
+  "sha": "96f8df65ee6b4368d91a006f9c5b4a8050abae49",
+  "path_in_vcs": "rand_pcg",
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: 96f8df65ee6b4368d91a006f9c5b4a8050abae49"
+  },
+  "in_declared": {
+   "found": true,
+   "date": "2025-01-27T13:37:36Z",
+   "msg": "Prepare 0.9.0 release (#1558)"
+  },
+  "tags": {},
+  "search": [
+   "dustlang-packages/rand",
+   "sailfishos-mirror/rust-rand",
+   "rust-random/rand"
+  ]
+ },
+ {
+  "crate": "regex-automata@0.1.10",
+  "linked": "rust-lang/regex",
+  "declared": "https://github.com/BurntSushi/regex-automata",
+  "sha": "dd59a74be412e349bf6df528a216a13c2cf57262",
+  "path_in_vcs": null,
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: dd59a74be412e349bf6df528a216a13c2cf57262"
+  },
+  "in_declared": {
+   "found": true,
+   "date": "2021-06-01T14:58:47Z",
+   "msg": "0.1.10"
+  },
+  "tags": {},
+  "search": [
+   "BurntSushi/regex-automata"
+  ]
+ },
+ {
+  "crate": "rustc-hash@1.1.0",
+  "linked": "rust-lang/rustc-hash",
+  "declared": "https://github.com/rust-lang-nursery/rustc-hash",
+  "sha": "6fc9a706a9312ee801c7e77ca06c0782fa9eadef",
+  "path_in_vcs": null,
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: 6fc9a706a9312ee801c7e77ca06c0782fa9eadef"
+  },
+  "in_declared": {
+   "found": false,
+   "why": "No commit found for SHA: 6fc9a706a9312ee801c7e77ca06c0782fa9eadef"
+  },
+  "tags": {},
+  "search": []
+ },
+ {
+  "crate": "scoped-env@2.1.0",
+  "linked": "Nokel81/scoped-env",
+  "declared": "https://github.com/Nokel81/scoped-env",
+  "sha": "c6cf08753eb9fd0940a20d7f4c2585765acf4853",
+  "path_in_vcs": null,
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: c6cf08753eb9fd0940a20d7f4c2585765acf4853"
+  },
+  "tags": {},
+  "search": []
+ },
+ {
+  "crate": "secp256k1@0.29.100",
+  "linked": "rust-bitcoin/rust-secp256k1",
+  "declared": "https://github.com/rust-bitcoin/rust-secp256k1/",
+  "sha": "5b153905414c1da6e1b5780860fecf18ceac30de",
+  "path_in_vcs": "",
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: 5b153905414c1da6e1b5780860fecf18ceac30de"
+  },
+  "tags": {},
+  "search": []
+ },
+ {
+  "crate": "sha1@0.6.1",
+  "linked": "RustCrypto/hashes",
+  "declared": "https://github.com/mitsuhiko/sha1-smol",
+  "sha": "d26382eac31ebd48dfdbf915a9aa734e78cd1517",
+  "path_in_vcs": "legacy-shim",
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: d26382eac31ebd48dfdbf915a9aa734e78cd1517"
+  },
+  "in_declared": {
+   "found": true,
+   "date": "2022-01-16T08:54:14Z",
+   "msg": "Added dependency shim for old sha1 crate (#41)"
+  },
+  "tags": {},
+  "search": [
+   "mitsuhiko/sha1-smol",
+   "shelvacu/sha1-smol"
+  ]
+ },
+ {
+  "crate": "spirv-types@0.4.0-alpha.14",
+  "linked": "EmbarkStudios/rust-gpu",
+  "declared": "https://github.com/EmbarkStudios/rust-gpu",
+  "sha": "36be9554a0090890780d8f6cd9d4da24d3ea1550",
+  "path_in_vcs": "crates/spirv-std/shared",
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: 36be9554a0090890780d8f6cd9d4da24d3ea1550"
+  },
+  "tags": {
+   "v0.4.0-alpha.14": "805297146b10553623d07d09ab054df4f8276f6f"
+  },
+  "search": []
+ },
+ {
+  "crate": "spirv_headers@1.5.0",
+  "linked": "gfx-rs/rspirv",
+  "declared": "https://github.com/gfx-rs/rspirv",
+  "sha": "57db96b082a0040dd05498c452d6ec3ee59158ea",
+  "path_in_vcs": null,
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: 57db96b082a0040dd05498c452d6ec3ee59158ea"
+  },
+  "tags": {},
+  "search": []
+ },
+ {
+  "crate": "strip-ansi-escapes@0.2.1",
+  "linked": "luser/strip-ansi-escapes",
+  "declared": "https://github.com/luser/strip-ansi-escapes",
+  "sha": "ed44550ccd633d3df2aa0299aa9203b4096e299e",
+  "path_in_vcs": "",
+  "dirty": null,
+  "in_linked": {
+   "found": false,
+   "why": "No commit found for SHA: ed44550ccd633d3df2aa0299aa9203b4096e299e"
+  },
+  "tags": {},
+  "search": []
+ }
+]
