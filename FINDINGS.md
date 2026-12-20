@@ -258,3 +258,51 @@ sends that name to OSV unchanged and OSV returns `{}`.
 - Fix: strip up to the last `>` before the OSV query and the repo lookup.
 
 Posted on wg-bear#118: https://github.com/ossf/wg-bear/issues/118#issuecomment-7846337607
+
+## wg-bear#114 pilot, Maven rows (maven114.py, recompute114.py, 2026-12-20)
+SxBxcoder/bear-inherited-risk-pilot at c473213: 9 Maven roots, 83 unique Maven package versions
+(roots + deps). For each: repo from the version's own POM `<scm>` (following `<parent>` POMs; Apache
+gitbox URLs mapped to their `apache/<name>` GitHub mirror), GitHub's canonical name, Scorecard under
+each name, a tag for the version, pre-release flag. Output: pilot114_check/maven.json, report.txt.
+
+Maven has no published commit (no `gitHead` / `.cargo_vcs_info.json`), so a version can only be tied to a
+repo through the POM and tags. Every POM-named GitHub repo matched deps.dev where both had one.
+
+What changes the pilot's scores:
+- **Casing (6 versions):** deps.dev gives lowercase ids; Scorecard only answers to GitHub's casing.
+  `FasterXML/jackson-databind` (7.8, two versions, one is a root), `FasterXML/jackson-module-scala`
+  (5.4), `EsotericSoftware/kryo` (4.7), `JetBrains/kotlin` (4.8), `JetBrains/intellij-community` (3.7).
+  (`bndtools/bnd` also had no score in the pilot but is lowercase; 4.9 now.)
+- **deps.dev has no repo, the POM names one (15 + 5 by hand):** mostly Apache: the POM `<scm>` points
+  at gitbox.apache.org, deps.dev records nothing, the GitHub mirror has Scorecard (commons-lang 7.9,
+  commons-text 8.4, avro 7.3, httpcomponents 7.4/7.6, spark 5.6, ...). By hand (no `<scm>`, svn or an
+  inherited `${...}` URL): kafka-clients -> apache/kafka 6.0, hadoop-client-* -> apache/hadoop 7.8,
+  commons-io 7.8, commons-math3 8.7. Two of these are roots (kafka-clients, spark-core) and one more
+  (httpclient5) is a root, so 3 of 9 roots had no score only because the repo link was missing.
+  Left with no repo: 3 osgi.org artifacts, jsr305 (code.google.com / svn).
+- **Moved repo (3):** square/okhttp and square/okio moved to lysine-dev. deps.dev and the POM name
+  lysine-dev; Scorecard only has the old names (square/okhttp 7.0, square/okio 6.8).
+- **Stale result:** log4j2's Scorecard is from 2024-04-22. The pilot has no age rule, so log4j-core
+  (root) gets 8.3 from a result 2.5 years old.
+
+What the roots measure:
+- **Pre-release roots:** the pilot takes deps.dev's default version, which for Maven is the highest
+  version including pre-releases. netty-handler -> 5.0.0.Alpha2 (2015, the abandoned Netty 5 line; spark
+  in the same sample uses netty 4.2.13), log4j-core -> 3.0.0-beta3, httpclient5 -> 5.7-beta1 (5.7 final
+  was published 2026-12-13; deps.dev's default is 5.7 now).
+- jackson-databind 2.23.1 (published 2026-12-13) has 0 dependencies in the pilot; its POM lists 14
+  (with test scope). Same deps.dev cutoff SxBxcoder reported on #44.
+
+Recomputed with the pilot's own rules (good root >= 6, weak dep < 6, no score is not weak):
+
+| scenario | good roots | good roots with a weak dep | deps scored | weak deps |
+|---|---|---|---|---|
+| pilot as published | 4/9 | 3 | 46/76 | 19 |
+| A: casing + POM repo | 7/9 | 5 | 68/76 | 29 |
+| B: A + old name for moved repos | 8/9 | 6 | 70/76 | 29 |
+| C: B + results older than 90 days as no data | 7/9 | 5 | 67/76 | 29 |
+
+The share of good roots with a weak dep stays about the same (3/4 -> 5/7 or 6/8), but which roots
+count changes (kafka-clients, httpclient5, okhttp join; log4j-core leaves under C), Scorecard coverage
+of deps goes from 61% to 88-92%, and weak deps go from 19 to 29. Not recomputed: netty-handler with a
+stable 4.x version.

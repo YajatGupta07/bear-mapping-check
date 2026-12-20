@@ -1,0 +1,2045 @@
+[
+ {
+  "name": "com.fasterxml.jackson.core:jackson-databind",
+  "version": "2.23.1",
+  "pilot_repo": "github.com/fasterxml/jackson-databind",
+  "pilot_score": null,
+  "roots": [
+   "(root)"
+  ],
+  "pom_scm": "https://github.com/FasterXML/jackson-databind",
+  "pom_repo": "FasterXML/jackson-databind",
+  "pom_level": "own",
+  "canonical": "FasterXML/jackson-databind",
+  "published": "2026-12-13",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 7.8,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.netty:netty-handler",
+  "version": "5.0.0.Alpha2",
+  "pilot_repo": "github.com/netty/netty",
+  "pilot_score": 8.1,
+  "roots": [
+   "(root)"
+  ],
+  "pom_scm": "https://github.com/netty/netty",
+  "pom_repo": "netty/netty",
+  "pom_level": "parent+1",
+  "canonical": "netty/netty",
+  "published": "2015-03-03",
+  "prerelease": true,
+  "sc_pilot_id": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.netty:netty-buffer",
+  "version": "5.0.0.Alpha2",
+  "pilot_repo": "github.com/netty/netty",
+  "pilot_score": 8.1,
+  "roots": [
+   "io.netty:netty-handler"
+  ],
+  "pom_scm": "https://github.com/netty/netty",
+  "pom_repo": "netty/netty",
+  "pom_level": "parent+1",
+  "canonical": "netty/netty",
+  "published": "2015-03-03",
+  "prerelease": true,
+  "sc_pilot_id": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.netty:netty-codec",
+  "version": "5.0.0.Alpha2",
+  "pilot_repo": "github.com/netty/netty",
+  "pilot_score": 8.1,
+  "roots": [
+   "io.netty:netty-handler"
+  ],
+  "pom_scm": "https://github.com/netty/netty",
+  "pom_repo": "netty/netty",
+  "pom_level": "parent+1",
+  "canonical": "netty/netty",
+  "published": "2015-03-03",
+  "prerelease": true,
+  "sc_pilot_id": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.netty:netty-transport",
+  "version": "5.0.0.Alpha2",
+  "pilot_repo": "github.com/netty/netty",
+  "pilot_score": 8.1,
+  "roots": [
+   "io.netty:netty-handler"
+  ],
+  "pom_scm": "https://github.com/netty/netty",
+  "pom_repo": "netty/netty",
+  "pom_level": "parent+1",
+  "canonical": "netty/netty",
+  "published": "2015-03-03",
+  "prerelease": true,
+  "sc_pilot_id": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.netty:netty-common",
+  "version": "5.0.0.Alpha2",
+  "pilot_repo": "github.com/netty/netty",
+  "pilot_score": 8.1,
+  "roots": [
+   "io.netty:netty-handler"
+  ],
+  "pom_scm": "https://github.com/netty/netty",
+  "pom_repo": "netty/netty",
+  "pom_level": "parent+1",
+  "canonical": "netty/netty",
+  "published": "2015-03-03",
+  "prerelease": true,
+  "sc_pilot_id": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.netty:netty-resolver",
+  "version": "5.0.0.Alpha2",
+  "pilot_repo": "github.com/netty/netty",
+  "pilot_score": 8.1,
+  "roots": [
+   "io.netty:netty-handler"
+  ],
+  "pom_scm": "https://github.com/netty/netty",
+  "pom_repo": "netty/netty",
+  "pom_level": "parent+1",
+  "canonical": "netty/netty",
+  "published": "2015-03-03",
+  "prerelease": true,
+  "sc_pilot_id": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.logging.log4j:log4j-core",
+  "version": "3.0.0-beta3",
+  "pilot_repo": "github.com/apache/logging-log4j2",
+  "pilot_score": 8.3,
+  "roots": [
+   "(root)"
+  ],
+  "pom_scm": "https://github.com/apache/logging-log4j2",
+  "pom_repo": "apache/logging-log4j2",
+  "pom_level": "parent+2",
+  "canonical": "apache/logging-log4j2",
+  "published": "2024-11-09",
+  "prerelease": true,
+  "sc_pilot_id": {
+   "score": 8.3,
+   "date": "2024-04-22",
+   "stale": true
+  },
+  "sc_canonical": {
+   "score": 8.3,
+   "date": "2024-04-22",
+   "stale": true
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "biz.aQute.bnd:biz.aQute.bnd.annotation",
+  "version": "7.0.0",
+  "pilot_repo": "github.com/bndtools/bnd",
+  "pilot_score": null,
+  "roots": [
+   "org.apache.logging.log4j:log4j-core"
+  ],
+  "pom_scm": "https://github.com/bndtools/bnd",
+  "pom_repo": "bndtools/bnd",
+  "pom_level": "own",
+  "canonical": "bndtools/bnd",
+  "published": "2023-10-06",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 4.9,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 4.9,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.github.spotbugs:spotbugs-annotations",
+  "version": "4.8.6",
+  "pilot_repo": "github.com/spotbugs/spotbugs",
+  "pilot_score": 5.7,
+  "roots": [
+   "org.apache.logging.log4j:log4j-core"
+  ],
+  "pom_scm": "https://github.com/spotbugs/spotbugs/",
+  "pom_repo": "spotbugs/spotbugs",
+  "pom_level": "own",
+  "canonical": "spotbugs/spotbugs",
+  "published": "2024-06-18",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 5.7,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 5.7,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.google.errorprone:error_prone_annotations",
+  "version": "2.32.0",
+  "pilot_repo": "github.com/google/error-prone",
+  "pilot_score": 7.1,
+  "roots": [
+   "org.apache.logging.log4j:log4j-core"
+  ],
+  "pom_scm": "https://github.com/google/error-prone",
+  "pom_repo": "google/error-prone",
+  "pom_level": "parent+1",
+  "canonical": "google/error-prone",
+  "published": "2024-09-11",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 7.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 7.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.logging.log4j:log4j-api",
+  "version": "2.24.1",
+  "pilot_repo": "github.com/apache/logging-log4j2",
+  "pilot_score": 8.3,
+  "roots": [
+   "org.apache.logging.log4j:log4j-core"
+  ],
+  "pom_scm": "https://github.com/apache/logging-log4j2",
+  "pom_repo": "apache/logging-log4j2",
+  "pom_level": "parent+2",
+  "canonical": "apache/logging-log4j2",
+  "published": "2024-09-24",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 8.3,
+   "date": "2024-04-22",
+   "stale": true
+  },
+  "sc_canonical": {
+   "score": 8.3,
+   "date": "2024-04-22",
+   "stale": true
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.logging.log4j:log4j-kit",
+  "version": "3.0.0-beta3",
+  "pilot_repo": "github.com/apache/logging-log4j2",
+  "pilot_score": 8.3,
+  "roots": [
+   "org.apache.logging.log4j:log4j-core"
+  ],
+  "pom_scm": "https://github.com/apache/logging-log4j2",
+  "pom_repo": "apache/logging-log4j2",
+  "pom_level": "parent+2",
+  "canonical": "apache/logging-log4j2",
+  "published": "2024-11-09",
+  "prerelease": true,
+  "sc_pilot_id": {
+   "score": 8.3,
+   "date": "2024-04-22",
+   "stale": true
+  },
+  "sc_canonical": {
+   "score": 8.3,
+   "date": "2024-04-22",
+   "stale": true
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.logging.log4j:log4j-plugins",
+  "version": "3.0.0-beta3",
+  "pilot_repo": "github.com/apache/logging-log4j2",
+  "pilot_score": 8.3,
+  "roots": [
+   "org.apache.logging.log4j:log4j-core"
+  ],
+  "pom_scm": "https://github.com/apache/logging-log4j2",
+  "pom_repo": "apache/logging-log4j2",
+  "pom_level": "parent+2",
+  "canonical": "apache/logging-log4j2",
+  "published": "2024-11-09",
+  "prerelease": true,
+  "sc_pilot_id": {
+   "score": 8.3,
+   "date": "2024-04-22",
+   "stale": true
+  },
+  "sc_canonical": {
+   "score": 8.3,
+   "date": "2024-04-22",
+   "stale": true
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.jspecify:jspecify",
+  "version": "1.0.0",
+  "pilot_repo": "github.com/jspecify/jspecify",
+  "pilot_score": 5.6,
+  "roots": [
+   "org.apache.logging.log4j:log4j-core"
+  ],
+  "pom_scm": "https://github.com/jspecify/jspecify/",
+  "pom_repo": "jspecify/jspecify",
+  "pom_level": "own",
+  "canonical": "jspecify/jspecify",
+  "published": "2024-07-16",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 5.6,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 5.6,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.osgi:org.osgi.annotation.bundle",
+  "version": "2.0.0",
+  "pilot_repo": "github.com/osgi/osgi",
+  "pilot_score": 6.8,
+  "roots": [
+   "org.apache.logging.log4j:log4j-core"
+  ],
+  "pom_scm": "https://github.com/osgi/osgi",
+  "pom_repo": "osgi/osgi",
+  "pom_level": "own",
+  "canonical": "osgi/osgi",
+  "published": "2022-02-08",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 6.8,
+   "date": "2026-11-23",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 6.8,
+   "date": "2026-11-23",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": false
+ },
+ {
+  "name": "org.osgi:org.osgi.framework",
+  "version": "1.10.0",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.logging.log4j:log4j-core"
+  ],
+  "pom_scm": "scm:git:https://osgi.org/git/build.git",
+  "pom_repo": null,
+  "pom_level": "own",
+  "canonical": null,
+  "published": "2020-12-08",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": null
+ },
+ {
+  "name": "org.osgi:osgi.annotation",
+  "version": "8.1.0",
+  "pilot_repo": "github.com/osgi/osgi",
+  "pilot_score": 6.8,
+  "roots": [
+   "org.apache.logging.log4j:log4j-core"
+  ],
+  "pom_scm": "https://github.com/osgi/osgi",
+  "pom_repo": "osgi/osgi",
+  "pom_level": "own",
+  "canonical": "osgi/osgi",
+  "published": "2022-02-08",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 6.8,
+   "date": "2026-11-23",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 6.8,
+   "date": "2026-11-23",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": false
+ },
+ {
+  "name": "com.google.code.findbugs:jsr305",
+  "version": "3.0.2",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.logging.log4j:log4j-core"
+  ],
+  "pom_scm": "scm:svn:https://svn.sonatype.org/spice/tags/oss-parent-7",
+  "pom_repo": null,
+  "pom_level": "parent+1",
+  "canonical": null,
+  "published": "2017-03-31",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": null
+ },
+ {
+  "name": "org.osgi:org.osgi.annotation.versioning",
+  "version": "1.1.2",
+  "pilot_repo": "github.com/osgi/osgi",
+  "pilot_score": 6.8,
+  "roots": [
+   "org.apache.logging.log4j:log4j-core"
+  ],
+  "pom_scm": "https://github.com/osgi/osgi",
+  "pom_repo": "osgi/osgi",
+  "pom_level": "own",
+  "canonical": "osgi/osgi",
+  "published": "2021-10-13",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 6.8,
+   "date": "2026-11-23",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 6.8,
+   "date": "2026-11-23",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": false
+ },
+ {
+  "name": "org.osgi:org.osgi.resource",
+  "version": "1.0.1",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.logging.log4j:log4j-core"
+  ],
+  "pom_scm": "scm:git:https://osgi.org/git/build.git",
+  "pom_repo": null,
+  "pom_level": "own",
+  "canonical": null,
+  "published": "2020-12-08",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": null
+ },
+ {
+  "name": "org.osgi:org.osgi.service.serviceloader",
+  "version": "1.0.0",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.logging.log4j:log4j-core"
+  ],
+  "pom_scm": "scm:git:https://osgi.org/git/build.git",
+  "pom_repo": null,
+  "pom_level": "own",
+  "canonical": null,
+  "published": "2019-07-25",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": null
+ },
+ {
+  "name": "org.apache.kafka:kafka-clients",
+  "version": "4.4.0",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "(root)"
+  ],
+  "pom_scm": null,
+  "pom_repo": null,
+  "pom_level": "no scm",
+  "canonical": null,
+  "published": "2026-10-06",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": null
+ },
+ {
+  "name": "at.yawk.lz4:lz4-java",
+  "version": "1.11.2",
+  "pilot_repo": "github.com/yawkat/lz4-java",
+  "pilot_score": 7.2,
+  "roots": [
+   "org.apache.kafka:kafka-clients"
+  ],
+  "pom_scm": "https://github.com/yawkat/lz4-java",
+  "pom_repo": "yawkat/lz4-java",
+  "pom_level": "own",
+  "canonical": "yawkat/lz4-java",
+  "published": "2026-08-06",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 7.2,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 7.2,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.github.luben:zstd-jni",
+  "version": "1.5.7-17",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.kafka:kafka-clients"
+  ],
+  "pom_scm": "git@github.com:luben/zstd-jni.git",
+  "pom_repo": "luben/zstd-jni",
+  "pom_level": "own",
+  "canonical": "luben/zstd-jni",
+  "published": "2026-09-16",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 3.9,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.slf4j:slf4j-api",
+  "version": "1.7.36",
+  "pilot_repo": "github.com/qos-ch/slf4j",
+  "pilot_score": 5.8,
+  "roots": [
+   "org.apache.kafka:kafka-clients",
+   "org.apache.httpcomponents.client5:httpclient5",
+   "io.dropwizard.metrics:metrics-core"
+  ],
+  "pom_scm": "https://github.com/qos-ch/slf4j",
+  "pom_repo": "qos-ch/slf4j",
+  "pom_level": "parent+1",
+  "canonical": "qos-ch/slf4j",
+  "published": "2022-02-08",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 5.8,
+   "date": "2026-11-23",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 5.8,
+   "date": "2026-11-23",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.xerial.snappy:snappy-java",
+  "version": "1.1.10.7",
+  "pilot_repo": "github.com/xerial/snappy-java",
+  "pilot_score": 5.2,
+  "roots": [
+   "org.apache.kafka:kafka-clients"
+  ],
+  "pom_scm": "https://github.com/xerial/snappy-java",
+  "pom_repo": "xerial/snappy-java",
+  "pom_level": "own",
+  "canonical": "xerial/snappy-java",
+  "published": "2024-09-10",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 5.2,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 5.2,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.spark:spark-core_2.13",
+  "version": "4.3.0",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "(root)"
+  ],
+  "pom_scm": "scm:git:git@github.com:apache/spark.git",
+  "pom_repo": "apache/spark",
+  "pom_level": "parent+1",
+  "canonical": "apache/spark",
+  "published": "2026-10-27",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 5.6,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "at.yawk.lz4:lz4-java",
+  "version": "1.11.0",
+  "pilot_repo": "github.com/yawkat/lz4-java",
+  "pilot_score": 7.2,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/yawkat/lz4-java",
+  "pom_repo": "yawkat/lz4-java",
+  "pom_level": "own",
+  "canonical": "yawkat/lz4-java",
+  "published": "2026-04-09",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 7.2,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 7.2,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.clearspring.analytics:stream",
+  "version": "2.9.8",
+  "pilot_repo": "github.com/addthis/stream-lib",
+  "pilot_score": 2.7,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/addthis/stream-lib",
+  "pom_repo": "addthis/stream-lib",
+  "pom_level": "own",
+  "canonical": "addthis/stream-lib",
+  "published": "2019-08-27",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 2.7,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 2.7,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.esotericsoftware:kryo-shaded",
+  "version": "4.0.3",
+  "pilot_repo": "github.com/esotericsoftware/kryo",
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/EsotericSoftware/kryo",
+  "pom_repo": "EsotericSoftware/kryo",
+  "pom_level": "parent+1",
+  "canonical": "EsotericSoftware/kryo",
+  "published": "2023-05-19",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 4.7,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.fasterxml.jackson.core:jackson-databind",
+  "version": "2.21.2",
+  "pilot_repo": "github.com/fasterxml/jackson-databind",
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/FasterXML/jackson-databind",
+  "pom_repo": "FasterXML/jackson-databind",
+  "pom_level": "own",
+  "canonical": "FasterXML/jackson-databind",
+  "published": "2026-03-20",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 7.8,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.fasterxml.jackson.module:jackson-module-scala_2.13",
+  "version": "2.21.2",
+  "pilot_repo": "github.com/fasterxml/jackson-module-scala",
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/FasterXML/jackson-module-scala",
+  "pom_repo": "FasterXML/jackson-module-scala",
+  "pom_level": "own",
+  "canonical": "FasterXML/jackson-module-scala",
+  "published": "2026-03-20",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 5.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.github.luben:zstd-jni",
+  "version": "1.5.7-7",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "git@github.com:luben/zstd-jni.git",
+  "pom_repo": "luben/zstd-jni",
+  "pom_level": "own",
+  "canonical": "luben/zstd-jni",
+  "published": "2026-02-04",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 3.9,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.google.code.findbugs:jsr305",
+  "version": "3.0.0",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "scm:git:https://code.google.com/p/findbugs/",
+  "pom_repo": null,
+  "pom_level": "own",
+  "canonical": null,
+  "published": "2014-07-10",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": null
+ },
+ {
+  "name": "com.google.guava:guava",
+  "version": "33.6.0-jre",
+  "pilot_repo": "github.com/google/guava",
+  "pilot_score": 8.7,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/google/guava",
+  "pom_repo": "google/guava",
+  "pom_level": "parent+1",
+  "canonical": "google/guava",
+  "published": "2026-04-14",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 8.7,
+   "date": "2026-12-18",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 8.7,
+   "date": "2026-12-18",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": false
+ },
+ {
+  "name": "com.ning:compress-lzf",
+  "version": "1.2.0",
+  "pilot_repo": "github.com/ning/compress",
+  "pilot_score": 5.6,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/ning/compress",
+  "pom_repo": "ning/compress",
+  "pom_level": "own",
+  "canonical": "ning/compress",
+  "published": "2026-01-02",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 5.6,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 5.6,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.twitter:chill-java",
+  "version": "0.10.0",
+  "pilot_repo": "github.com/twitter/chill",
+  "pilot_score": 4.4,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/twitter/chill",
+  "pom_repo": "twitter/chill",
+  "pom_level": "own",
+  "canonical": "twitter/chill",
+  "published": "2021-06-04",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 4.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 4.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.twitter:chill_2.13",
+  "version": "0.10.0",
+  "pilot_repo": "github.com/twitter/chill",
+  "pilot_score": 4.4,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/twitter/chill",
+  "pom_repo": "twitter/chill",
+  "pom_level": "own",
+  "canonical": "twitter/chill",
+  "published": "2021-06-04",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 4.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 4.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "commons-codec:commons-codec",
+  "version": "1.22.0",
+  "pilot_repo": "github.com/apache/commons-codec",
+  "pilot_score": 7.9,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/apache/commons-codec",
+  "pom_repo": "apache/commons-codec",
+  "pom_level": "own",
+  "canonical": "apache/commons-codec",
+  "published": "2026-04-19",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "commons-io:commons-io",
+  "version": "2.22.0",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "scm:git:https://gitbox.apache.org/repos/asf/maven-apache-parent.git",
+  "pom_repo": null,
+  "pom_level": "parent+2",
+  "canonical": null,
+  "published": "2026-04-19",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": null
+ },
+ {
+  "name": "io.dropwizard.metrics:metrics-core",
+  "version": "4.2.37",
+  "pilot_repo": "github.com/dropwizard/metrics",
+  "pilot_score": 7.4,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/dropwizard/metrics/",
+  "pom_repo": "dropwizard/metrics",
+  "pom_level": "parent+1",
+  "canonical": "dropwizard/metrics",
+  "published": "2025-09-15",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 7.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 7.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.dropwizard.metrics:metrics-graphite",
+  "version": "4.2.37",
+  "pilot_repo": "github.com/dropwizard/metrics",
+  "pilot_score": 7.4,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/dropwizard/metrics/",
+  "pom_repo": "dropwizard/metrics",
+  "pom_level": "parent+1",
+  "canonical": "dropwizard/metrics",
+  "published": "2025-09-15",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 7.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 7.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.dropwizard.metrics:metrics-jmx",
+  "version": "4.2.37",
+  "pilot_repo": "github.com/dropwizard/metrics",
+  "pilot_score": 7.4,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/dropwizard/metrics/",
+  "pom_repo": "dropwizard/metrics",
+  "pom_level": "parent+1",
+  "canonical": "dropwizard/metrics",
+  "published": "2025-09-15",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 7.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 7.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.dropwizard.metrics:metrics-json",
+  "version": "4.2.37",
+  "pilot_repo": "github.com/dropwizard/metrics",
+  "pilot_score": 7.4,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/dropwizard/metrics/",
+  "pom_repo": "dropwizard/metrics",
+  "pom_level": "parent+1",
+  "canonical": "dropwizard/metrics",
+  "published": "2025-09-15",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 7.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 7.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.dropwizard.metrics:metrics-jvm",
+  "version": "4.2.37",
+  "pilot_repo": "github.com/dropwizard/metrics",
+  "pilot_score": 7.4,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/dropwizard/metrics/",
+  "pom_repo": "dropwizard/metrics",
+  "pom_level": "parent+1",
+  "canonical": "dropwizard/metrics",
+  "published": "2025-09-15",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 7.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 7.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.jsonwebtoken:jjwt-api",
+  "version": "0.13.0",
+  "pilot_repo": "github.com/jwtk/jjwt",
+  "pilot_score": 4.0,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/jwtk/jjwt.git",
+  "pom_repo": "jwtk/jjwt",
+  "pom_level": "parent+1",
+  "canonical": "jwtk/jjwt",
+  "published": "2025-08-20",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 4,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 4,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.jsonwebtoken:jjwt-impl",
+  "version": "0.13.0",
+  "pilot_repo": "github.com/jwtk/jjwt",
+  "pilot_score": 4.0,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/jwtk/jjwt.git",
+  "pom_repo": "jwtk/jjwt",
+  "pom_level": "parent+1",
+  "canonical": "jwtk/jjwt",
+  "published": "2025-08-20",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 4,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 4,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.jsonwebtoken:jjwt-jackson",
+  "version": "0.13.0",
+  "pilot_repo": "github.com/jwtk/jjwt",
+  "pilot_score": 4.0,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/jwtk/jjwt.git",
+  "pom_repo": "jwtk/jjwt",
+  "pom_level": "parent+1",
+  "canonical": "jwtk/jjwt",
+  "published": "2025-08-20",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 4,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 4,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.netty:netty-all",
+  "version": "4.2.13.Final",
+  "pilot_repo": "github.com/netty/netty",
+  "pilot_score": 8.1,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/netty/netty/netty-all",
+  "pom_repo": "netty/netty",
+  "pom_level": "own",
+  "canonical": "netty/netty",
+  "published": "2026-05-04",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.netty:netty-transport-native-epoll",
+  "version": "4.2.13.Final",
+  "pilot_repo": "github.com/netty/netty",
+  "pilot_score": 8.1,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/netty/netty",
+  "pom_repo": "netty/netty",
+  "pom_level": "parent+1",
+  "canonical": "netty/netty",
+  "published": "2026-05-04",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "io.netty:netty-transport-native-kqueue",
+  "version": "4.2.13.Final",
+  "pilot_repo": "github.com/netty/netty",
+  "pilot_score": 8.1,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/netty/netty",
+  "pom_repo": "netty/netty",
+  "pom_level": "parent+1",
+  "canonical": "netty/netty",
+  "published": "2026-05-04",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 8.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "jakarta.servlet:jakarta.servlet-api",
+  "version": "6.0.0",
+  "pilot_repo": "github.com/eclipse-ee4j/servlet-api",
+  "pilot_score": 5.5,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/eclipse-ee4j/servlet-api",
+  "pom_repo": "eclipse-ee4j/servlet-api",
+  "pom_level": "own",
+  "canonical": "jakartaee/servlet",
+  "published": "2022-05-12",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 5.5,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_canonical": null,
+  "sc_pom_name": {
+   "score": 5.5,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "tag_for_version": false
+ },
+ {
+  "name": "javax.servlet:javax.servlet-api",
+  "version": "4.0.1",
+  "pilot_repo": "github.com/javaee/servlet-spec",
+  "pilot_score": 1.9,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/javaee/servlet-spec",
+  "pom_repo": "javaee/servlet-spec",
+  "pom_level": "own",
+  "canonical": "javaee/servlet-spec",
+  "published": "2018-04-20",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 1.9,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 1.9,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "net.razorvine:pickle",
+  "version": "1.5",
+  "pilot_repo": "github.com/irmen/pickle",
+  "pilot_score": 2.0,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/irmen/pickle",
+  "pom_repo": "irmen/pickle",
+  "pom_level": "own",
+  "canonical": "irmen/pickle",
+  "published": "2023-11-19",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 2,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 2,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "net.sf.py4j:py4j",
+  "version": "0.10.9.9",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "git@github.com:py4j/py4j.git",
+  "pom_repo": "py4j/py4j",
+  "pom_level": "own",
+  "canonical": "py4j/py4j",
+  "published": "2025-01-15",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 3.6,
+   "date": "2026-10-26",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.avro:avro",
+  "version": "1.12.1",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "scm:git:https://github.com/apache/avro",
+  "pom_repo": "apache/avro",
+  "pom_level": "parent+2",
+  "canonical": "apache/avro",
+  "published": "2025-09-05",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 7.3,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.avro:avro-mapred",
+  "version": "1.12.1",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "scm:git:https://github.com/apache/avro",
+  "pom_repo": "apache/avro",
+  "pom_level": "parent+2",
+  "canonical": "apache/avro",
+  "published": "2025-09-05",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 7.3,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.commons:commons-collections4",
+  "version": "4.5.0",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://gitbox.apache.org/repos/asf?p=commons-collections.git",
+  "pom_repo": "apache/commons-collections",
+  "pom_level": "own",
+  "canonical": "apache/commons-collections",
+  "published": "2025-04-19",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 8.2,
+   "date": "2026-12-19",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.commons:commons-compress",
+  "version": "1.28.0",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://gitbox.apache.org/repos/asf?p=commons-compress.git",
+  "pom_repo": "apache/commons-compress",
+  "pom_level": "own",
+  "canonical": "apache/commons-compress",
+  "published": "2025-07-26",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.commons:commons-crypto",
+  "version": "1.1.0",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://gitbox.apache.org/repos/asf?p=commons-crypto.git",
+  "pom_repo": "apache/commons-crypto",
+  "pom_level": "own",
+  "canonical": "apache/commons-crypto",
+  "published": "2020-08-28",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 7.8,
+   "date": "2026-10-31",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.commons:commons-lang3",
+  "version": "3.20.0",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://gitbox.apache.org/repos/asf/commons-lang.git",
+  "pom_repo": "apache/commons-lang",
+  "pom_level": "own",
+  "canonical": "apache/commons-lang",
+  "published": "2025-11-12",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 7.9,
+   "date": "2026-12-19",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.commons:commons-math3",
+  "version": "3.6.1",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "scm:svn:https://svn.apache.org/repos/asf/maven/pom/tags/apache-16",
+  "pom_repo": null,
+  "pom_level": "parent+2",
+  "canonical": null,
+  "published": "2016-03-17",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": null
+ },
+ {
+  "name": "org.apache.commons:commons-text",
+  "version": "1.15.0",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://gitbox.apache.org/repos/asf?p=commons-text.git",
+  "pom_repo": "apache/commons-text",
+  "pom_level": "own",
+  "canonical": "apache/commons-text",
+  "published": "2025-12-04",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 8.4,
+   "date": "2026-12-18",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.curator:curator-recipes",
+  "version": "5.9.0",
+  "pilot_repo": "github.com/apache/curator",
+  "pilot_score": 4.8,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "https://github.com/apache/curator.git",
+  "pom_repo": "apache/curator",
+  "pom_level": "parent+1",
+  "canonical": "apache/curator",
+  "published": "2025-07-04",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 4.8,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 4.8,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.hadoop:hadoop-client-api",
+  "version": "3.5.0",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": null,
+  "pom_repo": null,
+  "pom_level": "no scm",
+  "canonical": null,
+  "published": "2026-03-24",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": null
+ },
+ {
+  "name": "org.apache.hadoop:hadoop-client-runtime",
+  "version": "3.5.0",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": null,
+  "pom_repo": null,
+  "pom_level": "no scm",
+  "canonical": null,
+  "published": "2026-03-24",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": null
+ },
+ {
+  "name": "org.apache.spark:spark-common-utils_2.13",
+  "version": "4.3.0",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.spark:spark-core_2.13"
+  ],
+  "pom_scm": "scm:git:git@github.com:apache/spark.git",
+  "pom_repo": "apache/spark",
+  "pom_level": "parent+1",
+  "canonical": "apache/spark",
+  "published": "2026-10-27",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 5.6,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.google.guava:guava",
+  "version": "33.8.0-jre",
+  "pilot_repo": "github.com/google/guava",
+  "pilot_score": 8.7,
+  "roots": [
+   "(root)"
+  ],
+  "pom_scm": "https://github.com/google/guava",
+  "pom_repo": "google/guava",
+  "pom_level": "parent+1",
+  "canonical": "google/guava",
+  "published": "2026-11-02",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 8.7,
+   "date": "2026-12-18",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 8.7,
+   "date": "2026-12-18",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": false
+ },
+ {
+  "name": "com.google.errorprone:error_prone_annotations",
+  "version": "2.52.0",
+  "pilot_repo": "github.com/google/error-prone",
+  "pilot_score": 7.1,
+  "roots": [
+   "com.google.guava:guava"
+  ],
+  "pom_scm": "https://github.com/google/error-prone",
+  "pom_repo": "google/error-prone",
+  "pom_level": "parent+1",
+  "canonical": "google/error-prone",
+  "published": "2026-11-02",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 7.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 7.1,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.google.guava:failureaccess",
+  "version": "1.0.3",
+  "pilot_repo": "github.com/google/guava",
+  "pilot_score": 8.7,
+  "roots": [
+   "com.google.guava:guava"
+  ],
+  "pom_scm": "https://github.com/google/guava",
+  "pom_repo": "google/guava",
+  "pom_level": "parent+1",
+  "canonical": "google/guava",
+  "published": "2025-03-19",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 8.7,
+   "date": "2026-12-18",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 8.7,
+   "date": "2026-12-18",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.google.guava:listenablefuture",
+  "version": "9999.0-empty-to-avoid-conflict-with-guava",
+  "pilot_repo": "github.com/google/guava",
+  "pilot_score": 8.7,
+  "roots": [
+   "com.google.guava:guava"
+  ],
+  "pom_scm": "https://github.com/google/guava",
+  "pom_repo": "google/guava",
+  "pom_level": "parent+1",
+  "canonical": "google/guava",
+  "published": "2018-09-11",
+  "prerelease": true,
+  "sc_pilot_id": {
+   "score": 8.7,
+   "date": "2026-12-18",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 8.7,
+   "date": "2026-12-18",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": false
+ },
+ {
+  "name": "com.google.j2objc:j2objc-annotations",
+  "version": "3.1",
+  "pilot_repo": "github.com/google/j2objc",
+  "pilot_score": 4.7,
+  "roots": [
+   "com.google.guava:guava"
+  ],
+  "pom_scm": "http://github.com/google/j2objc",
+  "pom_repo": "google/j2objc",
+  "pom_level": "own",
+  "canonical": "google/j2objc",
+  "published": "2025-08-14",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 4.7,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 4.7,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.jspecify:jspecify",
+  "version": "1.0.1",
+  "pilot_repo": "github.com/jspecify/jspecify",
+  "pilot_score": 5.6,
+  "roots": [
+   "com.google.guava:guava"
+  ],
+  "pom_scm": "https://github.com/jspecify/jspecify/",
+  "pom_repo": "jspecify/jspecify",
+  "pom_level": "own",
+  "canonical": "jspecify/jspecify",
+  "published": "2026-07-29",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 5.6,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 5.6,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.httpcomponents.client5:httpclient5",
+  "version": "5.7-beta1",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "(root)"
+  ],
+  "pom_scm": "scm:git:https://gitbox.apache.org/repos/asf/httpcomponents-client.git",
+  "pom_repo": "apache/httpcomponents-client",
+  "pom_level": "parent+1",
+  "canonical": "apache/httpcomponents-client",
+  "published": "2026-10-19",
+  "prerelease": true,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 7.4,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.httpcomponents.core5:httpcore5",
+  "version": "5.5-beta4",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.httpcomponents.client5:httpclient5"
+  ],
+  "pom_scm": "scm:git:https://gitbox.apache.org/repos/asf/httpcomponents-core.git",
+  "pom_repo": "apache/httpcomponents-core",
+  "pom_level": "parent+1",
+  "canonical": "apache/httpcomponents-core",
+  "published": "2026-10-10",
+  "prerelease": true,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 7.6,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.apache.httpcomponents.core5:httpcore5-h2",
+  "version": "5.5-beta4",
+  "pilot_repo": null,
+  "pilot_score": null,
+  "roots": [
+   "org.apache.httpcomponents.client5:httpclient5"
+  ],
+  "pom_scm": "scm:git:https://gitbox.apache.org/repos/asf/httpcomponents-core.git",
+  "pom_repo": "apache/httpcomponents-core",
+  "pom_level": "parent+1",
+  "canonical": "apache/httpcomponents-core",
+  "published": "2026-10-10",
+  "prerelease": true,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 7.6,
+   "date": "2026-11-30",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.squareup.okhttp3:okhttp",
+  "version": "5.5.1",
+  "pilot_repo": "github.com/lysine-dev/okhttp",
+  "pilot_score": null,
+  "roots": [
+   "(root)"
+  ],
+  "pom_scm": "https://github.com/lysine-dev/okhttp",
+  "pom_repo": "lysine-dev/okhttp",
+  "pom_level": "own",
+  "canonical": "lysine-dev/okhttp",
+  "published": "2026-10-22",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.squareup.okio:okio",
+  "version": "3.18.1",
+  "pilot_repo": "github.com/lysine-dev/okio",
+  "pilot_score": null,
+  "roots": [
+   "com.squareup.okhttp3:okhttp"
+  ],
+  "pom_scm": "https://github.com/lysine-dev/okio/",
+  "pom_repo": "lysine-dev/okio",
+  "pom_level": "own",
+  "canonical": "lysine-dev/okio",
+  "published": "2026-07-28",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.jetbrains.kotlin:kotlin-stdlib",
+  "version": "2.1.21",
+  "pilot_repo": "github.com/jetbrains/kotlin",
+  "pilot_score": null,
+  "roots": [
+   "com.squareup.okhttp3:okhttp"
+  ],
+  "pom_scm": "https://github.com/JetBrains/kotlin",
+  "pom_repo": "JetBrains/kotlin",
+  "pom_level": "own",
+  "canonical": "JetBrains/kotlin",
+  "published": "2025-05-12",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 4.8,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "com.squareup.okio:okio-jvm",
+  "version": "3.18.1",
+  "pilot_repo": "github.com/lysine-dev/okio",
+  "pilot_score": null,
+  "roots": [
+   "com.squareup.okhttp3:okhttp"
+  ],
+  "pom_scm": "https://github.com/lysine-dev/okio/",
+  "pom_repo": "lysine-dev/okio",
+  "pom_level": "own",
+  "canonical": "lysine-dev/okio",
+  "published": "2026-07-28",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": null,
+  "sc_pom_name": null,
+  "tag_for_version": true
+ },
+ {
+  "name": "org.jetbrains:annotations",
+  "version": "13.0",
+  "pilot_repo": "github.com/jetbrains/intellij-community",
+  "pilot_score": null,
+  "roots": [
+   "com.squareup.okhttp3:okhttp"
+  ],
+  "pom_scm": "https://github.com/JetBrains/intellij-community",
+  "pom_repo": "JetBrains/intellij-community",
+  "pom_level": "own",
+  "canonical": "JetBrains/intellij-community",
+  "published": "2013-12-17",
+  "prerelease": false,
+  "sc_pilot_id": null,
+  "sc_canonical": {
+   "score": 3.7,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": false
+ },
+ {
+  "name": "io.dropwizard.metrics:metrics-core",
+  "version": "4.2.40",
+  "pilot_repo": "github.com/dropwizard/metrics",
+  "pilot_score": 7.4,
+  "roots": [
+   "(root)"
+  ],
+  "pom_scm": "https://github.com/dropwizard/metrics/",
+  "pom_repo": "dropwizard/metrics",
+  "pom_level": "parent+1",
+  "canonical": "dropwizard/metrics",
+  "published": "2026-08-28",
+  "prerelease": false,
+  "sc_pilot_id": {
+   "score": 7.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_canonical": {
+   "score": 7.4,
+   "date": "2026-12-14",
+   "stale": false
+  },
+  "sc_pom_name": null,
+  "tag_for_version": true
+ }
+]
